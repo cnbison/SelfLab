@@ -1,5 +1,7 @@
 # SelfLab 在什么条件下可以全面重构
 
+> **后续进展**　Bisen 已同意[进入第一阶段](../../discussions/2027-01-01-theory-reconstruction.md)。[纲领 v0.3](./Artificial-Self-Research-v0.3.md)是理论重构首稿。本文保留启动前对时机的判断。
+
 2027-01-01 · v0.3 · Bisen 与 Codex · 接续[最初的提问](../../discussions/2026-12-31-restructuring-readiness.md)与[本轮关于重构时机的问题](../../discussions/2027-01-01-self-and-relations.md#when-to-start)
 
 **Codex 现在的建议是开始起草新版研究纲领和架构，保留旧运行时作对照。** 渡口的故事已经能给出不同的解释、可比较的预测和预测落空后应重审的设计。见[第五节的逐项核对](#start-now)。全面替换已有运行时还需要原型证据。本文不更改路线图承诺。

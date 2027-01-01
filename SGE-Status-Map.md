@@ -6,9 +6,11 @@
 >
 > **更新机制**：每次大版本变更后更新（如 CHANGELOG 新增 minor version）。
 >
-> **最后更新**　2027-01-01 · [1.58.0](./CHANGELOG.md)
+> **最后更新**　2027-01-01 · [1.59.0](./CHANGELOG.md)
 
 ## 当前研究方向
+
+**全面重构第一阶段已启动。** Bisen 同意进入理论重构。[人工自我研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)与[旧证据和首项检验](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)是待讨论的首稿。[洞察 53](./SGE-Key-Insights.md#insight-53)区分过去的行动归属、经历起了什么作用、现在是否仍认可旧理由。架构选型与实验实施还未开始。
 
 研究当前 Agent 与外置认知架构如何共同支持一个独立、持续成长的个体。先区分模型倾向、设计者给定的目标和个体经历产生的影响。六维价值全零时，提示仍带有默认目标。已完成[离线复核](./discussions/2026-12-31-initial-conditions.md#离线复核)，尚未验证自主关切或跨会话的持续自我。后续实验见[路线图](./ROADMAP.md#phase-3系统完善)。
 
@@ -16,7 +18,7 @@
 
 [洞察 40](./SGE-Key-Insights.md#insight-40)记录 Bisen 的修正。一个人可以成为“我”的一部分，同时拥有独立的生活。进一步的问题是，他能否改变我对共同往事的理解。
 
-[重构条件讨论稿](./research/sge-core/SGE-Restructuring-Readiness.md#start-now)已用渡口三段经历核对起草条件。Codex 建议现在起草新版研究纲领和架构，优先比较换会话后只读经历记录与恢复长期状态时的改判。保留旧实现作对照，尚未启动迁移或改动正式验收。见[洞察 41](./SGE-Key-Insights.md#insight-41)。
+[重构条件讨论稿](./research/sge-core/SGE-Restructuring-Readiness.md#start-now)已用渡口三段经历核对起草条件。[第一项检验提案](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#ferry)比较换会话后只读经历记录与恢复长期状态时的改判。旧验收保留用于复核历史结果，见[PRD](./PRD.md#research-criteria)和[洞察 41](./SGE-Key-Insights.md#insight-41)。
 
 [洞察 42](./SGE-Key-Insights.md#insight-42)记录 Bisen 关于自我与自然、社会关系的立场。独立判断也可能在与他人的往来中形成。[渡口的思想实验](./discussions/2027-01-01-self-and-relations.md)追问一段共同历史怎样成为个体自己的经历，尚无行为实验结论。
 

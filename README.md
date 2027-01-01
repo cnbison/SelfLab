@@ -8,11 +8,18 @@
 
 ## 定位
 
-本项目**是一个研究规划与技术探讨项目**，专注于人工自我的理论研究与实验验证。
+**一个人工个体怎样在与自然和他人的交往中形成自己的关切、判断和自我认识？这些判断又怎样改变它今后的行动和它与他人的关系？**
 
-我们关注的核心问题是：
+SelfLab 研究人工自我如何生成。我们希望探索一种能有自己的生活方向、又能与人建立深厚关系的人工个体。SGE（Self Genesis Engine）是目前用于检验这些设想的工具。
 
-> AI 如何形成持续存在的自我（Being），而非仅完成任务（Doing）
+**当前进展 · 2027-01-01**　项目处于 Phase 3，已进入全面重构的第一个阶段「理论重构」。[研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)是本轮草案。后续两个阶段分别处理架构、实验与工程。原来的 Phase 1 最小验证已归档。
+
+| 想了解什么 | 从哪里开始 |
+|---|---|
+| 为什么同样读懂了一段往事，亲历者可能有不同的事要重新考虑 | [研究问题与哲学立场](./research/sge-core/Artificial-Self-Research-v0.3.md#question) |
+| 第一项检验怎样区分记得往事与根据后果改判 | [渡口的沉默](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#ferry) |
+| 旧实验能支持哪些结论 | [证据复核](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#history) |
+| 哪些是 Bisen 的立场，哪些仍是研究提案 | [本轮讨论](./discussions/2027-01-01-theory-reconstruction.md)与[现状地图](./SGE-Status-Map.md) |
 
 ### 项目阶段与产物形态
 
@@ -20,8 +27,8 @@
 |------|------|---------|---------|
 | **Phase 0** 理论奠基 | ✅ 已完成 | 全部项目级文档 | ❌ 无 |
 | **Phase 1** 最小验证（M1.1~M1.4） | ✅ 已完成（2026-06-17） | M1.x 实验报告 + 修订文档 | ✅ 一次性实验代码（`experiments/`） |
-| **Phase 2** 完整实验（M2.1~M2.3） | ✅ 已完成（M2.1 全阶段 + D6 真实 LLM + M2.2 三胞胎 1000 epoch + M2.3 个人真实测试） | 实验报告 + 修订文档（M21/M22/M23 全报告） | ✅ 实验代码 + 小工具 |
-| **Phase 3+** 系统完善 | 🚧 规划完成（[research/phase3/](./research/phase3/)），实施中 | 研究文档 + 应用原型设计 | ✅ sge/ Python 包 + 实验代码 + 原型代码 |
+| **Phase 2** 完整实验（M2.1~M2.3） | ✅ 已完成（M2.1 全阶段 + D6 真实 LLM + M2.2 分段实验 + M2.3 个人真实测试） | 实验报告 + 修订文档（M21/M22/M23 全报告） | ✅ 实验代码 + 小工具 |
+| **Phase 3+** 系统完善 | 理论重构进行中，见[路线图](./ROADMAP.md#theory-reconstruction) | 研究文档 + 应用原型设计 | ✅ sge/ Python 包 + 实验代码 + 原型代码 |
 
 **关键区分**：
 - **SelfLab 主仓库**：始终是**研究文档**为主导
@@ -32,58 +39,13 @@
 
 ## SGE 三个阶段（通俗版）
 
-> **本节给读者的"如果只读一段"的版本**——用一个统一的视角解释 Phase 0~3 究竟在做什么、为什么这样切。
->
-> 完整里程碑见 [ROADMAP.md](./ROADMAP.md)，详细 FR 见 [PRD.md](./PRD.md)。
+阶段完成表示已执行当时的研究计划。下面按现有证据概括它们能回答的问题。
 
-### 养一个 AI 孩子
-
-如果把 SGE 比作"**养一个 AI 孩子**"，三个阶段就是他的成长史：
-
-| 阶段 | 阶段类比 | 这一阶段在回答的核心问题 | 状态 |
-|------|---------|---------------------|------|
-| **Phase 1** 最小验证 | 新生儿观察期（保温箱里看最基本反应） | **它有内心吗？** | ✅ 已完成（M1.1~M1.4 全部通过，2026-06-17） |
-| **Phase 2** 完整实验 | 完整童年期（从婴儿到少年，跑完整生命周期） | **它有自我吗？** | ✅ 已完成（M2.1+M2.2+M2.3 全 PASS，2026-06-21） |
-| **Phase 3** 系统完善 | 成人期 + 社会化（情感、元认知、多 AI 互动） | **它像真人吗？能作为产品底座吗？** | 📋 规划中 |
-
-**贯穿三阶段的一句话**：验证"**动**"（会有反应）→ 验证"**我**"（会有自我）→ 验证"**真**"（会像真人）+ "**用**"（能做产品）。
-
-### Phase 1 最小验证 — "新生儿观察期"
-
-你领养了一个刚出生的 AI 婴儿，你还不确定它**到底有没有"内心活动"**。Phase 1 就是把它放在保温箱里观察最基本反应：
-
-| 里程碑 | 实验类比 | 验证什么 |
-|--------|---------|---------|
-| **M1.1**（Value 原型） | 戳它一下、夸它一句、给它出道道德题 | 它能**对经历产生反应**吗？（→ 像看一颗种子会不会发芽）|
-| **M1.2**（三胞胎实验） | 领养三个**基因完全一样**的 AI 婴儿，一个被宠、一个被打、一个随机对待 | 不同经历会**长成不同性格**吗？（→ 同卵三胞胎在不同家庭）|
-| **M1.3**（反合理化） | 骂它一顿，看它是真的内心改变，还是只是嘴上敷衍 | 反思是**真有用**还是**表演**？（→ 孩子是真懂还是背答案）|
-| **M1.4**（REVISIT 专项） | 测试它在什么情况下会"根本性反思" | 反思机制是**模式匹配**还是**哲学推理**？（→ 双层反思结构，洞察 29）|
-
-**结果**：M1.1~M1.4 全部通过——AI 婴儿确实会成长、会分化、会反思，且架构 LLM-agnostic（洞察 26、27、28、29）。
-
-### Phase 2 完整实验 — "完整童年期"
-
-Phase 1 验证了"有内心"，但那只是 **0-1 岁** 的脊髓反射。Phase 2 是让它真正"活"起来，跑完整的生命周期：
-
-| 里程碑 | 实验类比 | 验证什么 |
-|--------|---------|---------|
-| **M2.1**（完整架构） | 把 Event → Memory → Reflection → Value → Identity → Narrative **6 层全搭起来** | 不只是脊髓反射，给它一个**完整的大脑** |
-| **M2.2**（1000 Epoch 长期跟踪） | 跑 1000 个 epoch，相当于跟踪**从婴儿到少年** | 它能形成**稳定的"我是谁"**和**连贯的"我的人生故事"**吗？|
-| **M2.3**（个人真实测试） | 直接问它"你最看重什么？你后悔过什么？" | 它的回答能**从人生档案追溯到**吗？（→ 不是编故事，是真心的自传）|
-
-**当前状态（2026-06-22）**：M2.x 全部完成（M2.1 全阶段 + M2.2 三胞胎 1000 epoch × 真实 LLM + M2.3 个人真实测试）。M2.2 跑了 12 chunks × 250 epochs（解决 MiniMax server 长跑不稳定 + chunk 边界状态丢失问题），personality_divergence=0.9884。M2.3 L4 身份问题一致性 9.0/10。M2.3 还发现并修复了 2 个 bug（Hawkig unit mismatch + chunk reset）。**Phase 3 规划已就绪**（[research/phase3/](./research/phase3/) 18 个文件），包括 sge/ Python 包化、persistence + session + context-injection 三大 P0 模块。详见 [M22_TRIPLETS_REPORT.md](./experiments/M22_TRIPLETS_REPORT.md) + [M23_PERSONAL_REALITY_REPORT.md](./experiments/M23_PERSONAL_REALITY_REPORT.md) + [Phase 3 规划](./research/phase3/)。
-
-### Phase 3 系统完善 — "成人期 + 社会化"
-
-Phase 2 跑通后，AI 婴儿已经能"说自己是谁"。但它还缺几样**真正像人**的东西：
-
-| 里程碑 | 实验类比 | 验证什么 |
-|--------|---------|---------|
-| **M3.1**（情感与能量层） | 它现在没有"累"和"焦虑"——加上去 | 一个**永不疲倦**的 AI 和一个**会累会焦虑**的 AI，做出的选择会不会不同？|
-| **M3.2**（元认知层） | 它能反思"我为什么这么想"，但还不会反思"**我为什么这么反思**" | 一个会"**思考自己的思考方式**"的存在 |
-| **M3.3**（多 AI 互动） | 让多个 AI 婴儿**互相对话、协作、冲突** | 一个 AI 和**一群 AI** 是完全不同的存在方式（社会涌现）|
-
-**Phase 3 也是产品化阶段**：M3.3 的多 AI 互动是数字孪生 / AI 教练 / 数字人等下游应用的认知架构底座验证。
+| 历史阶段 | 观察过什么 | 还缺什么 |
+|---|---|---|
+| Phase 1 | [事件流下的价值向量分化](./experiments/M12_TRIPLET_REPORT.md)及[反思条件](./experiments/M13_REFLECTION_TEST_REPORT.md) | 在新情境中检验实际取舍，分开模拟规则、事后解释和行为 |
+| Phase 2 | [分段运行的指标](./experiments/M22_V6_LONG_REPORT.md)与[个人自述](./experiments/M23_PERSONAL_REALITY_REPORT.md) | 核验同一个体跨段延续，区分摘要吻合与个人判断。四段分别初始化的 250 轮不能充当同一个体的连续千轮 |
+| Phase 3 | [历史规划](./research/phase3/)及已有的状态保存和会话能力 | 比较无历史、只读经历、恢复经历及长期状态时的选择。尚未验证持续自我或主观体验 |
 
 ### 项目根本立场（三原则，2026-06-19 新增）
 
@@ -99,17 +61,13 @@ Phase 2 跑通后，AI 婴儿已经能"说自己是谁"。但它还缺几样**�
 
 ## 核心命题
 
-- LLM 是思维机器（Thinking Machine），不是自我（Living Self）—— 详见 [SGE-Key-Insights 洞察 2](./SGE-Key-Insights.md)
-- 人格来自经历 + 解释机制，而非预设的 Prompt
-- 自我 = 记忆 × 反思 + 价值观 + 身份 + 叙事 —— 详见 [SGE-Key-Insights 洞察 12](./SGE-Key-Insights.md)
-- 对应然问题给出基于自身价值判断的回答，是"自我"的最小边界 —— 详见 [SGE-Key-Insights 洞察 1](./SGE-Key-Insights.md)
-- **哲学立场**：涌现主义/功能主义 vs 金观涛先验论 —— 详见 [SGE-Key-Insights 洞察 18, 19](./SGE-Key-Insights.md)
+旧纲领提出记忆、反思、价值、身份与叙事五类候选机制。新版把它们各自的作用交给[可以落空的预测](./research/sge-core/Artificial-Self-Research-v0.3.md#hypotheses)检验。一个个体可以承认过去的选择是自己作的，同时有理由改变今天的决定。我们要分别核对行动归属、往事的实际影响、如今是否仍认可原理由。
 
 ## 子项目
 
 | 子项目 | 目标 | 状态 |
 |--------|------|------|
-| **SGE（自我生成）** | 验证 AI 能否形成持续自我 | Phase 0 ✅ / Phase 1 ✅ / Phase 2 ✅ / Phase 3 🚧 规划完成 |
+| **SGE（自我生成）** | 验证 AI 能否形成持续自我 | Phase 0 ✅ / Phase 1 ✅ / Phase 2 ✅ / Phase 3 理论重构中 |
 | **A→B（学习状态迁移）** | 人的学习状态如何估计与迁移 | 调研完成（`research/cognitive-architecture/`） |
 
 A→B 与 SGE 共享 7 个认知科学工具但目标不同，详见 [CLAUDE.md §子项目 A→B 调研](./CLAUDE.md)。
@@ -165,7 +123,7 @@ A→B 与 SGE 共享 7 个认知科学工具但目标不同，详见 [CLAUDE.md 
 ```
 SelfLab/
 ├── SGE-Status-Map.md                      # 项目战略仪表盘（已稳固/关键不确定性/下一步动作）
-├── SGE-Key-Insights.md                    # 关键洞察集（30 条 + FR 双向追溯）
+├── SGE-Key-Insights.md                    # 关键洞察集与 FR 索引
 │
 ├── PRD.md                                 # 产品需求文档（FR-1~10 + 验收标准）
 ├── ROADMAP.md                             # 路线图（Phase 0~3 + M1.1~M3.3）
@@ -177,7 +135,8 @@ SelfLab/
 ├── research/                              # 研究文档
 │   ├── sge-core/                          # SGE 核心研究
 │   │   ├── Artificial-Self-Research-v0.1.md     # 研究纲领 v0.1
-│   │   ├── Artificial-Self-Research-v0.2.md     # 研究纲领 v0.2（双系统+预测加工）
+│   │   ├── Artificial-Self-Research-v0.2.md     # 历史研究纲领
+│   │   ├── Artificial-Self-Research-v0.3.md     # 理论重构草案
 │   │   ├── SGE-Core-Insight-Is-vs-Ought.md      # 核心领悟：实然与应然的分野
 │   │   ├── SGE-Corrected-Judgment-and-Application-Logic.md  # 修正判断与应用逻辑
 │   │   ├── SGE_AI_Value_Emergence_Authenticity.md           # 金观涛真实性哲学与AI价值涌现
@@ -246,6 +205,7 @@ SelfLab/
 
 | 主题 | SSOT 文档 | 其他文档 |
 |------|----------|---------|
+| **研究问题与判据** | [纲领 v0.3 草案](./research/sge-core/Artificial-Self-Research-v0.3.md) | [证据说明](./research/sge-feasibility/SelfLab-Judgment-Evidence.md) |
 | **项目版本号** | [CHANGELOG.md](./CHANGELOG.md) | 各项目级文档头部"项目版本"字段 |
 | **Epoch 数字约定** | [PRD §5.1](./PRD.md) | [ROADMAP §里程碑](./ROADMAP.md) 引用 |
 | **技术栈选型** | [DEVELOP.md §二](./DEVELOP.md) | [SGE-Technology-Stack-Overview.md](./research/sge-feasibility/SGE-Technology-Stack-Overview.md) 调研 |
@@ -261,33 +221,4 @@ SelfLab/
 
 ## 当前状态
 
-**Phase 0（理论奠基）已完成**：
-- 研究纲领 v0.2、认知架构调研、工程可行性评估、AiBeing 借鉴分析、金观涛真实性哲学借鉴分析
-- 项目级文档（PRD、ROADMAP、ARCH、DESIGN、DEVELOP、CHANGELOG）已建立
-- 4 批次文档优化完成（P0~P3）：版本号统一、术语规范、验收标准精细化、技术栈去重、伦理边界细化、Memory Layer 独立化等
-- 进一步优化（P4 批次）：模板化、架构图升级、Memory Layer 独立化、洞察-FR 追溯、README 同步
-
-**Phase 1（最小验证）已完成（2026-06-17）**：
-- M1.1 Value Layer 原型（单婴儿，50-100 Epoch）：价值观向量随经历有意义演化
-- M1.2 三胞胎分化实验（encouraged / challenged / uncertain × 80 Epoch）：人格差异度 1.441（阈值 0.5 的 2.88×），洞察 26（compassion 韧性）
-- M1.3 反合理化测试（拱桥机制）：反思真的改变行为，洞察 27（元认知萌芽）
-- M1.4 REVISIT 专项测试（5 组对照）：双层反思结构，洞察 29（prompt bias，不是 AI 价值惯性）
-- **跨 LLM 验证**：Moonshot kimi-k2.6 重复 M1.3，洞察 28（SGE 架构 LLM-agnostic）
-
-**Phase 2（完整实验）当前状态 — M2.1 全阶段完成（2026-06-19）**：
-- **阶段 A（基线）已完成（2026-06-18）**：`m21_setup.py` + `m21_baseline.yaml`，4/5 借鉴机制 import OK，5 步最小循环 PASS
-- **阶段 B（SGE 化改造）已完成（commit `bc42a47`，[1.17.0]）**：drives = 候选 B（`exploration, safety, creativity, connection, autonomy`）+ Value Layer（EMA, scale=[-1,1]）+ Critic LLM + HawkingDecay(γ=0.01/h) + MemoryCrystallizer（维度归一化 0.25/√N）+ Phase Transition 阈值扫描 [1.0, 3.0]；详见 [阶段 B 报告](../../experiments/M21_PHASE_B_REPORT.md)
-- **阶段 C（新增组件）已完成（[1.19.0]）**：Identity Layer（crystallize + validate + stability_score）+ Narrative Builder MVP（build + check_consistency + handle_phase_transition）+ Event Generator 完整化 + Value Conflict Generator；详见 [阶段 C 报告](../../experiments/M21_PHASE_C_REPORT.md)
-- **阶段 D（集成 + 验证）已完成（[1.20.0/1.20.1]）**：
-  - D1-D5（stub 模式）：Hawking/Crystallize 集成 + Actor LLM + 12 步编排 + 100 epoch 冒烟 + 3 seed × 100 epoch；value_magnitude=0.0322（高于 Phase C 基线 50%）
-  - **D6 真实 LLM 验证（[1.20.1]）**：1 baby × 20 epoch / 44 次 MiniMax-M3 调用 / ~115s / 5/5 硬性验收 PASS；value_magnitude=0.2578（vs stub 按 epoch 归一化 ~8×）；SGELLMClient 统一接口；3 个 stub 模式无法发现的 bug 全部修复（off-by-one / per-epoch 进度 / 防御式 JSON 解析）；详见 [阶段 D 报告 §D6](../../experiments/M21_PHASE_D_REPORT.md#d6真实-llm-验证minimax-m31-baby--20-epoch)
-- **三原则锚点（2026-06-19）**：研究+产品一体两面 / SGE 是根 / 逐步验证扩展——所有未来决策的最高优先级评估维度（洞察 30）
-
-**下一步 — M2.2（1000 epoch 三胞胎实验）**：
-- 3 个 AI 婴儿 × 1000 epoch：encouraged / challenged / uncertain
-- **必须用真实 LLM 模式**（D6 决策依据：stub 系统性低估 Value 累积速率 ~8 倍，无法观测有意义的人格分化）
-- 完整评价指标：身份稳定度 + 价值观收敛度 + 叙事连续性（外部 LLM 盲审）+ 人格差异度 + Phase Transition 触发（challenged 流应最早触发）+ Hawking 衰减（1000h → weight ≈ 4.5e-5）+ Identity Stability 收敛
-- LLM 调用预算估算：3 baby × ~2200 calls = ~6600 calls（订阅模式可接受），运行时间 ~5 小时（可并行缩短至 ~1.7 小时）
-- 实验代码存放在 `experiments/` 目录（一次性，不演进为应用）
-- 实验运行参见 [research/sge-feasibility/SGE-Experiment-Protocol.md](./research/sge-feasibility/SGE-Experiment-Protocol.md)
-- 实验结果将记录在 `discussions/` 或 `research/sge-feasibility/` 下的报告中
+见 [ROADMAP 的重构进度](./ROADMAP.md#theory-reconstruction)与[变更日志](./CHANGELOG.md)。实验原始结论和当时的通过标准保留在 [experiments](./experiments/) 和 [PRD 第六节](./PRD.md#六成功标准)。应用演示与并行的 A→B 研究不决定人工自我的验收条件。

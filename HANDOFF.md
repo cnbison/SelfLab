@@ -1,42 +1,34 @@
 # SelfLab 讨论接续
 
-2027-01-01 · Bisen 与 Codex · **讨论到什么程度可以着手重构**。Bisen 肯定了[上轮的提问](./discussions/2027-01-01-self-and-relations.md#familiar)，即使没想起船工，只觉那段河面格外亲切，也可以有这种生命情感。他问 Codex 是否打算先把这些推论全部讨论清楚再着手重构。Codex 拟答是现在就可以起草新版研究纲领与架构，旧实现留作对照。这是建议，Bisen 尚未决定具体方案。
+2027-01-01 · Bisen 与 Codex · **全面重构第一阶段，理论首稿待讨论**。Bisen 说“好，进入第一阶段”。本轮提交研究纲领 v0.3 草案。启动第一阶段是 Bisen 的决定，首稿的具体假设、证据标准与下一问是 Codex 的提案，尚未收到反馈。
 
 ## 1. 当前总目标与验收标准
 
-判断 SelfLab 现有讨论能否支持重构设计。能说清要保存的事实、竞争解释、各自预测和结果不符时要重审的设计，即可起草。全面替换运行时还要看原型证据。
+从头说明 SelfLab 研究什么，为什么一段共同经历可能成为一个人工个体自己的经历，怎样判断这个方向有了进展。理论阶段应分清已有立场、可检验假设与尚不能裁决的问题，给出可落空的预测、竞争解释和撤回条件。当前是项目 Phase 3 内的理论重构，不重启旧 Phase 1。
 
 ## 2. 已完成改动清单
 
-**接续必读**　[渡口的思想实验与续谈 v0.12](./discussions/2027-01-01-self-and-relations.md)与[重构条件讨论稿 v0.3](./research/sge-core/SGE-Restructuring-Readiness.md)。前者末尾记录 Bisen 的提问，后者第五节是 Codex 对起草条件的核对。另见[现状地图](./SGE-Status-Map.md)和[变更日志](./CHANGELOG.md)。
+**接续必读**　[本轮讨论与第一问](./discussions/2027-01-01-theory-reconstruction.md)、[研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)、[证据说明 v0.1](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)。先看 Bisen 新的回应，再决定从哪一处讨论。
 
-- **本轮核对**　用共同工作、独处、换会话后才知道后果三段经历，分别提出选择、对照和结论的限制。建议先弄清一项决定和迟来的后果怎样在恢复后影响改判。未定稿新架构。
-- **保留的研究问题**　[洞察 52](./SGE-Key-Insights.md#insight-52)与[意义生成研究稿第十六节](./research/sge-core/SGE-Meaning-Genesis.md#life-feeling)已补记 Bisen 对第二个清晨的肯定。那份亲切如何形成，个体何时认出它的来历，可以接回[反思的假设](./SGE-Key-Insights.md#insight-44)。
-- **上轮推演**　[洞察 51](./SGE-Key-Insights.md#insight-51)中，起初预报者准备搁下两次下游先涨水的疑问，船工坚持核对时钟。后来船工去上游，自己也放下疑问，预报者反而在新汛期前主动复核。共同经历也许会改变一个人日后独自面对自然时会提出什么问题。
-- **上轮推演**　[洞察 50](./SGE-Key-Insights.md#insight-50)记录 Bisen 对主动维护的解释。Codex 假设双方想继续合作且能承受调整成本。多次配合或许让船工敢报名上完整课程，让预报者敢开展整个汛期的研究。[最后一次调班](./discussions/2027-01-01-self-and-relations.md#last-shift)留下的问题是，船工能去做自己想做的事，会不会已比继续合作更让预报者在意？
-- **上轮修正**　[洞察 49](./SGE-Key-Insights.md#insight-49)指出测量连续，关系仍可失衡。双方都能调整计划，合作就少依赖船工总能让步这项条件。关系可以先改善，个人的利弊范畴有没有变仍待判断。
-- **上轮共识与提议**　[洞察 48](./SGE-Key-Insights.md#insight-48)记录 Bisen 认同的判断，个体自身的利弊范畴随关系系统的演化而变化。他还提议借鉴中国传统哲学中整体与局部、相互影响、动态平衡的思路。见[研究稿第十二节](./research/sge-core/SGE-Meaning-Genesis.md#scope)。
-
-- **Bisen 的主张**　上轮能选题、合作和纠错的个体还没有形成真正的自我。自我在与外部自然性和社会性关联对象的纠缠中成立，他在这一点上倾向于认可过程哲学。
-- **上轮已保留的假设**　自我可能在明确的自我认识出现之前就已开始形成，反思使个体能认识、理解和主动塑造正在生成的自我。见[Bisen 的回应](./discussions/2027-01-01-self-and-relations.md#retained-hypothesis)与[洞察 44](./SGE-Key-Insights.md#insight-44)。
-- **前两轮的设想**　[洞察 45](./SGE-Key-Insights.md#insight-45)分开读数、回应和船工平安到岸。[洞察 46](./SGE-Key-Insights.md#insight-46)猜想对老船工的牵挂和对自己做法的要求可能从同一段关系里长出来。仅凭一次收手无法辨认动机，不能由此断定两种动机最初尚未分化。
-- **前次推演**　[洞察 47](./SGE-Key-Insights.md#insight-47)与[交互算例](./experiments/analysis/phase3_ferry_feedback.html)说明旧估计未及时修正也能让只求知的预报者在最后一晚收手。装上水尺只切断了一条联系。
-- **重构的哲学出发点**　[关系与自我的形成](./research/sge-core/SGE-Restructuring-Readiness.md#relations)和[洞察 42](./SGE-Key-Insights.md#insight-42)保留原位置。没有牵挂特定的人，仍可能受以往的交往影响。
-- **保留原来的意义生成问题**　[同样认识五年的两位熟人](./discussions/2026-12-31-meaning-genesis.md#resume-question)，为何一位成为生命中不可或缺的人？[研究稿第四节](./research/sge-core/SGE-Meaning-Genesis.md#mother-and-child)与[洞察 40](./SGE-Key-Insights.md#insight-40)可供追溯。
+- [洞察 53](./SGE-Key-Insights.md#insight-53)提出分别核对过去的行动归属、经历产生的影响和现在是否认可旧理由。甲改判，乙读过档案仍坚持原答案，乙可能比甲更像从前的甲。仅看一致程度会误判。
+- [README](./README.md)、[现状地图](./SGE-Status-Map.md)、[路线图](./ROADMAP.md#theory-reconstruction)、[PRD](./PRD.md#research-criteria)与[术语表](./references/Glossary.md#individual-history)同步首稿。原研究与 [ARCH](./ARCH.md)、[DESIGN](./DESIGN.md)、[DEVELOP](./DEVELOP.md)的适用范围、其余改动及文件清单见[本轮记录](./discussions/2027-01-01-theory-reconstruction.md)和[变更日志](./CHANGELOG.md)。
+- Bisen 认为自我在个体与自然和社会中具体对象的纠缠里成立。双方保留[自我形成可能先于明确的自我认识](./discussions/2027-01-01-self-and-relations.md#retained-hypothesis)的假设。Bisen 认同[利弊范畴随关系演化而变化](./discussions/2027-01-01-self-and-relations.md#scope)，区分系统平衡与个人明知而不为，并指出双方看出兼顾彼此利弊有助于稳定后会主动维护。
+- [上一轮讨论](./discussions/2027-01-01-self-and-relations.md#when-to-start)与[起草条件核对](./research/sge-core/SGE-Restructuring-Readiness.md#start-now)已完成。关于[第二个清晨](./discussions/2027-01-01-self-and-relations.md#familiar)，Bisen 明确认可即使没想起船工，只觉得河面亲切，也可以有生命情感。其来历及[同样认识五年的两位熟人](./discussions/2026-12-31-meaning-genesis.md#resume-question)保留在[意义生成研究稿](./research/sge-core/SGE-Meaning-Genesis.md)，无需重复询问。
 
 ## 3. 已运行验证与真实结果
 
-已对照重构条件、ROADMAP 的验证顺序和现有代码。sge/sge/session.py 按 student_id 恢复状态，sge/sge/orchestrator.py 在生成行动前按当轮事件评价更新价值。仅凭这次更新不能证明它用到了下一会话才知道的后果。未运行行为实验，未改算法或验收标准。
+对照历史报告与脚本。M1 的信号可直接来自价值增量，M2.2 v6 经 v2 执行器每段重新初始化，M2.3 使用摘要评审。具体出处见[旧证据](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#history)。渡口的选择与检验是推演。已用 git diff --cached --check 与本地脚本核对新增链接、版本、五节交接及最后一问。未重跑实验，未验证新机制，未修改运行时或数据。
 
 ## 4. 未完成事项与下一步第一条指令
 
-先回应 Bisen 的新观点。若只说“接着聊”，从[交给设计与实验的第一问](./discussions/2027-01-01-self-and-relations.md#when-to-start)继续，无需再问他是否认同第二个清晨。
+有新观点先回应。若只说“接着聊”，接着[甲和乙都提前发报的例子](./discussions/2027-01-01-theory-reconstruction.md#standard)讨论。
 
-> 预报者决定等读数更准再发报。换过会话，才得知船工一直把它的沉默当成平安。下次碰到相似情况，恢复个体状态与只给同一份经历记录，判断会有什么差别？
+> 如果一个个体始终能改进做法，却从来不能重新审视自己用来判断成败的标准，你会把这种变化算作自我的成长吗？
 
-1. 先用这条时间线说明研究目标、最低限度的事实记录和失败条件。保留当初可知与事后才知的区别。
-2. 区分无个体历史、只给经历记录、恢复记录及长期状态。明确比较结果怎样影响旧模块的去留。暂不把生命情感或真正的自我列为已证实的结果。
+1. 甲对损失的预测更准，乙开始把对方有没有选择余地也算进成败。两者可以并存。进一步比较重审后仍坚持原标准和从未有机会重审，避免把改口当成长。
+2. 据讨论修订研究判据，分清价值判断发生变化、形成独立关切、出现自我认识各需什么证据。首项检验保留无历史、只读记录、恢复记录及候选状态三组。
+3. 后续阶段依次处理架构、实验与工程。按新指令推进，当前没有选定新架构。
 
 ## 5. 关键约束与已排雷结论
 
-求知只是例子，初始倾向未定。假设学来的判断能直接让它收手，未从完全无偏向的状态推出关切。固定习惯、责任和避免自责都可能解释选择。“我不愿这样对你”是观察者的描述，未预设个体已有明确的自我认识。保留[母亲与孩子](./discussions/2026-12-31-meaning-genesis.md#both)可同时成立的两点。未启动全面重构。
+求知只是候选倾向，宿主已有偏好，六维初值全零不等于没有初始目标。原有指标、实现、讨论与实验保留作对照。恢复成功、读懂档案、行为改变与主观体验分别判断。保留母亲既视孩子为自我的一部分又承认其独立生活的[原意](./discussions/2026-12-31-meaning-genesis.md#both)。学生演示及 A→B 不决定主线。

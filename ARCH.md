@@ -1,11 +1,11 @@
 # SGE（Self Genesis Engine）架构文档
 
-文档版本：v0.6
-项目版本：[1.53.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.7
+项目版本：[1.59.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
 日期：2026-06-15（最近修订 2027-01-01）
 
-状态：本次澄清稳态类比的解释范围。运行时设计未改。
+状态　理论重构期间保留现有架构作对照。机制能否解释个体变化，见[纲领草案](./research/sge-core/Artificial-Self-Research-v0.3.md#hypotheses)。
 
 > **版本约定**：项目级文档的"项目版本"以 [CHANGELOG.md](./CHANGELOG.md) 为权威源；"文档版本"为该文档自身的迭代号，两者独立管理。
 >
@@ -257,7 +257,7 @@ Event → Memory → Reflection → Value → Identity → Narrative
 
 当前 SGE 仅实现了 Phase Transition（洞察 14），更细粒度的 Reverse Rewrite 是 M3.x 演进方向。
 
-### 1.8.2 Cognitive Entropy：自我形成的统一目标函数（公式 A3，2026-07-10 v6 通过）
+### 1.8.2 Cognitive Entropy（历史实验目标，公式 A3）
 
 ECA 调研提出：
 
@@ -294,7 +294,7 @@ def compute_self_entropy(state, weights=(0.4, 0.3, 0.3)) -> dict:
     ...
 ```
 
-**Self Evolution Runtime = 持续运行 + 持续降低 H_self**——这是 SGE 与"普通 Memory Framework"的根本区别（后者只存储，不优化）。
+旧版以持续降低 H_self 为目标。[理论重构](./research/sge-core/Artificial-Self-Research-v0.3.md#criteria)要求另行比较相同记录与候选状态对选择的影响。能否恢复状态、状态是否趋稳、判断是否得到修正是三项不同的观察。
 
 **配套修复演进**：
 - v5（2026-07-08 → 2026-07-10 完整 250 修订）：
@@ -324,7 +324,7 @@ def compute_self_entropy(state, weights=(0.4, 0.3, 0.3)) -> dict:
 | 叙事一致性（[DESIGN §9.3](./DESIGN.md)） | H_narrative 下降的一个观察 |
 | 5 维真我评分卡（[洞察 20](./SGE-Key-Insights.md)） | H_self 下降的 5 个观察维度 |
 
-**未来方向**：H_self 作为统一度量上报，M2.2 报告中同时给 H_self + 各项指标。
+**保留用途**　按历史公式上报 H_self 及各分项，和新情境的行动分别报告。
 
 ---
 
@@ -392,7 +392,7 @@ Critic (LLM) ──────────────────────�
 19. Compute Self Entropy ←── NEW (2026-07-05,基于洞察 35) → 计算 H_self，记录其变化
 ```
 
-> **变更说明**：原 17 步扩展为 19 步。新增 **Step 2 (Experience Encoding)** 显式建模认知对象；新增 **Step 19 (Compute Self Entropy)** 监控自我形成的统一指标。原 Step 2-17 顺延为 3-18。
+> **变更说明**：原 17 步扩展为 19 步。新增 **Step 2 (Experience Encoding)** 显式建模认知对象；新增 **Step 19 (Compute Self Entropy)** 监控历史实验指标。原 Step 2-17 顺延为 3-18。
 
 ---
 
