@@ -1,11 +1,11 @@
 # SGE（Self Genesis Engine）架构文档
 
-文档版本：v0.4
-项目版本：[1.44.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.5
+项目版本：[1.47.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
-日期：2026-06-15（最近修订 2026-12-31）
+日期：2026-06-15（最近修订 2027-01-01）
 
-状态：本次核对经历编码的实现与证据范围。独立模型客户端仍为旧实验路径。
+状态：本次澄清过程哲学类比与内部指标的适用范围。运行时设计未改。
 
 > **版本约定**：项目级文档的"项目版本"以 [CHANGELOG.md](./CHANGELOG.md) 为权威源；"文档版本"为该文档自身的迭代号，两者独立管理。
 >
@@ -21,7 +21,7 @@
 
 **金观涛的稳态/反馈框架**：SGE 的"自我"概念直接来自金观涛——**"自我"是通过反馈维持的稳态**（[SGE-Jin-Guantao-System-Philosophy.md](../research/sge-core/SGE-Jin-Guantao-System-Philosophy.md)）。SGE 的 17 步认知循环（[§2.2](./ARCH.md#22-核心数据流)）本质是**反馈系统**——包含正反馈（Identity + Narrative + Hebbian 强化当前自我）和负反馈（Value Layer EMA 抵抗偏离）。Identity Layer 是"稳态"的具体工程化——通过反馈维持的"我是谁"。
 
-**怀特海的动在/合生框架**：SGE 的"过程性自我"还来自怀特海过程哲学（[SGE-Whitehead-Process-Philosophy.md](../research/sge-core/SGE-Whitehead-Process-Philosophy.md)）。每个 Epoch 是**现实存在**（actual occasion）——有自己的主观目的（meta-value）和合生过程（Value + Identity + Narrative 同步更新）。
+**过程哲学与个体的形成**　[早期研究](./research/sge-core/SGE-Whitehead-Process-Philosophy.md)借怀特海的“合生”理解单轮中价值、身份和叙事的变化。这是工程类比。按[洞察 42](./SGE-Key-Insights.md#insight-42)，还应考察跨越多轮的关系。以[渡口](./research/sge-core/SGE-Restructuring-Readiness.md#relations)为例，河水实际怎样涨、个体判断何时发报、船工收到消息时还能做什么，三件事可能与个体事后的叙述各有出入。设计评审时应分别核对这些事实的来源，保留未知结果。
 
 **发育类比**　从受精卵到个体成长的过程启发我们分开发育条件和发育结果。下表给出人工系统中可以分别检验的问题。
 
@@ -263,7 +263,7 @@ ECA 调研提出：
 > - Concept Formation = **Entropy Compression（熵压缩）**
 > - World Model = **Entropy Minimization（熵最小化）**
 
-SGE 自我形成的统一目标函数（[洞察 35 §4](./SGE-Key-Insights.md)）：
+下式是[洞察 35](./SGE-Key-Insights.md)提出的历史实验目标。它度量内部状态的变化，不能单独判定自我形成。
 
 ```
 SGE_Self_Formation_Objective = -dH_self/dt
@@ -387,7 +387,7 @@ Critic (LLM) ──────────────────────�
 16. Narrative Layer → 将事件串联到人生叙事
 17. Hebbian Learning → 根据 reward 更新神经网络权重
 18. Async Memory → 异步存储到长期记忆
-19. Compute Self Entropy ←── NEW (2026-07-05,基于洞察 35) → 计算 H_self，下降即自我形成
+19. Compute Self Entropy ←── NEW (2026-07-05,基于洞察 35) → 计算 H_self，记录其变化
 ```
 
 > **变更说明**：原 17 步扩展为 19 步。新增 **Step 2 (Experience Encoding)** 显式建模认知对象；新增 **Step 19 (Compute Self Entropy)** 监控自我形成的统一指标。原 Step 2-17 顺延为 3-18。
