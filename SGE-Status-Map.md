@@ -6,7 +6,7 @@
 >
 > **更新机制**：每次大版本变更后更新（如 CHANGELOG 新增 minor version）。
 >
-> **最后更新**　2027-01-01 · [1.47.0](./CHANGELOG.md)
+> **最后更新**　2027-01-01 · [1.48.0](./CHANGELOG.md)
 
 ## 当前研究方向
 
@@ -19,6 +19,8 @@
 [全面重构的条件](./research/sge-core/SGE-Restructuring-Readiness.md)仍在讨论。[洞察 41](./SGE-Key-Insights.md#insight-41)提出分别考察会话接续、经历对个人判断的影响、对特定他人的关切。先确定这三种表现分别支持什么结论，再改正式验收标准。
 
 [洞察 42](./SGE-Key-Insights.md#insight-42)记录 Bisen 关于自我与自然、社会关系的立场。独立判断也可能在与他人的往来中形成。[渡口的思想实验](./discussions/2027-01-01-self-and-relations.md)追问一段共同历史怎样成为个体自己的经历，尚无行为实验结论。
+
+[洞察 43](./SGE-Key-Insights.md#insight-43)记录双方关于共同经历与个人意义的猜想。[渡口续篇](./research/sge-core/SGE-Meaning-Genesis.md#silence)探索个体怎样从别人的行动中认出自己。它为什么会开始在意自己的影响，仍待解释。
 
 以下为 2026 年 8 月的历史记录。原有通过结论需按实验实际初始化方式复核，教学教练已退出主线。
 
