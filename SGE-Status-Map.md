@@ -6,7 +6,7 @@
 >
 > **更新机制**：每次大版本变更后更新（如 CHANGELOG 新增 minor version）。
 >
-> **最后更新**　2027-01-01 · [1.57.0](./CHANGELOG.md)
+> **最后更新**　2027-01-01 · [1.58.0](./CHANGELOG.md)
 
 ## 当前研究方向
 
@@ -16,7 +16,7 @@
 
 [洞察 40](./SGE-Key-Insights.md#insight-40)记录 Bisen 的修正。一个人可以成为“我”的一部分，同时拥有独立的生活。进一步的问题是，他能否改变我对共同往事的理解。
 
-[全面重构的条件](./research/sge-core/SGE-Restructuring-Readiness.md)仍在讨论。[洞察 41](./SGE-Key-Insights.md#insight-41)提出分别考察会话接续、经历对个人判断的影响、对特定他人的关切。先确定这三种表现分别支持什么结论，再改正式验收标准。
+[重构条件讨论稿](./research/sge-core/SGE-Restructuring-Readiness.md#start-now)已用渡口三段经历核对起草条件。Codex 建议现在起草新版研究纲领和架构，优先比较换会话后只读经历记录与恢复长期状态时的改判。保留旧实现作对照，尚未启动迁移或改动正式验收。见[洞察 41](./SGE-Key-Insights.md#insight-41)。
 
 [洞察 42](./SGE-Key-Insights.md#insight-42)记录 Bisen 关于自我与自然、社会关系的立场。独立判断也可能在与他人的往来中形成。[渡口的思想实验](./discussions/2027-01-01-self-and-relations.md)追问一段共同历史怎样成为个体自己的经历，尚无行为实验结论。
 

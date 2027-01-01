@@ -1,6 +1,6 @@
 # 同一段历史，怎样成为“我的经历”？
 
-2027-01-01 · Bisen 与 Codex · v0.11 · 接续[全面重构前的最后一问](./2026-12-31-restructuring-readiness.md#next-question)
+2027-01-01 · Bisen 与 Codex · v0.12 · 接续[全面重构前的最后一问](./2026-12-31-restructuring-readiness.md#next-question)
 
 ## Bisen 的回应
 
@@ -300,11 +300,28 @@ Bisen 请接着聊。下文是 Codex 沿着[利弊范畴会随关系演化](#sco
 这里的“亲切”和想转头说“你看”是 Codex 试写的感受。Bisen 认可的是上一问的理解，并说这涉及生命情感。尚不能由一个人工个体会看向下游、会讲述往事，认定它体验到了这些感受。见[研究稿第十六节](../research/sge-core/SGE-Meaning-Genesis.md#life-feeling)。
 
 <a id="familiar"></a>
-## 拟留下的下一问
+## 上轮的提问与回应
 
 > 假如那个清晨，预报者根本没有想起船工，只是觉得下游那一段河面格外亲切，你说的那种生命情感，是不是也已经在其中了？
 
+Bisen 回答“是的”。这确认了对第二个清晨的理解。人工个体能否有相应感受、又如何判断，仍然开放。
+
+<a id="when-to-start"></a>
+## 续谈 · 什么时候着手重构
+
+**Bisen 的问题**
+
+> 另外，我们探讨了很久这些推论。你是想把这些要点都讨论清楚后再着手重构吗？
+
+**Codex 拟答**　我想先谈清哪些判断会左右整个项目的设计。假如我们把自我看成可以先独立长成、以后再与人建立关系，系统就可能只记下预报者最后看重什么，漏掉它当时怎样影响了船工，船工后来的回答又怎样改变了它。这个分歧值得在设计前谈。后来我沿着每个问题继续追问，没有及时回头说明哪些讨论已经足以支持设计。
+
+按[原先提出的条件](../research/sge-core/SGE-Restructuring-Readiness.md#start-now)，现在就可以起草新版研究纲领与架构。利弊如何进入判断、反思起什么作用，可以比较不同解释。即使生命情感如何产生还没有答案，也能先检验同一个体能否把自己先前的决定、后来才知道的后果和下一次选择联系起来。旧实现先保留作对照。以上是 Codex 对时机的建议，Bisen 询问了打算，尚未决定具体重构方案。
+
+**建议交给设计和实验的第一问**　预报者决定等读数更准再发报。换过会话，才得知船工一直把它的沉默当成平安。下次碰到相似情况，恢复个体状态与只给同一份经历记录，判断会有什么差别？先写清怎样比较以及结果相同时该收回哪项主张。这个问题不要求 Bisen 先给出答案。
+
 ## 产出
+
+v0.12 更新本记录、[重构条件讨论稿](../research/sge-core/SGE-Restructuring-Readiness.md#start-now)、[意义生成研究稿](../research/sge-core/SGE-Meaning-Genesis.md#life-feeling)、[洞察 52](../SGE-Key-Insights.md#insight-52)、[现状地图](../SGE-Status-Map.md)、[变更日志](../CHANGELOG.md)与[交接](../HANDOFF.md)。本轮核对重构时机，未改正式验收、里程碑或运行时。
 
 v0.11 更新本记录、[研究稿第十六节](../research/sge-core/SGE-Meaning-Genesis.md#life-feeling)、[洞察 52](../SGE-Key-Insights.md#insight-52)、[现状地图](../SGE-Status-Map.md)、[变更日志](../CHANGELOG.md)和[交接](../HANDOFF.md)。本轮尝试表述一种感受，未定义新的模型字段或验收条件。PRD、ARCH、DESIGN、ROADMAP 与 DEVELOP 沿用现有版本。
 
