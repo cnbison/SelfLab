@@ -2505,6 +2505,8 @@ Codex 设想，预报者遇到险情总会来电。船工逐渐学会等待，�
 
 **一句话**　个体可能早已在行动中流露出一份关切，直到回顾往事才认出它，并开始考虑今后愿意怎样做。
 
+**保留的研究假设**　自我可能在明确的自我认识出现之前就已开始形成。通过反思，个体逐渐能够认识、理解并主动塑造正在形成的自我。[Bisen 同意保留这一假设](./discussions/2027-01-01-self-and-relations.md#retained-hypothesis)，尚待验证。
+
 **完整论证**
 
 [洞察 43](#insight-43)追问知道自己的影响后为何会开始在意。Bisen 问，个体是否在自我反思和回顾中意识到这一点。这个问题提醒我们，能说出关切的时刻可能晚于关切第一次影响选择的时刻。
@@ -2513,7 +2515,7 @@ Codex 设想，预报者原本只想弄清船工为何把沉默当成平安。�
 
 **证据边界**　反思是否帮助认出关切，要看这种认识能否经受其他经历的检验。反思是否参与形成新的取舍，要比较新情境中的行为。两者都不能凭一段自述确定，也没有解释最早的关切从何而来。
 
-**来源**　Bisen 的[提问及 Codex 的拟答](./discussions/2027-01-01-self-and-relations.md#reflection)、[意义生成研究稿 v0.4](./research/sge-core/SGE-Meaning-Genesis.md#reflection)。
+**来源**　Bisen 与 Codex 的[讨论](./discussions/2027-01-01-self-and-relations.md#reflection)、[意义生成研究稿 v0.4](./research/sge-core/SGE-Meaning-Genesis.md#reflection)。
 
 ---
 

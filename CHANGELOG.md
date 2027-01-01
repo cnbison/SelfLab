@@ -74,6 +74,7 @@
 
 ## [1.49.0] - 2027-01-01 在意与意识到自己在意
 
+- Bisen [同意保留](./discussions/2027-01-01-self-and-relations.md#retained-hypothesis)自我形成可能早于明确的自我认识、反思可参与塑造自我的假设。已在洞察 44 和研究稿第八节注明待验证。
 - [渡口续谈 v0.3](./discussions/2027-01-01-self-and-relations.md#reflection)与[洞察 44](./SGE-Key-Insights.md#insight-44)记录 Bisen 关于自我反思的提问及 Codex 的推论。[意义生成研究稿 v0.4](./research/sge-core/SGE-Meaning-Genesis.md#reflection)提出分别用旧事与新选择考察反思的作用。未改运行时或历史实验判据。
 
 ## [1.48.0] - 2027-01-01 共同经历与个人意义

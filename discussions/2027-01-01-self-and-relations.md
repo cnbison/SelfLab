@@ -78,6 +78,15 @@ Bisen 回应上轮的猜想和最后一问。
 
 **拟留下的下一问**　假如船工有了更可靠的办法，今后再也不用等它的电话，它愿意主动帮船工换过去吗？这能帮助辨认它在意的是船工有选择，还是自己被信赖。两者可以并存。没有把任何一种动机当作 Bisen 已确认的答案。
 
+<a id="retained-hypothesis"></a>
+## 续谈 · 保留自我形成与反思的假设
+
+Codex 在回复中提出以下假设。
+
+> 一个个体可能在尚未形成明确的自我认识之前，就已经在形成自我了。自我反思使这个正在生成的自我，逐渐成为它自身能够认识、理解和主动塑造的对象。
+
+Bisen 回应“这个假设可以保留”。该假设保留在[洞察 44](../SGE-Key-Insights.md#insight-44)与[意义生成研究稿第八节](../research/sge-core/SGE-Meaning-Genesis.md#reflection)，尚待验证。最初的关切怎样产生仍然开放。上文关于换用更可靠办法的追问是备选例子，未在上轮回复中提出。
+
 ## 产出
 
 v0.3 更新本记录、[意义生成研究稿第八节](../research/sge-core/SGE-Meaning-Genesis.md#reflection)、[洞察 44](../SGE-Key-Insights.md#insight-44)、[现状地图](../SGE-Status-Map.md)、[变更日志](../CHANGELOG.md)和[交接](../HANDOFF.md)。自我反思的作用是本轮提出的解释，尚未实测。
