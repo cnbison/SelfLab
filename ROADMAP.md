@@ -1,11 +1,11 @@
 # SGE（Self Genesis Engine）路线图
 
-文档版本：v0.1
-项目版本：[0.3.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.2
+项目版本：[1.42.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
-日期：2026-06-15
+日期：2026-06-15（最近修订 2026-12-31）
 
-状态：草案
+状态：当前研究方向见 Phase 3。历次实验的完成情况与研究假设的验证分开评估。
 
 > **版本约定**：项目级文档的"项目版本"以 [CHANGELOG.md](./CHANGELOG.md) 为权威源；"文档版本"为该文档自身的迭代号，两者独立管理。
 
@@ -349,7 +349,15 @@ Phase 3: 系统完善（当前 — M2.x 全完成 + 规划完成 + 实施中）
 
 **时间**：2026-06 起（Phase 2 通过后）
 
-**目标**：完善 SGE 系统，为下游应用做准备
+**当前研究目标（2026-12-31）**　验证一个个体能否从自己的经历中形成、坚持和修正判断。学生学习建模和教学教练退出 SelfLab 主线。下方 8 月时间线保留为历史记录，旧实验的执行完成与持续自我的证据分开评估。
+
+**待讨论的验证顺序**　详见[人工自我的初始条件](./discussions/2026-12-31-initial-conditions.md)。
+
+1. 记录当前 Agent 在没有个体历史时的选择，注明宿主指令、驱动力和默认目标。先核实事件传递与跨会话恢复。
+2. 比较亲自选择、被指定执行和旁观相同结果之后的行为，另外比较只给事实记录与恢复完整状态的效果。
+3. 改变继续行动的代价与证据，检查个体是否既能坚持也能改判。尚未选定要增加的驱动力。
+
+### 2026 年 8 月规划存档
 
 **当前状态（2026-08-13）**：**Phase 3.1 + Phase 3.2 pytest 部分 + Phase 3.3 student-digital-twin Runtime Demo 已完成；Phase 3.3 收窄决策已落地** —— M2.x 全部完成（M2.1 全阶段 + M2.2 三胞胎 1000 epoch v6 长程验证 + M2.3 个人真实测试）。Phase 3.1 三个 P0 模块完成（persistence + session + context_injection，CHANGELOG 1.32-1.36），Phase 3.2 pytest 框架化完成（14 模块 86% 覆盖，1.37-1.39），Phase 3.3 student-digital-twin Runtime Demo 完成（512 行设计 + 5 源文件 + 真实 LLM 验证，1.40.0 + 1.40.1）。**2026-08-13 Bisen 反思后决定收窄 Phase 3.3 范围** —— 从"应用 PoC 验证"重定义为"Runtime 可加载性验证"，teaching-ai-coach PoC 标记 M4+ 延后，详细讨论见 [discussions/2026-08-13-phase3-narrowing-decision.md](./discussions/2026-08-13-phase3-narrowing-decision.md)。
 
@@ -420,7 +428,7 @@ Phase 3: 系统完善（当前 — M2.x 全完成 + 规划完成 + 实施中）
 | Phase 3 Runtime 收尾报告 | 1 周 | ⏸ 待写 |
 | **Phase 3.3 实际投入** | **2 周** | Runtime Demo 完成；后续仅"收尾报告" |
 
-**Phase 3.2 收尾待办**（不在本次收窄范围，划为下次启动）：
+**Phase 3.2 原收尾待办**（2026 年 8 月计划）：
 - `sge/llm_cache.py` 实施 + 单元测试（0.5 天，省 API 成本）
 - `sge/prompts/` 目录 + version 管理（1 天，洞察 33 Runtime 抽象完整性待验证）
 

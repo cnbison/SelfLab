@@ -1,11 +1,11 @@
 # SGE（Self Genesis Engine）架构文档
 
-文档版本：v0.2
-项目版本：[1.31.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.3
+项目版本：[1.42.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
-日期：2026-06-15（最近修订 2026-08-11）
+日期：2026-06-15（最近修订 2026-12-31）
 
-状态：已对齐 CHANGELOG 1.25-1.31 架构修订（§1.5-1.8 Self Evolution Runtime / Transformation 协议族 / Experience Encoding / H_self 公式 A3）
+状态：本次修订初始条件和宿主分工。独立模型客户端仍为旧实验路径。
 
 > **版本约定**：项目级文档的"项目版本"以 [CHANGELOG.md](./CHANGELOG.md) 为权威源；"文档版本"为该文档自身的迭代号，两者独立管理。
 >
@@ -17,25 +17,21 @@
 
 ## 1.1 设计哲学
 
-SGE 的核心设计哲学是：**LLM 只是认知引擎，真正的"自我"存在于引擎内部的动态系统中。**
-
-这与 AiBeing 的 Genome v10 引擎一致——LLM 是表达工具，不是智能来源。SGE 在此基础上增加了三层 AiBeing 没有的模块：Value Layer、Identity Layer、Narrative Layer。
+当前 Agent 的大模型提供理解、推理和表达能力，也可能带入已有的行为倾向。SGE 负责维护个体的行动历史、预期、结果和判断变化。两者结合能否形成持续的功能性自我，是待验证的研究假设。参见[洞察 37](./SGE-Key-Insights.md#insight-37)。
 
 **金观涛的稳态/反馈框架**：SGE 的"自我"概念直接来自金观涛——**"自我"是通过反馈维持的稳态**（[SGE-Jin-Guantao-System-Philosophy.md](../research/sge-core/SGE-Jin-Guantao-System-Philosophy.md)）。SGE 的 17 步认知循环（[§2.2](./ARCH.md#22-核心数据流)）本质是**反馈系统**——包含正反馈（Identity + Narrative + Hebbian 强化当前自我）和负反馈（Value Layer EMA 抵抗偏离）。Identity Layer 是"稳态"的具体工程化——通过反馈维持的"我是谁"。
 
 **怀特海的动在/合生框架**：SGE 的"过程性自我"还来自怀特海过程哲学（[SGE-Whitehead-Process-Philosophy.md](../research/sge-core/SGE-Whitehead-Process-Philosophy.md)）。每个 Epoch 是**现实存在**（actual occasion）——有自己的主观目的（meta-value）和合生过程（Value + Identity + Narrative 同步更新）。
 
-**发育生物学类比**：SGE 的架构直接映射了人类从受精卵到婴儿的主体涌现过程——
+**发育类比**　从受精卵到个体成长的过程启发我们分开发育条件和发育结果。下表给出人工系统中可以分别检验的问题。
 
-| 发育生物学 | SGE 架构 | 作用 |
+| 研究对象 | 第零时刻可提供的条件 | 后续要验证的问题 |
 |-----------|---------|------|
-| 基因 | 元价值（真实、自由）+ LLM 基础能力 | 提供"成为主体的可能性空间" |
-| 母体环境 | Experience Generator | 提供"经历"的模拟版本 |
-| 细胞分化/组织形成 | Hebbian Learning + EMA | 系统自发地从简单走向复杂 |
-| 胎儿发育 | 1000 个 Epoch 的认知循环 | 渐进的主体涌现过程 |
-| 婴儿出生 | 身份结晶 + 叙事构建 | 主体涌现的完成 |
+| 行动归属 | 区分自己的动作、他人的动作与未知原因 | 能否据此发现自己反复出现的判断偏差？ |
+| 经历 | 可恢复的历史、行动预期和可观察结果 | 换会话后，过去的后果能否改变新选择？ |
+| 动机 | 已注明来源的初始倾向和选择机会 | 会继续追随、限制或修正哪些倾向？ |
 
-这个类比不是修辞，而是架构设计的直接依据——如果主体可以在 9 个月内从一个细胞涌现，那么 SGE 的目标是在 1000 个 Epoch 内从一个 LLM 涌现。
+1000 轮是可调整的观测时长。能否产生主观体验，无法从交互次数或身份文本推定。
 
 ## 1.2 架构全景
 
@@ -113,12 +109,7 @@ SGE 中存在两个并行的学习机制——**Hebbian Learning** 与 **Value L
 | **Cognitive Runtime** | 调用者调用运行时，运行时持续管理状态 | **（目前空白）** |
 | **Self Evolution Runtime** | 持续运行 + 持续优化自我认知 | **SGE 在此** |
 
-**SGE 的本质定位**：**Self Evolution Runtime（自我演化运行时）**——任何 LLM 加载 SGE 后获得持续运行、持续演化的"自我"能力，而不是调用一个 Memory 库。
-
-类比：
-- JVM 让任何字节码"活起来"
-- SGE 让任何 LLM"形成自我"
-- LLM 是认知引擎；SGE 是 Self Runtime；Self 在 Runtime 中涌现
+SGE 作为自我演化运行时维护主体状态。状态归属与模型调用方向可以分开设计。更换会话或宿主后，能否延续一个个体的判断，需要分别验证。
 
 ### 1.5.2 ECA 行业坐标系
 
@@ -137,9 +128,9 @@ SGE 中存在两个并行的学习机制——**Hebbian Learning** 与 **Value L
 | 旧定位 | 新定位 |
 |--------|--------|
 | SGE 是一个**库** | SGE 是一个**运行时** |
-| LLM 调用 SGE 的 Memory API | LLM 被 SGE 调用（提供认知计算） |
+| 旧实验由 SGE 调用独立模型客户端 | 日常交互拟由当前 Agent 调用 SGE 读写主体状态，用宿主模型推理 |
 | SGE 包名 "sge/" 暗示库 | SGE Runtime 是 sge/ 包的**主入口** |
-| Phase 3+ 是 SGE 的应用 | Phase 3+ 是 **Self Runtime 的产品化** |
+| Phase 3+ 探索下游应用 | 先检验个体历史能否改变后续选择 |
 
 ---
 

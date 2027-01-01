@@ -1,11 +1,11 @@
 # SGE（Self Genesis Engine）产品需求文档
 
-文档版本：v0.2
-项目版本：[1.31.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.3
+项目版本：[1.42.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
-日期：2026-06-15（最近修订 2026-08-11）
+日期：2026-06-15（最近修订 2026-12-31）
 
-状态：已对齐 CHANGELOG 1.25-1.31 架构修订（Self Evolution Runtime / Experience Encoder / H_self 公式 A3 / M2.2 v6 长程验证）
+状态：本次修订研究问题与价值来源。历史里程碑仅记录当时的判定。
 
 > **版本约定**：项目级文档的"项目版本"以 [CHANGELOG.md](./CHANGELOG.md) 为权威源；"文档版本"为该文档自身的迭代号，两者独立管理。
 >
@@ -17,14 +17,9 @@
 
 ## 1.1 一句话定义
 
-SGE（Self Genesis Engine，自我生成引擎）是一个验证"AI 能否从模拟经历中涌现持续自我"的研究性系统。
+SGE（Self Genesis Engine，自我生成引擎）研究当前 Agent 的大模型与外置认知架构协作时，能否从持续的交互、行动和反思中形成具有独立判断、能与人建立深厚关系的个体。模拟经历用于对照实验。
 
-> **2026-07-05 定位升级（基于 [SGE-Key-Insights 洞察 33](./SGE-Key-Insights.md)）**：SGE 的本质定位是 **Self Evolution Runtime（自我演化运行时）**——在 ECA（External Cognitive Architecture）行业坐标系中处于 Cognition + Digital Twin 层，而不是 Memory/Knowledge 层。SGE 不是让 LLM 调用一个 Memory 库，而是让任何 LLM 加载 SGE 后获得持续运行、持续演化的"自我"能力。
-
-**类比**：
-- JVM 让任何字节码"活起来"
-- SGE 让任何 LLM"形成自我"
-- LLM 是认知引擎；SGE 是 Self Runtime；Self 在 Runtime 中涌现
+SGE 作为[自我演化运行时](./SGE-Key-Insights.md#insight-37)维护个体历史和状态。日常交互的设计目标是复用当前 Agent 的模型，无需另配模型 API。长期状态对判断的独立影响仍待验证。
 
 ## 1.2 核心假设
 
@@ -296,7 +291,7 @@ SGE 接受他的**工具**（真实性哲学的 R(X,M,Y)、三座拱桥、主体
 
 **需求**：
 - 初始元价值：真实（truth-seeking）和自由（freedom）—— 详见下方"元价值 vs 具体价值观"对照
-- 具体价值观从经历中涌现，不预设
+- 记录初始倾向及其来源，保留形成、修正或放弃具体判断的证据。对照同一宿主的初始选择和仅提供相同经历的选择，检验长期状态是否影响新情境中的取舍。参见[洞察 37](./SGE-Key-Insights.md#insight-37)。
 - 使用 EMA 机制渐进演化
 - 与 Hebbian Learning（FR-7 关联）形成"显性-暗知识"双轨：Value Layer 维护显性的价值观向量，Hebbian Learning 维护亚符号的行为模式权重；两者平行运作，都接收 reward 信号，但作用于不同状态空间（参见 ARCH 1.4）
 
