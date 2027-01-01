@@ -6,13 +6,13 @@
 >
 > **更新机制**：每次大版本变更后更新（如 CHANGELOG 新增 minor version）。
 >
-> **最后更新**　2026-12-31 · [1.43.0](./CHANGELOG.md)
+> **最后更新**　2026-12-31 · [1.44.0](./CHANGELOG.md)
 
 ## 当前研究方向
 
 研究当前 Agent 与外置认知架构如何共同支持一个独立、持续成长的个体。先区分模型倾向、设计者给定的目标和个体经历产生的影响。六维价值全零时，提示仍带有默认目标。已完成[离线复核](./discussions/2026-12-31-initial-conditions.md#离线复核)，尚未验证自主关切或跨会话的持续自我。后续实验见[路线图](./ROADMAP.md#phase-3系统完善)。
 
-[最新讨论](./discussions/2026-12-31-curiosity-and-connection.md)追问个体能否从共同求知走向珍视一段关系。已提出区分求知、相处与关怀的思想实验，尚未选定原初驱动力。
+[共同观测的思想实验](./discussions/2026-12-31-curiosity-and-connection.md)区分求知、相处与关怀。[意义生成研究稿](./research/sge-core/SGE-Meaning-Genesis.md)进一步追问，经历能否改变个体认为什么才算把事情做成。[离线对照](./discussions/2026-12-31-meaning-genesis.md#offline-check)只检验了模板、回退和模拟评价器。新假说待验证，原初驱动力仍未选定。
 
 以下为 2026 年 8 月的历史记录。原有通过结论需按实验实际初始化方式复核，教学教练已退出主线。
 

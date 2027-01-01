@@ -1,7 +1,7 @@
 # SGE（Self Genesis Engine）产品需求文档
 
-文档版本：v0.3
-项目版本：[1.42.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.4
+项目版本：[1.44.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
 日期：2026-06-15（最近修订 2026-12-31）
 
@@ -228,7 +228,7 @@ SGE 接受他的**工具**（真实性哲学的 R(X,M,Y)、三座拱桥、主体
 
 **Experience Encoder**（2026-07-05 新增）：
 - 从 Event + 上下文（prior experience / value_vector）生成 Experience 对象
-- **Meaning 字段**：显式建模"这件事对我而言意味着什么"
+- **Meaning 字段**　记录“这件事对我而言意味着什么”。下方两项编码验收只检查当次解释。经历能否改变个体日后的取舍，需结合 FR-4 和 FR-5 另行研究，见[洞察 39](./SGE-Key-Insights.md#insight-39)。
 - Emotion 维度（valence/arousal）+ uncertainty 量化
 - 与 Reflection Layer 紧密连接（Meaning 是 Reflection 的输入）
 

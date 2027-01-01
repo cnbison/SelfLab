@@ -405,12 +405,20 @@
 
 - **定义**：Experience 的核心字段——"这件事对我而言意味着什么"。
 - **哲学对应**：海德格尔"此在的展开性"——意义不是事件本身的属性，而是此在与事件的关联方式。
-- **SGE 应用**：从 Event 编码为 Experience 时由 LLM 生成；是 Reflection Layer 的关键输入。
+- **SGE 应用**　编码事件时可由模型生成，也可由[模板](../sge/sge/experience.py#L89-L99)提供。当前[编排器](../sge/sge/orchestrator.py#L277-L304)将非空解读附到传给 Critic 的事件描述中。
 - **示例**：
   - 数学考试 72 分 → "我**不适合学数学**" 或 "我**还有进步空间**"
   - 朋友疏远 → "我**不擅长维护关系**" 或 "这段关系**本来就脆弱**"
-- **为什么关键**：**同一 Event 不同 Meaning → 不同 Memory 重要性 → 不同 Value Layer 更新 → 不同 Identity 演化**——这是 SGE 当前架构完全缺失的"解释分叉"机制。
+- **待验证的影响**　同一事件的不同解读能否改变记忆的重要性、价值更新与后续身份认同，需要分别检验。
 - **来源**：[SGE-Key-Insights 洞察 34](./../SGE-Key-Insights.md)
+
+<a id="meaning-genesis"></a>
+## 意义生成（Meaning Genesis）
+
+- **研究问题**　一件事怎样对某个个体变得重要？在什么条件下，这段经历又会改变它以后认为什么值得追求、怎样才算做成？
+- **与 Meaning 的关系**　`Experience.meaning` 保存当次解读。研究意义生成还需追踪前后的实际取舍、代价和改判条件。这里只讨论个体的关切，不据此判定主观体验。
+- **重心（Center of Gravity）**　Bisen 用来描述个体在冲突中优先保全什么的比喻。重心可以随时间和处境改变。它是待检验的推断，尚未定义为数值或 SGE 字段。
+- **来源**　[洞察 39](../SGE-Key-Insights.md#insight-39)与[研究稿](../research/sge-core/SGE-Meaning-Genesis.md)。
 
 ## Concept（概念）/ Concept Formation（概念形成）
 
@@ -500,5 +508,6 @@
 
 ## 九、修订日志
 
+- **2026-12-31**　区分 Meaning 字段与意义生成，注明重心的用法和证据范围。
 - **2026-07-05**：基于对 `research/cognitive-architecture/` 7 篇 ECA 对话存档的分析，新增第 §八节（含 11 个新术语：ECA、Self Evolution Runtime、Cognitive Runtime、Experience、Meaning、Concept、Transformation、Evolution Loop、Cognitive Entropy、H_self、CoALA、Neuroca、ECA 行业坐标系）。
 - **2026-06-22 及更早**：原 §一-§七（哲学、认知科学、价值观、架构、工程机制、缩写、经历 + 解释 = 人格）。

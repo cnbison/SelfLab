@@ -1,11 +1,11 @@
 # SGE（Self Genesis Engine）详细设计文档
 
-文档版本：v0.3
-项目版本：[1.42.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.4
+项目版本：[1.44.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
 日期：2026-06-15（最近修订 2026-12-31）
 
-状态：本次修订先验与发育类比的边界。候选动机尚未实施。
+状态：本次区分当次解读与后续取舍。候选动机尚未实施。
 
 > **版本约定**：项目级文档的"项目版本"以 [CHANGELOG.md](./CHANGELOG.md) 为权威源；"文档版本"为该文档自身的迭代号，两者独立管理。
 >
@@ -140,7 +140,7 @@ def generate_value_conflict(challenge_value: str, alternative_value: str) -> Lif
 
 ### 2.5.1 为什么需要 Experience Layer
 
-当前 SGE 的 Event Generator 直接产出 Event（纯事实），Memory Layer 直接存储 Event。**问题**：Event 不带解释、不带意义，Memory 存储的是"碎片化的事实集合"。
+仅存储 Event 会丢失个体对事件的理解。以下为经历编码的设计草案，已接入的部分见 §2.5.6。
 
 **Experience 才是认知对象**——它包含 Event + Context + Emotion + Goal + Action + Outcome + Reflection + **Meaning**。
 
@@ -162,9 +162,9 @@ class Experience:
     timestamp: float
 ```
 
-### 2.5.3 Meaning 字段：SGE 当前最关键的缺失
+### 2.5.3 Meaning 字段的证据范围
 
-**同一 Event 不同 Meaning → 不同 Memory 重要性 → 不同 Value Layer 更新 → 不同 Identity 演化**
+编码器可从模型回复或事件模板得到当次解读。比较不同解读时，先核对文本来源，再固定事件、初态和随机种子，单独替换解读，检查下游是否用到了它。即使当轮输出改变，也仍需在后续情境中检验取舍是否变化，见[意义生成研究稿](./research/sge-core/SGE-Meaning-Genesis.md)。
 
 | 场景 | Event | Experience.Meaning |
 |------|-------|---------------------|
@@ -217,7 +217,7 @@ def encode_experience(event: LifeEvent, prior_experience: Experience,
     )
 ```
 
-### 2.5.5 与下游模块的连接
+### 2.5.5 与下游模块的连接（设计目标）
 
 | 下游模块 | 消费 Experience 的哪个字段 |
 |---------|-------------------------|
@@ -232,8 +232,9 @@ def encode_experience(event: LifeEvent, prior_experience: Experience,
 | 阶段 | 状态 |
 |------|------|
 | M2.1 阶段 A-D | **未实施**（Event Generator 直接产出 Event，跳过 Experience） |
-| M2.2 1000 Epoch | **应作为优先补建项**——报告中体现 Meaning 字段变化轨迹 |
+| M2.2 1000 Epoch | 记录过第一人称解读样本，见 [ARCH §3.6.5](./ARCH.md#365-实施状态) |
 | M2.3 个人真实 | 验证"AI 的应然回答能否追溯到 Meaning 字段" |
+| 2026-12-31 复核 | [Step 2.5](./sge/sge/orchestrator.py#L277-L304) 把解读附在 Critic 的事件描述中。[模拟路径](./discussions/2026-12-31-meaning-genesis.md#offline-check)对相反解读给出相同增量 |
 
 ---
 

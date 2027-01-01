@@ -1,11 +1,11 @@
 # SGE（Self Genesis Engine）架构文档
 
-文档版本：v0.3
-项目版本：[1.42.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.4
+项目版本：[1.44.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
 日期：2026-06-15（最近修订 2026-12-31）
 
-状态：本次修订初始条件和宿主分工。独立模型客户端仍为旧实验路径。
+状态：本次核对经历编码的实现与证据范围。独立模型客户端仍为旧实验路径。
 
 > **版本约定**：项目级文档的"项目版本"以 [CHANGELOG.md](./CHANGELOG.md) 为权威源；"文档版本"为该文档自身的迭代号，两者独立管理。
 >
@@ -148,14 +148,14 @@ SGE 的 5 层架构（Memory / Reflection / Value / Identity / Narrative）已�
 
 | 编号 | 转换 | 输入 | 输出 | 当前实现位置 |
 |------|------|------|------|------------|
-| **T1** | **Experience Encoding** | Event | Experience（含 Meaning 字段） | **缺失 — 见 [§1.7](#17-experience-encoding-新增步骤) 与 [§3.6 Experience Layer 设计](#36-experience-layer-设计新增)** |
+| **T1** | **Experience Encoding** | Event | Experience（含 Meaning 字段） | [编排器 Step 2.5](./sge/sge/orchestrator.py#L277-L304)，见 [§3.6](#36-experience-layer-设计新增) |
 | **T2** | **Memory Consolidation** | Experience | Long-term Memory | Crystallization Gate（[DESIGN §5.1](./DESIGN.md)） |
 | **T3** | **Value Extraction** | Experience + Memory | Value Delta → ValueVector | Critic LLM（[DESIGN §3](./DESIGN.md)）+ Value EMA（[DESIGN §4.2](./DESIGN.md)） |
 | **T4** | **Identity Crystallization** | ValueVector + Key Memories | Identity Label | Identity Layer（[DESIGN §5.1](./DESIGN.md)） |
 | **T5** | **Narrative Building** | Identity + Crystallized Events | Narrative Text | Narrative Layer（[DESIGN §6.1](./DESIGN.md)） |
 | **T6** | **Reverse Rewrite**（Evolution Loop） | Narrative → Identity | Identity 修正 | **缺失 — 见 §1.8** |
 
-**T1（Experience Encoding）** 与 **T6（Reverse Rewrite）** 是当前 SGE 架构最关键的两个缺失，下文分别阐述。
+2026 年 7 月的设计提出补充 T1 与 T6。T1 已接入编排器，解读对后续选择的影响仍需单独验证。
 
 ### 1.6.2 Transformation 的工程含义
 
@@ -169,9 +169,9 @@ SGE 的 5 层架构（Memory / Reflection / Value / Identity / Narrative）已�
 
 > **本节为 2026-07-05 架构修订新增**（基于 [SGE-Key-Insights 洞察 34](./SGE-Key-Insights.md) 与 [Cognition-Pipeline-GPT.md §二](../research/cognitive-architecture/Cognition-Pipeline-GPT.md)）。
 
-### 1.7.1 当前架构的缺失
+### 1.7.1 引入经历编码的原因
 
-SGE 当前 17 步认知循环（[§2.2](#22-核心数据流)）从 Event Generator 直接产出 Event，然后跳到 Memory / Reflection。**Event 是事实，不是认知对象**。
+早期设计从 Event Generator 直接跳到 Memory / Reflection，缺少个体当时怎样理解事件的记录。
 
 **关键区分**：
 
@@ -180,11 +180,11 @@ SGE 当前 17 步认知循环（[§2.2](#22-核心数据流)）从 Event Generat
 | **Event** | 客观发生的事实，不带解释 | "今天数学考试 72 分" |
 | **Experience** | Event + Context + Emotion + Goal + Action + Outcome + Reflection + **Meaning** | "今天数学考试 72 分——我因为时间分配不好，导致后半部分不会做，所以成绩下降，以后应该先做简单题" |
 
-当前 SGE 的 Experience 是"附带产物"（由 Actor 行为选择 + Critic 价值冲击间接形成），不是显式结构。
+当前实现已有独立的 [Experience 数据结构](./sge/sge/experience.py#L41-L62)。上表给出概念模型，实际字段以代码为准。
 
 ### 1.7.2 修订方案
 
-在 17 步循环中插入 **Step 2: Experience Encoding**——从 Event + 上下文生成 Experience 对象（见 [§3.6 Experience Layer 设计](#36-experience-layer-设计新增)）。
+[编排器 Step 2.5](./sge/sge/orchestrator.py#L277-L304) 将事件与当前价值状态交给编码器，随后把非空的 `meaning` 附到传给 Critic 的事件描述中。下文概念流程将编码列为第 2 步。
 
 **关键字段——Meaning（意义）**：
 
@@ -194,11 +194,11 @@ SGE 当前 17 步认知循环（[§2.2](#22-核心数据流)）从 Event Generat
 | 朋友疏远 | "朋友没回我消息" | "我**不擅长维护关系**" 或 "这段关系**本来就脆弱**" |
 | 完成困难任务 | "任务完成" | "我**有韧性**" 或 "这次**只是侥幸**" |
 
-**同一 Event 不同 Meaning → 不同 Memory 重要性 → 不同 Value Layer 更新 → 不同 Identity 演化**
+研究假设是，同一事件的不同解读可能改变记忆的重要性、价值更新以及后来的身份认同。
 
-这是 SGE 当前架构完全缺失的"解释分叉"机制。
+这几段因果关系需要分别验证。[离线对照](./discussions/2026-12-31-meaning-genesis.md#offline-check)中，只改变解读文本，模拟 Critic 的输出保持相同。真实模型路径仍需另测。
 
-### 1.7.3 对 M2.x 实施的影响
+### 1.7.3 对 M2.x 实施的影响（原计划，实施记录见 §3.6.5）
 
 | 阶段 | 修订 |
 |------|------|
@@ -541,11 +541,11 @@ class Experience:
     timestamp: float
 ```
 
-### 3.6.2 Meaning 字段：当前架构最关键的缺失
+### 3.6.2 Meaning 字段与意义生成
 
-**同一 Event 不同 Meaning → 不同 Memory 重要性 → 不同 Value Layer 更新 → 不同 Identity 演化**。这是 SGE 当前架构完全缺失的"解释分叉"机制。
+下表演示同一事件可以有多种解读。[意义生成（Meaning Genesis）](./references/Glossary.md#meaning-genesis)进一步追问，这段经历有没有改变个体日后取舍的标准。仅凭字段内容无法判定，见[洞察 39](./SGE-Key-Insights.md#insight-39)。
 
-| 场景 | Event | Experience.Meanuing |
+| 场景 | Event | Experience.Meaning |
 |------|-------|---------------------|
 | 数学考试 72 分 | "考试 72 分" | "我**不适合学数学**" 或 "我**还有进步空间**" |
 | 朋友疏远 | "朋友没回我消息" | "我**不擅长维护关系**" 或 "这段关系**本来就脆弱**" |
