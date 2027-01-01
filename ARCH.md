@@ -1,11 +1,11 @@
 # SGE（Self Genesis Engine）架构文档
 
-文档版本：v0.5
-项目版本：[1.47.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.6
+项目版本：[1.53.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
 日期：2026-06-15（最近修订 2027-01-01）
 
-状态：本次澄清过程哲学类比与内部指标的适用范围。运行时设计未改。
+状态：本次澄清稳态类比的解释范围。运行时设计未改。
 
 > **版本约定**：项目级文档的"项目版本"以 [CHANGELOG.md](./CHANGELOG.md) 为权威源；"文档版本"为该文档自身的迭代号，两者独立管理。
 >
@@ -19,7 +19,9 @@
 
 当前 Agent 的大模型提供理解、推理和表达能力，也可能带入已有的行为倾向。SGE 负责维护个体的行动历史、预期、结果和判断变化。两者结合能否形成持续的功能性自我，是待验证的研究假设。参见[洞察 37](./SGE-Key-Insights.md#insight-37)。
 
-**金观涛的稳态/反馈框架**：SGE 的"自我"概念直接来自金观涛——**"自我"是通过反馈维持的稳态**（[SGE-Jin-Guantao-System-Philosophy.md](../research/sge-core/SGE-Jin-Guantao-System-Philosophy.md)）。SGE 的 17 步认知循环（[§2.2](./ARCH.md#22-核心数据流)）本质是**反馈系统**——包含正反馈（Identity + Narrative + Hebbian 强化当前自我）和负反馈（Value Layer EMA 抵抗偏离）。Identity Layer 是"稳态"的具体工程化——通过反馈维持的"我是谁"。
+**稳态与反馈**　项目借鉴[金观涛系统哲学的早期研究](./research/sge-core/SGE-Jin-Guantao-System-Philosophy.md)，提出个体某些特征可能通过反馈得以维持的假设。在[认知循环](./ARCH.md#22-核心数据流)中，可分别检查身份与叙事如何影响后续行为、Hebbian 权重和价值向量如何更新。仅凭 EMA 平滑或身份描述重复，无法判定个体在主动维持什么。
+
+**关系怎样影响个体**　[洞察 48](./SGE-Key-Insights.md#insight-48)提醒我们，稳定的合作可能长期靠其中一人单方面调整来维持。需要区分共同活动的结果、每个参与者所作的调整，以及个体用什么标准评价这项安排。即使结果未变，个体的[利弊范畴](./references/Glossary.md#scope)也可能发生变化。这个研究问题尚未转化为运行时规则。
 
 **过程哲学与个体的形成**　[早期研究](./research/sge-core/SGE-Whitehead-Process-Philosophy.md)借怀特海的“合生”理解单轮中价值、身份和叙事的变化。这是工程类比。按[洞察 42](./SGE-Key-Insights.md#insight-42)，还应考察跨越多轮的关系。以[渡口](./research/sge-core/SGE-Restructuring-Readiness.md#relations)为例，河水实际怎样涨、个体判断何时发报、船工收到消息时还能做什么，三件事可能与个体事后的叙述各有出入。设计评审时应分别核对这些事实的来源，保留未知结果。
 

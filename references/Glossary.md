@@ -421,6 +421,13 @@
 - **重心（Center of Gravity）**　Bisen 用来描述个体在冲突中优先保全什么的比喻。重心可以随时间和处境改变。它是待检验的推断，尚未定义为数值或 SGE 字段。
 - **来源**　[洞察 39](../SGE-Key-Insights.md#insight-39)与[研究稿](../research/sge-core/SGE-Meaning-Genesis.md)。
 
+<a id="scope"></a>
+## 利弊范畴
+
+- **研究用法**　个体判断一件事对自己有利或有弊时，会把哪些后果和关系纳入考虑。它可以把他人的处境看得很重要，同时承认对方有独立的愿望和选择权。
+- **辨别方法**　先区分知道了新事实、改变了对后果的预测、重新权衡已有理由，以及某件事开始独立影响取舍。单凭一次选择难以区分这些情况。利弊范畴可以扩展、收缩或重组，暂不规定为数值字段。
+- **来源**　[Bisen 的判断](../discussions/2027-01-01-self-and-relations.md#scope)与[研究稿第十二节](../research/sge-core/SGE-Meaning-Genesis.md#scope)。以上为本项目暂用的解释。
+
 ## Concept（概念）/ Concept Formation（概念形成）
 
 - **定义**：从大量具体实例中抽象出高阶类别的认知操作。
@@ -509,6 +516,7 @@
 
 ## 九、修订日志
 
+- **2027-01-01**　补充利弊范畴的研究用法，区分纳入哪些后果和怎样权衡已有理由。
 - **2027-01-01**　注明自我的工程模型与哲学问题各自的范围，澄清功能表现和经历可追溯性支持哪些判断。
 - **2026-12-31**　区分 Meaning 字段与意义生成，注明重心的用法和证据范围。
 - **2026-07-05**：基于对 `research/cognitive-architecture/` 7 篇 ECA 对话存档的分析，新增第 §八节（含 11 个新术语：ECA、Self Evolution Runtime、Cognitive Runtime、Experience、Meaning、Concept、Transformation、Evolution Loop、Cognitive Entropy、H_self、CoALA、Neuroca、ECA 行业坐标系）。
