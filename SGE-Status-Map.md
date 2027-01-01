@@ -6,7 +6,7 @@
 >
 > **更新机制**：每次大版本变更后更新（如 CHANGELOG 新增 minor version）。
 >
-> **最后更新**　2027-01-01 · [1.56.0](./CHANGELOG.md)
+> **最后更新**　2027-01-01 · [1.57.0](./CHANGELOG.md)
 
 ## 当前研究方向
 
@@ -37,6 +37,8 @@
 [洞察 50](./SGE-Key-Insights.md#insight-50)记录 Bisen 对双方主动维护合作的解释。[夜校续篇](./research/sge-core/SGE-Meaning-Genesis.md#mutual-care)进一步追问，两人能指望彼此配合后，敢为自己作出哪些新打算？当一方的发展会让原本的分工结束，另一方在乎什么？
 
 [洞察 51](./SGE-Key-Insights.md#insight-51)提出一个猜想，两人也许会改变对方觉得什么值得追究。[两次下游先涨水的记录](./research/sge-core/SGE-Meaning-Genesis.md#whose-question)用来追问，一方已经放下的疑问，怎样成了另一方还想自己查下去的问题？
+
+[洞察 52](./SGE-Key-Insights.md#insight-52)记录 Bisen 提到的生命情感。[渡口的清晨](./research/sge-core/SGE-Meaning-Genesis.md#life-feeling)尝试表达共同的过去如何留在个人对今天的感受里。人工个体是否有相应体验仍是开放问题。
 
 以下为 2026 年 8 月的历史记录。原有通过结论需按实验实际初始化方式复核，教学教练已退出主线。
 
