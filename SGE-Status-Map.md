@@ -6,7 +6,7 @@
 >
 > **更新机制**：每次大版本变更后更新（如 CHANGELOG 新增 minor version）。
 >
-> **最后更新**　2026-12-31 · [1.45.0](./CHANGELOG.md)
+> **最后更新**　2026-12-31 · [1.46.0](./CHANGELOG.md)
 
 ## 当前研究方向
 
@@ -15,6 +15,8 @@
 [共同观测的思想实验](./discussions/2026-12-31-curiosity-and-connection.md)区分求知、相处与关怀。[意义生成研究稿](./research/sge-core/SGE-Meaning-Genesis.md)进一步追问，经历能否改变个体认为什么才算把事情做成。[离线对照](./discussions/2026-12-31-meaning-genesis.md#offline-check)只检验了模板、回退和模拟评价器。新假说待验证，原初驱动力仍未选定。
 
 [洞察 40](./SGE-Key-Insights.md#insight-40)记录 Bisen 的修正。一个人可以成为“我”的一部分，同时拥有独立的生活。进一步的问题是，他能否改变我对共同往事的理解。
+
+[全面重构的条件](./research/sge-core/SGE-Restructuring-Readiness.md)仍在讨论。[洞察 41](./SGE-Key-Insights.md#insight-41)提出分别考察会话接续、经历对个人判断的影响、对特定他人的关切。先确定这三种表现分别支持什么结论，再改正式验收标准。
 
 以下为 2026 年 8 月的历史记录。原有通过结论需按实验实际初始化方式复核，教学教练已退出主线。
 
