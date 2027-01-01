@@ -6,7 +6,7 @@
 >
 > **更新机制**：每次大版本变更后更新（如 CHANGELOG 新增 minor version）。
 >
-> **最后更新**　2027-01-01 · [1.51.0](./CHANGELOG.md)
+> **最后更新**　2027-01-01 · [1.52.0](./CHANGELOG.md)
 
 ## 当前研究方向
 
@@ -27,6 +27,8 @@
 [洞察 45](./SGE-Key-Insights.md#insight-45)提出在反思之前，共同活动中经常一起出现的结果可能逐渐获得各自的分量。[船工回信的例子](./research/sge-core/SGE-Meaning-Genesis.md#first-concern)区分取得读数、收到回应和对方平安到岸。这是待讨论的解释。
 
 [洞察 46](./SGE-Key-Insights.md#insight-46)追问对他人的关切与对自己的要求能否有共同的来历。[末班车的例子](./research/sge-core/SGE-Meaning-Genesis.md#last-bus)考察预报者何时会为了船工放弃加测。尚未验证。
+
+[洞察 47](./SGE-Key-Insights.md#insight-47)沿 Bisen 的系统论提议建立[渡口利弊关联模型](./research/sge-core/SGE-Meaning-Genesis.md#feedback)。[可调算例](./experiments/analysis/phase3_ferry_feedback.html)说明只追求信息也可能在最后一晚收手。旧经验能否进一步改变个体的评价标准，仍待研究。
 
 以下为 2026 年 8 月的历史记录。原有通过结论需按实验实际初始化方式复核，教学教练已退出主线。
 

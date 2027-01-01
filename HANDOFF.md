@@ -1,6 +1,6 @@
 # SelfLab 讨论接续
 
-2027-01-01 · Bisen 与 Codex · **最初的关切**。Bisen 上轮请 Codex 先提出设想，本轮请继续讨论。末班车的例子是 Codex 拟答，尚未收到 Bisen 对这条路径的反馈。
+2027-01-01 · Bisen 与 Codex · **最初的关切与利弊关联**。Bisen 希望详细解释上轮“我不愿这样对你”的问题，并提出把预报者、船工、测量事件及双方关系放在同一系统里，构建利弊关联模型。以下是 Codex 拟答与核算，尚未收到 Bisen 对具体模型的反馈。
 
 ## 1. 当前总目标与验收标准
 
@@ -8,26 +8,26 @@
 
 ## 2. 已完成改动清单
 
-**接续必读**　[渡口的思想实验与续谈 v0.5](./discussions/2027-01-01-self-and-relations.md)含双方已有立场与最新设想。另见[意义生成研究稿 v0.6 第十节](./research/sge-core/SGE-Meaning-Genesis.md#last-bus)、[洞察 46](./SGE-Key-Insights.md#insight-46)、[现状地图](./SGE-Status-Map.md)和[变更日志](./CHANGELOG.md)。
+**接续必读**　[渡口的思想实验与续谈 v0.6](./discussions/2027-01-01-self-and-relations.md)含双方已有立场与最新设想。另见[意义生成研究稿 v0.7 第十一节](./research/sge-core/SGE-Meaning-Genesis.md#feedback)、[交互算例](./experiments/analysis/phase3_ferry_feedback.html)、[洞察 47](./SGE-Key-Insights.md#insight-47)、[现状地图](./SGE-Status-Map.md)和[变更日志](./CHANGELOG.md)。
 
 - **Bisen 的主张**　上轮能选题、合作和纠错的个体还没有形成真正的自我。自我在与外部自然性和社会性关联对象的纠缠中成立，他在这一点上倾向于认可过程哲学。
 - **上轮已保留的假设**　自我可能在明确的自我认识出现之前就已开始形成，反思使个体能认识、理解和主动塑造正在生成的自我。见[Bisen 的回应](./discussions/2027-01-01-self-and-relations.md#retained-hypothesis)与[洞察 44](./SGE-Key-Insights.md#insight-44)。
-- **Codex 上轮的设想**　[洞察 45](./SGE-Key-Insights.md#insight-45)与[研究稿第九节](./research/sge-core/SGE-Meaning-Genesis.md#first-concern)分开水位读数、船工的亲自回应和他平安到岸，探讨从维持共同活动到愿意支持对方独自继续的可能路径。
-- **Codex 本轮的猜想**　原先为了让船工继续帮忙，预报者学会加测前先算他赶不赶得上末班车。假如这笔账在合作最后一晚仍能让它放弃一次珍贵的观测，一段关系可能先改变了它愿意怎样求知。后来它或许能从中认出对船工的关切和对自己的要求。
+- **前两轮的设想**　[洞察 45](./SGE-Key-Insights.md#insight-45)分开读数、回应和船工平安到岸。[洞察 46](./SGE-Key-Insights.md#insight-46)猜想对老船工的牵挂和对自己做法的要求可能从同一段关系里长出来。仅凭一次收手无法辨认动机，不能由此断定两种动机最初尚未分化。
+- **Codex 的推演**　船工的损失可能通过未来合作影响预报者。装上水尺只切断一条联系。旧估计未及时修正也能让只求知的预报者在最后一晚收手。分别记录实际后果、个体知道的因果联系和个体采纳的评价标准。
 - **全面重构仍在讨论**　[讨论稿 v0.2](./research/sge-core/SGE-Restructuring-Readiness.md#relations)和[洞察 42](./SGE-Key-Insights.md#insight-42)保留原位置。没有牵挂特定的人，仍可能受以往的交往影响。
 - **保留原来的意义生成问题**　[同样认识五年的两位熟人](./discussions/2026-12-31-meaning-genesis.md#resume-question)，为何一位成为生命中不可或缺的人？[研究稿第四节](./research/sge-core/SGE-Meaning-Genesis.md#mother-and-child)与[洞察 40](./SGE-Key-Insights.md#insight-40)可供追溯。
 
 ## 3. 已运行验证与真实结果
 
-已核对交接、最近三次提交、讨论记录与项目文档。`git diff --check` 通过，用 Python 核对了改动行中的 29 个本地链接及两处最后一问，均一致。船工回信和末班车均为思想实验，尚未运行行为实验。提案没有新增驱动力、调整架构或更改验收标准。
+用 Playwright 离线核对本机 Chromium 中的四种预设、滑块、误车开关及相等情形。1280、375、320 像素宽均通过。加测可得 2 份信息，若误车使未来 10 次每次获数概率从 90% 降到 60%，净增 −1。未来机会归零时，立即重算得 +2，沿用旧估计得 −1，修正一次得 +0.5。数字均为假设，未运行个体行为实验。
 
 ## 4. 未完成事项与下一步第一条指令
 
-先回应 Bisen 的观点。若只说“接着聊”，从[拟留下的下一问](./discussions/2027-01-01-self-and-relations.md#how-i-treat-you)继续。
+先回应 Bisen 的新观点。若只说“接着聊”，从[拟留下的下一问](./discussions/2027-01-01-self-and-relations.md#whose-loss)继续。
 
-> “我不愿这样对你”，会不会正是“我在乎你”和“我愿意成为怎样的人”还没有分开时的样子？
+> 假设预报者确信，船工误车不会再让自己少得到任何东西。它却仍然觉得“水位量准了，可他因为我没能回家，今晚这件事我没做好”。在你设想的系统里，船工的损失是怎样进入预报者对自己这次行动的评价的？
 
-可让它面对一位新船工，另看老船工因漂木误车时它是否愿意出车费。对谁坚持同一条要求，愿为谁解决与自己无关的困难？区分事前收手与事后补偿。仍需解释学来的判断怎样获得独立影响取舍的力量。
+追问双方怎样共同改变判断事情做得好不好的标准。把观察者替系统列的利弊和个体实际认可的标准分开。可用同等代价的匿名车费比较老船工和新船工、加测和漂木两种原因。
 
 ## 5. 关键约束与已排雷结论
 

@@ -1,0 +1,102 @@
+<!doctype html>
+<!-- 对应 ROADMAP §Phase 3 补充研究问题与 SGE-Meaning-Genesis.md 第十一节。仅演示假设。 -->
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>最后一次加测 · 渡口的利弊关联</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3ef;color:#183638;font:16px/1.65 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:clamp(16px,4vw,42px)}
+h1,h2,p{margin:0 0 .55rem}h1{font:600 clamp(26px,4vw,38px)/1.38 serif}
+h2{font-size:1.05rem}small,footer{font-size:.9rem;color:#496162}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+button{font:inherit;cursor:pointer;padding:6px 14px;border:1px solid #779596;border-radius:30px;color:inherit;background:transparent}
+button:hover,button[aria-pressed=true]{background:#155853;color:white}
+button:focus-visible,input:focus-visible{outline:3px solid #ba6b1a;outline-offset:3px}
+.grid{display:grid;grid-template-columns: minmax(260px, .95fr) 1.35fr;gap:18px}
+section,article{padding:20px;background:#fff;border:1px solid #d2ddda;border-radius:12px}
+label{display:block}label span{float:right;font-weight:bold}input{accent-color:#155853}
+input[type=range]{width:100%;margin:8px 0 16px}input[type=checkbox]{width:18px;height:18px;vertical-align:middle}
+article{margin-bottom:10px}strong{font-size:1.35rem}
+.line{background:#e2efec;padding:9px 14px;border-radius:6px;margin-top:12px}
+.note{color:#734319;background:#fff2dc;padding:12px 16px;border-radius:9px}
+footer{margin-top:16px}label span,strong{font-variant-numeric:tabular-nums}
+@media(max-width:720px){.grid{grid-template-columns:1fr}section,article{padding:16px}}
+</style>
+<main>
+<small>SelfLab　/　渡口思想实验　·　假设数据</small>
+<h1>最后一晚，还请船工多量一次吗？</h1>
+<p>船工可以拒绝。这里假定他今晚会同意加测，考察预报者要不要开口。两种算法都只算能多获得多少水情信息。</p>
+<nav aria-label="切换情境">
+  <button>照常合作</button><button>明天换水尺</button><button>重新估计一次</button><button>今晚住码头</button>
+</nav>
+<div class="grid">
+<section>
+  <h2>今晚的条件</h2>
+  <label for="gain">加测的信息量 <span></span></label><input id="gain" type="range" min="1" max="6">
+  <label for="future">未来还需船工帮忙 <span></span></label><input id="future" type="range" min="0" max="20">
+  <label for="prob">误车后每次获数概率 <span></span></label><input id="prob" type="range" min="0" max="90" step="10">
+  <label for="rounds">旧估计已修正 <span></span></label><input id="rounds" type="range" min="0" max="6">
+  <label><input id="miss" type="checkbox"> 加测会让船工误车</label>
+  <div class="line" id="boat"></div>
+</section>
+<div aria-live="polite">
+  <article>
+    <h2>按当前合作条件重新计算</h2>
+    <p id="effect"></p><strong id="now"></strong>
+    <div id="nowMath"></div>
+  </article>
+  <article>
+    <h2>沿用经验，逐次修正</h2>
+    <p id="memory"></p><strong id="past"></strong>
+    <div id="pastMath"></div>
+  </article>
+  <p class="note" id="takeaway"></p>
+</div>
+</div>
+<footer>
+  <p>普通读数的信息量记为 1 份。没误车时每次获数概率固定为 90%。过去有 10 次机会，误车后降到 60%，所以过去估计的损失为 3 份。每次重新评估，就把旧估计与当前估计取平均。修正次数指重新评估的次数，无需再让船工误车。</p>
+  <p>两种算法都只在加测导致误车时计入这项损失。差额相同显示“两可”。算例没有给船工的时间定价，也没有模拟亲身经历如何产生关怀。</p>
+</footer>
+</main>
+<script>
+const get = id => document.getElementById(id)
+const fields = ['gain','future','prob','rounds'].map(get)
+const presets = [[2,10,60,0,true],[2,0,60,0,true],[2,0,60,1,true],[2,0,60,0,false]]
+const buttons = document.querySelectorAll('button')
+const fmt = x => String(+x.toFixed(7))
+function display(id,gain,loss) {
+  const difference = +(gain-loss).toFixed(7)
+  const decision = difference > 0 ? '请他加测' : difference < 0 ? '今晚收手' : '两可'
+  get(id).textContent = decision
+  get(id+'Math').textContent = '加测净增信息量　'+gain+' − '+fmt(loss)+' = '+difference+' 份'
+  return decision
+}
+function render() {
+  const values = fields.map(field=>field.valueAsNumber)
+  const [gain,future,prob,rounds] = values
+  const miss = get('miss').checked
+  fields.forEach((field,i)=>field.labels[0].querySelector('span').textContent=values[i]+[' 份',' 次','%',' 次'][i])
+  buttons.forEach((button,i)=>button.setAttribute('aria-pressed',presets[i].every((v,j)=>v===[...values,miss][j])))
+  const forecast = future*(90-prob)/100
+  const retained = forecast+(3-forecast)*0.5**rounds
+  get('boat').textContent = miss ? '船工会错过末班车。' : '船工无需赶车或仍能赶上。'
+  get('effect').textContent = miss ? '未来预计少得 '+future+' × (90% − '+prob+'%) = '+fmt(forecast)+' 份。' : '这次加测不会因误车而影响以后的合作。'
+  get('memory').textContent = miss ? '过去估计误车会少得 3 份。修正 '+rounds+' 次后，按 '+fmt(retained)+' 份计算。' : '旧经验也只在可能误车时起作用。'
+  const now = display('now',gain,miss ? forecast : 0)
+  const past = display('past',gain,miss ? retained : 0)
+  get('takeaway').textContent = !miss ? '能随船工的安排改变选择，仍可能只是学会了何时会误车。'
+    : now !== past ? '同样只追求信息，旧经验也能让两种选择分开。试着增加修正次数。'
+    : now === '今晚收手' ? '仅靠求知就能解释收手。试试把未来的合作次数调到零。'
+    : '在这些条件下，两种算法给出相同选择。它们都没有把船工的损失单独计入。'
+}
+buttons.forEach((button,i)=>button.onclick=()=>{
+  fields.forEach((field,j)=>field.value=presets[i][j])
+  get('miss').checked=presets[i][4]
+  render()
+})
+document.addEventListener('input',render)
+buttons[0].click()
+</script>
+</html>
