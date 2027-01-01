@@ -1,7 +1,7 @@
 # SGE（Self Genesis Engine）产品需求文档
 
-文档版本：v0.7
-项目版本：[1.59.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.8
+项目版本：[1.60.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
 日期：2026-06-15（最近修订 2027-01-01）
 
@@ -456,6 +456,8 @@ Bisen 提出的[关系视角](./SGE-Key-Insights.md#insight-42)要求从一开�
 ## 当前研究判据（理论草案）
 
 按[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#criteria)逐项报告可接续、经历的作用、可修订的判断、具体关切与关系。近期先看前三项。要求能追溯原选择与迟到的证据，比较新情境中有代价的行动，并检验个体是否对可靠反证和无关改口作不同处理。参见[对照及判读](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#contrast)。
+
+**自我成长的边界**　若个体只能改进做法，始终不能重审衡量成败的标准，按[Bisen 的判断](./SGE-Key-Insights.md#insight-54)，这种改进不算自我成长。只看到行动改变时，报告实际观察到的学习效果即可。是否有重审能力、是否行使、是否改变原标准分别核对，见[撤销考核的对照](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#review)。
 
 **旧版验收的范围**　以下 §6.1 至 §6.3 保留当时的阈值、报告及判断用语，用于复核历史实验。历史通过不等于新研究目标已经达成。向量和自我认知熵仅描述内部状态。
 

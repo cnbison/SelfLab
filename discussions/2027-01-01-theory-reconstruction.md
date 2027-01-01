@@ -1,6 +1,6 @@
 # 全面重构第一阶段 · 什么使一个判断成为自己的判断
 
-2027-01-01 · Bisen 与 Codex · v0.1 · 接续[何时着手重构](./2027-01-01-self-and-relations.md#when-to-start)
+2027-01-01 · Bisen 与 Codex · v0.2 · 接续[何时着手重构](./2027-01-01-self-and-relations.md#when-to-start)
 
 ## Bisen 的决定
 
@@ -23,7 +23,7 @@ Bisen 关心一个有自己生活方向、又能与人建立深厚关系的人�
 首稿给出了三种比较条件。无历史的表现说明宿主原本会怎么选。只读记录与它的差别说明提供材料的作用。恢复长期状态与只读同一份记录的差别，才可能说明额外状态的贡献。还要检验亲历与旁观、可靠反证与无关改口、原有收益消失后的代价。最简单的竞争解释始终保留，个体可能只更新了对后果的预测。
 
 <a id="standard"></a>
-## 拟交给 Bisen 的第一问
+## 第一问
 
 两个预报者听完船工的说明，下次都提前发报。甲学会更准确地估计沉默会造成的损失。乙开始认为，即使最后两条船都能平安靠岸，自己有没有给船工留下选择的余地，也关系到这次预报做得好不好。要区分两者，可以让所有人都知道两种安排的安全和收益相同，提前说明会让预报者放弃一份自己想要的读数。再查过去它在知道同样事实时如何取舍。
 
@@ -31,7 +31,35 @@ Bisen 关心一个有自己生活方向、又能与人建立深厚关系的人�
 
 Codex 暂时会把甲记作学会了新的预测，把乙视为值得进一步检验的价值判断变化。两种变化可以同时发生。即使乙愿意付代价，也还可能原本就有这项偏好。这一问关系到应该怎样描述研究进展，暂不把“必须改变标准”定为通过条件。
 
+<a id="growth"></a>
+## 续谈 · 只会改进做法，算不算自我成长
+
+**Bisen 的回答**
+
+> 我不认可是自我的成长
+
+上一问有一个关键限定，个体从来没有能力重新审视衡量成败的标准。Bisen 排除了这种情况下的做法改进。这并未规定每一次成长都必须更换标准，也未判定能重审就已经发生了成长。
+
+**Codex 对首稿的修订**　原来的渡口检验可以保留。它能考察一次经历是否改变了后来的预测或行动。即使预报者每次都能选到损失更小的方案，也可能一直只在回答“怎样才能做得更好”。它能不能反过来问“我一直拿什么来算好，这个标准合适吗”，需要另外考察。一次没看见它重审，也不能断定它永远做不到。
+
+### 渡口撤掉了一条规程
+
+设想换一个版本的渡口。旧规程要求，预报要给船工留下决定是否离岸的时间。起初，预报者只因考核有这一项才照做。后来渡口撤掉这一项，只考核水位报得准不准。
+
+预报者有理由重新考虑。早报可能让人白等，晚报可能让人来不及决定。它回看几次两难的经历，听过船工的异议，最后仍然认为，消息准到足以说明风险时，就该给船工留下选择的时间。为此，它愿意承受少拿一次高分的代价。
+
+原来规程里的那句话，它今天仍然认可。我的猜想是，一段成长可能发生在它逐渐有了自己的理由去坚持这句话的过程中。撤掉考核后照旧也可能是习惯。反过来，考核一改就跟着改，标准的内容虽然换了，同样可能只是服从。见[证据说明第五节](../research/sge-feasibility/SelfLab-Judgment-Evidence.md#review)。
+
+<a id="own-reasons"></a>
+## 拟留下的下一问
+
+> 如果一条原本由别人规定的标准，经过它自己的经历和审视，成了它有理由坚持、也愿意为之付出代价的标准，尽管标准的内容没变，你会把这个过程算作自我的成长吗？
+
+“审视”暂不要求它能用语言说出这段思考。保留[自我形成可能先于明确自我认识](./2027-01-01-self-and-relations.md#retained-hypothesis)的假设。上面的情形和解释是 Codex 提案，尚待回应。
+
 ## 本轮产出与核对
+
+v0.2 补记 Bisen 的判断，修订[纲领第五节](../research/sge-core/Artificial-Self-Research-v0.3.md#growth)、[证据说明](../research/sge-feasibility/SelfLab-Judgment-Evidence.md#review)、[洞察 54](../SGE-Key-Insights.md#insight-54)、[术语表](../references/Glossary.md#individual-history)、[PRD](../PRD.md#research-criteria)、[路线图](../ROADMAP.md#theory-reconstruction)、[现状地图](../SGE-Status-Map.md)、[变更日志](../CHANGELOG.md)和[交接](../HANDOFF.md)。ARCH、DESIGN、DEVELOP 已把旧机制和研究结论分开，无需改动。未做新实验。
 
 - [研究纲领 v0.3](../research/sge-core/Artificial-Self-Research-v0.3.md)与[证据说明 v0.1](../research/sge-feasibility/SelfLab-Judgment-Evidence.md)给出完整论证、历史证据和第一项检验。保留[重构条件讨论稿](../research/sge-core/SGE-Restructuring-Readiness.md)与[旧三目标](../SGE-Research-Goal-Reflection.md)的出处。
 - [README](../README.md)、[现状地图](../SGE-Status-Map.md)、[路线图](../ROADMAP.md#theory-reconstruction)、[PRD](../PRD.md#research-criteria)、[术语表](../references/Glossary.md#individual-history)与[洞察集](../SGE-Key-Insights.md#insight-53)同步本阶段的范围。修复[初始条件讨论](./2026-12-31-initial-conditions.md)对旧元价值表的定位。

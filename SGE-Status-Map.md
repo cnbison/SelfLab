@@ -6,11 +6,13 @@
 >
 > **更新机制**：每次大版本变更后更新（如 CHANGELOG 新增 minor version）。
 >
-> **最后更新**　2027-01-01 · [1.59.0](./CHANGELOG.md)
+> **最后更新**　2027-01-01 · [1.60.0](./CHANGELOG.md)
 
 ## 当前研究方向
 
-**全面重构第一阶段已启动。** Bisen 同意进入理论重构。[人工自我研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)与[旧证据和首项检验](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)是待讨论的首稿。[洞察 53](./SGE-Key-Insights.md#insight-53)区分过去的行动归属、经历起了什么作用、现在是否仍认可旧理由。架构选型与实验实施还未开始。
+[洞察 54](./SGE-Key-Insights.md#insight-54)记录理论首稿的第一条反馈。Bisen 不把只能改进做法、始终不能重审成败标准的变化算作自我成长。下一问见[规程撤销后仍然坚持](./discussions/2027-01-01-theory-reconstruction.md#own-reasons)。
+
+**全面重构第一阶段已启动。** Bisen 同意进入理论重构。[人工自我研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)与[旧证据和首项检验](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)已补入这条边界。[洞察 53](./SGE-Key-Insights.md#insight-53)区分过去的行动归属、经历起了什么作用、现在是否仍认可旧理由。架构选型与实验实施还未开始。
 
 研究当前 Agent 与外置认知架构如何共同支持一个独立、持续成长的个体。先区分模型倾向、设计者给定的目标和个体经历产生的影响。六维价值全零时，提示仍带有默认目标。已完成[离线复核](./discussions/2026-12-31-initial-conditions.md#离线复核)，尚未验证自主关切或跨会话的持续自我。后续实验见[路线图](./ROADMAP.md#phase-3系统完善)。
 
