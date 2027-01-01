@@ -6,7 +6,7 @@
 >
 > **更新机制**：每次大版本变更后更新（如 CHANGELOG 新增 minor version）。
 >
-> **最后更新**　2027-01-01 · [1.54.0](./CHANGELOG.md)
+> **最后更新**　2027-01-01 · [1.55.0](./CHANGELOG.md)
 
 ## 当前研究方向
 
@@ -33,6 +33,8 @@
 [洞察 48](./SGE-Key-Insights.md#insight-48)记录 Bisen 认同的假设，个体的利弊范畴会随关系系统的演化而改变。[船工的夜课](./research/sge-core/SGE-Meaning-Genesis.md#scope)追问，合作看起来很稳定时，谁在为它调整自己的生活？怎样辨认个体评价这段关系的标准是否发生了变化？
 
 [洞察 49](./SGE-Key-Insights.md#insight-49)记录 Bisen 的纠正。测量不中断，双方的利弊仍可能不对等。让双方都能调整计划，合作可能更稳。个体也可能明知而不为。[船工不能再请假的例子](./research/sge-core/SGE-Meaning-Genesis.md#balance)追问关系的改善能否先于个人评价标准的改变。
+
+[洞察 50](./SGE-Key-Insights.md#insight-50)记录 Bisen 对双方主动维护合作的解释。[夜校续篇](./research/sge-core/SGE-Meaning-Genesis.md#mutual-care)进一步追问，两人能指望彼此配合后，敢为自己作出哪些新打算？当一方的发展会让原本的分工结束，另一方在乎什么？
 
 以下为 2026 年 8 月的历史记录。原有通过结论需按实验实际初始化方式复核，教学教练已退出主线。
 
