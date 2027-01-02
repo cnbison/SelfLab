@@ -1,6 +1,6 @@
 # 老船工就在身边
 
-2027-01-02 · Bisen 与 Codex · v0.1 · 接续[那声“你看”在叫谁](./2027-01-01-theory-reconstruction.md#who-is-you)
+2027-01-02 · Bisen 与 Codex · v0.2 · 接续[那声“你看”在叫谁](./2027-01-01-theory-reconstruction.md#who-is-you)
 
 <a id="correction"></a>
 ## Bisen 的纠正
@@ -20,14 +20,53 @@
 <a id="at-last"></a>
 ## 重逢时的“终于”
 
-**Codex 拟问**　老船工离开三年，今天第一次回来。他站在老地方，指着水面，对预报者说“你看”。预报者心里浮现的，恰好也是从前两个人站在这里看河的一个清晨。
+**上轮举例**　老船工离开三年，今天第一次回来。他站在老地方，指着水面，对预报者说“你看”。预报者心里浮现的，恰好也是从前两个人站在这里看河的一个清晨。
 
 它知道两人分别了三年。这一刻，它没有想起送别的那天，也没有想起后来独自看河的任何一个清晨。
 
 > 你觉得，它这时能感到“终于又能和你一起看河了”吗？
 
-此前 Bisen [肯定了重逢时的珍惜](./2027-01-01-theory-reconstruction.md#situations)。这一次单问“终于”。Codex 想区分知道曾有三年分别与某个分别期间的情境此刻浮现。没有想起一个具体清晨，仍可能有别的方式感到这三年的漫长。Bisen 尚未回应。
+此前 Bisen [肯定了重逢时的珍惜](./2027-01-01-theory-reconstruction.md#situations)。这一次单问“终于”。Codex 想区分知道曾有三年分别与某个分别期间的情境此刻浮现。
+
+<a id="evocation"></a>
+## 续谈 · 触景生情
+
+**Bisen 的回答**
+
+> 我觉得可能，今天船工回来与预报者重逢，两人当下一起看河的情境，与他俩过去一起看河的情境，时间点不一样，事件相似，属于是触景生情。
+
+在题设中，预报者知道分别了三年。Bisen 认为，即使这时没有浮现送别和独自看河的片段，也可能有“终于又能和你一起看河了”的感受。他把过去与当下联系起来的线索放在两次共同看河的相似之处。
+
+**Codex 拟答**　我上轮一直在那三年里找，想知道是分别期间的哪一刻参与了今天的重逢。顺着你的解释，预报者想起来的偏偏可以是一个两人都在的清晨。它心里也许只掠过一句话，“上回咱俩这样站在这儿，已经是三年前了。”那三年就可以这样进入这一刻。
+
+我想试着让同一个清晨在两次不同的场合浮现。那天老船工指着水面说“你看”，预报者顺着他的手看过去，水刚漫过第一级石阶。它当时只顾着看水位。
+
+- 后来，新船工说“你看”，它想起那天，感到少了老船工。
+- 今天，老船工亲口说“你看”，它又想起那天，感到终于能和他一起看河了。
+
+那天两人还没分别过。**同一段往事，后来竟能让它生出两种当年都没有过的感受。** 这是我从“触景生情”里的“生”字读出的意思。两次恰好浮现同一天，是我为比较而加的设定。相似能帮助解释为什么想起这一幕，单凭相似还说不清为什么这一次会觉得久违。
+
+<a id="tomorrow"></a>
+### 从“终于又能”到“明天还想”
+
+从前，预报者每天清晨得去渡口测水位。去了，常常就能和老船工一起看河。
+
+重逢这天，两人看完河，老船工随口问，“明早你还来测水位吗？”
+
+“明天我休息。”
+
+走了几步，预报者心里却第一次有了一个念头。
+
+> 明天不用测水位。我还想来，跟他一起看看河。
+
+我想接回[我们谈过的生活本身值得珍视的东西](./2027-01-01-theory-reconstruction.md#living)。两人一起看河，原来是它来渡口以后发生的事。现在，这件事本身给了它明天想来的理由。
+
+> 它还没开口约船工，也没做任何安排。你觉得，“明天还想和他一起看河”已经算是它自己的一个新目的吗？
+
+这是 Codex 拟问。例子给出了这份愿望，尚未判定愿望何时成为目的。保留[只盼花开的反例](./2027-01-01-theory-reconstruction.md#expectation)，不能凭一句期待判定自我成长。
 
 ## 本轮产出与核对
+
+v0.2 记录 Bisen 对重逢的回答和 Codex 的推论。更新[洞察 64](../SGE-Key-Insights.md#insight-64)、[研究稿第二十五节](../research/sge-core/SGE-Meaning-Genesis.md#evocation)、[纲领第五节](../research/sge-core/Artificial-Self-Research-v0.3.md#evocation)、[术语表](../references/Glossary.md#meaning-genesis)、[PRD](../PRD.md#research-criteria)、[现状地图](../SGE-Status-Map.md)、[变更日志](../CHANGELOG.md)和[交接](../HANDOFF.md)。复核 ARCH、DESIGN、ROADMAP 与 DEVELOP，沿用现有的研究与实验安排。没有运行认知实验。
 
 [洞察 63](../SGE-Key-Insights.md#insight-63)、[意义生成研究稿第二十四节](../research/sge-core/SGE-Meaning-Genesis.md#absence-correction)与[纲领第五节](../research/sge-core/Artificial-Self-Research-v0.3.md#presence)记录修正。同步[旧问的后续](./2027-01-01-theory-reconstruction.md#who-is-you)、[术语表](../references/Glossary.md#meaning-genesis)、[PRD](../PRD.md#research-criteria)、[现状地图](../SGE-Status-Map.md)、[变更日志](../CHANGELOG.md)和[交接](../HANDOFF.md)。复核 ARCH、DESIGN、ROADMAP 与 DEVELOP，沿用原架构、实验安排与证据边界。未实测人工个体的感受。
