@@ -16,8 +16,9 @@ Phase 3 内重构人工自我的外置认知架构。第二阶段设计已满足
   - 给出候选机制消融预测表，对新旧每个机制写明“移除它会改变哪项可观察预测”。
   - 给出[渡口检验](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#ferry)双会话字段级端到端走查（含延迟后果三分支、新旧船工隔离、指错船反证撤回）。
 - 新增 [discussions/2027-01-02-external-cognitive-architecture.md](./discussions/2027-01-02-external-cognitive-architecture.md)。
-- 同步更新 [ROADMAP.md](./ROADMAP.md#theory-reconstruction)、[ARCH.md](./ARCH.md)、[SGE-Status-Map.md](./SGE-Status-Map.md)、[CHANGELOG.md](./CHANGELOG.md)（升至 `1.73.0`）。
-- 保留第一阶段全部理论文档（[洞察 53-66](./SGE-Key-Insights.md)、[2027-01-01](./discussions/2027-01-01-theory-reconstruction.md) 与 [2027-01-02](./discussions/2027-01-02-presence-and-reunion.md) 讨论记录）及现有 `sge/sge/` 实现不变。
+- 同步更新 [ROADMAP.md](./ROADMAP.md#theory-reconstruction)、[ARCH.md](./ARCH.md)、[SGE-Status-Map.md](./SGE-Status-Map.md)、[CHANGELOG.md](./CHANGELOG.md)（升至 `1.73.1`）。
+- 完成轻量归档：已通过 `git mv` 将退出主线的 `student_digital_twin/` 与 `research/phase3/` 移入 [archive/2026-08-k12-runtime/](./archive/2026-08-k12-runtime/) 并附 [README.md](./archive/2026-08-k12-runtime/README.md)，同步更新 [README.md](./README.md)、[CLAUDE.md](./CLAUDE.md) 与 [sge/README.md](./sge/README.md) 中的活跃链接。
+- 保留第一阶段全部理论文档（[洞察 53-66](./SGE-Key-Insights.md)、[2027-01-01](./discussions/2027-01-01-theory-reconstruction.md) 与 [2027-01-02](./discussions/2027-01-02-presence-and-reunion.md) 讨论记录）、两份 12-31 未跟踪草稿及现有 `sge/sge/` 实现不变。
 
 ## 3. 已运行验证与真实结果
 

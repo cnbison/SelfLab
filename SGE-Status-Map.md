@@ -69,8 +69,8 @@ M2.x 全部完成（M2.2 v6 长程验证 6 实验 5/6 通过，PRD §6 双维度
 | **Phase 0** 理论奠基 | ✅ 完成 | 36 条洞察 + 17 篇研究文档 + 7 篇 ECA 调研 |
 | **Phase 1** 最小验证 | ✅ 完成 | M1.1/M1.2/M1.3/M1.4 + 跨 LLM 验证 ([CHANGELOG 1.5-1.8](./CHANGELOG.md)) |
 | **Phase 2** 完整实验 | ✅ 完成 | M2.1 阶段 A-D + M2.2 v6 长程 + M2.3 个人真实测试 ([CHANGELOG 1.20-1.31](./CHANGELOG.md)) |
-| **Phase 3** 系统完善 | 🚧 **PoC 进行中** | 规划完成（[research/phase3/](./research/phase3/) 18 文件）+ sge/ 包就绪 + Phase 3.1 完成 + Phase 3.2 完成 + Phase 3.3 student-digital-twin PoC 完成（1.40.0） |
-| **M4+ 延后** | ⏸ 暂缓 | Emotion / Meta-Cognition / Multi-AI（按 [research/phase3/03-roadmap.md §1](./research/phase3/00-overview/03-roadmap.md) 重新定位） |
+| **Phase 3** 系统完善 | 🚧 **全面重构中** | 2026-08 旧规划与学生数字孪生已归档（[archive/2026-08-k12-runtime/](./archive/2026-08-k12-runtime/)）；当前主线见[外置认知架构设计 v0.1](./research/sge-core/SGE-External-Cognitive-Architecture-v0.1.md) |
+| **M4+ 延后** | ⏸ 暂缓 | Emotion / Meta-Cognition / Multi-AI（按 [归档路线图 §1](./archive/2026-08-k12-runtime/research-phase3/00-overview/03-roadmap.md) 重新定位） |
 
 **关键验证**（CHANGELOG 1.30-1.31）：
 
@@ -124,7 +124,7 @@ M2.x 全部完成（M2.2 v6 长程验证 6 实验 5/6 通过，PRD §6 双维度
 
 ### 3.1 △ Phase 3.1 实施细节
 
-- **TwinStateDB schema**：[research/phase3/10-engineering/01-persistence.md](./research/phase3/10-engineering/01-persistence.md) 是 v1.5 设计，**实施时可能需要细化**（特别是 value_state/identity_state 的序列化策略）
+- **TwinStateDB schema**：[归档设计 01-persistence.md](./archive/2026-08-k12-runtime/research-phase3/10-engineering/01-persistence.md) 是 v1.5 设计，**实施时可能需要细化**（特别是 value_state/identity_state 的序列化策略）
 - **GDPR delete**：设计存在但**未验证**（v6 长程实验中未触发）
 - **M2.2 跨 chunk 状态连续性**（12 chunks × 250 epoch）— Phase 3.1 实施时需重跑验证
 
@@ -177,8 +177,8 @@ Emotion Layer / Meta-Cognition / Multi-AI Interaction 已重新定位为 M4+ 延
 - **退出标准**：K12 学生数字孪生端到端 demo（教学 AI 教练场景）
 - **PoC 范围**（与 Bisen 确认）：关键路径端到端（1 学生 Alice 200 epoch stub LLM + 50 epoch real LLM 链路 + CLI + Markdown 报告）
 - **Schema**：学科×主题二维混合（SubjectMasteryState schema_version=1.0，K12 真实模式对齐）
-- **代码位置**：[`student_digital_twin/`](./student_digital_twin/) — 与 `sge/` 并列（兄弟项目 ECOS 模式）
-- **设计 SSOT**：[research/phase3/90-applications/student-digital-twin.md](./research/phase3/90-applications/student-digital-twin.md) — 完整 7 章
+- **代码位置（已归档）**：[`archive/2026-08-k12-runtime/student_digital_twin/`](./archive/2026-08-k12-runtime/student_digital_twin/) — 已退出主线
+- **设计 SSOT（已归档）**：[student-digital-twin.md](./archive/2026-08-k12-runtime/research-phase3/90-applications/student-digital-twin.md) — 完整 7 章
 - **测试**：69/69 tests pass，mastery/events/adapter 三个核心模块 100% 覆盖
 - **关键产出**：
   - 200 epoch stub LLM 0.1s 跑通（Alice math 反复失败 78→35→84 故事弧）
@@ -220,7 +220,7 @@ context_injection   →  (可选) async       →  Phase 3 总结     →  Multi
 ## 6. 相关文档索引
 
 - [ROADMAP.md §Phase 3](./ROADMAP.md) — 顶层里程碑
-- [research/phase3/](./research/phase3/) — Phase 3 规划 SSOT
+- [archive/2026-08-k12-runtime/](./archive/2026-08-k12-runtime/) — 已退出主线的 K12 学生数字孪生与 2026-08 Phase 3 旧规划归档
 - [sge/RUNTIME_AUDIT.md](./sge/RUNTIME_AUDIT.md) — Runtime 定位审计
 - [SGE-Key-Insights.md](./SGE-Key-Insights.md) — 36 条核心洞察
 - [CHANGELOG.md](./CHANGELOG.md) — 完整版本历史（权威源）

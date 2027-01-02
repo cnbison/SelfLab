@@ -92,9 +92,15 @@
 | 1.70.0 | 2027-01-02 | 4783c1f | 洞察 64，重逢与触景生情 |
 | 1.71.0 | 2027-01-02 | 1046ccb | 洞察 65，念头初起时就可以有自己的目的 |
 | 1.72.0 | 2027-01-02 | (此前) | 洞察 66，暂停讨论并明确外置认知架构设计起点 |
-| 1.73.0 | 2027-01-02 | (本次) | 第二阶段外置认知架构设计 v0.1（14 模块审计、接口契约、消融预测与渡口双会话走查） |
+| 1.73.0 | 2027-01-02 | 611361d | 第二阶段外置认知架构设计 v0.1（14 模块审计、接口契约、消融预测与渡口双会话走查） |
+| 1.73.1 | 2027-01-02 | (本次) | 轻量归档：将已退出主线的 `student_digital_twin/` 与 `research/phase3/` 移入 `archive/2026-08-k12-runtime/` |
 
 ---
+
+## [1.73.1] - 2027-01-02 轻量归档 K12 学生数字孪生与 2026-08 Phase 3 旧规划
+
+- 按 Bisen 确认执行轻量归档：使用 `git mv` 将已退出主线的 `student_digital_twin/` 与 `research/phase3/` 移入 [archive/2026-08-k12-runtime/](./archive/2026-08-k12-runtime/)，并新增 [归档说明](./archive/2026-08-k12-runtime/README.md) 记录原路径映射与使用边界。
+- 同步更新 [README.md](./README.md)、[ROADMAP.md](./ROADMAP.md)、[SGE-Status-Map.md](./SGE-Status-Map.md)、[CLAUDE.md](./CLAUDE.md)、[sge/README.md](./sge/README.md) 与 [HANDOFF.md](./HANDOFF.md) 中的活跃路径引用。保留 `sge/sge/`、`experiments/`、旧纲领与两份 12-31 草稿原样不变。
 
 ## [1.73.0] - 2027-01-02 外置认知架构设计 v0.1（全面重构第二阶段）
 

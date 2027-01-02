@@ -389,7 +389,7 @@ sge/
 
 ## Phase 3 路线图
 
-> **权威 SSOT**：[research/phase3/00-overview/03-roadmap.md](../research/phase3/00-overview/03-roadmap.md)。本节为顶层摘要。
+> **2026-08 历史规划（已归档）**：[archive/2026-08-k12-runtime/research-phase3/00-overview/03-roadmap.md](../archive/2026-08-k12-runtime/research-phase3/00-overview/03-roadmap.md)。当前 Phase 3 主线重构见 [ROADMAP.md](../ROADMAP.md#theory-reconstruction) 与 [外置认知架构设计 v0.1](../research/sge-core/SGE-External-Cognitive-Architecture-v0.1.md)。
 
 - **Phase 3.1**（P0 应用基础）— persistence.py + session.py + context_injection.py（W1-W3）
 - **Phase 3.2**（P1 性能 + 测试）— llm_cache + 单元测试覆盖 ≥80% + prompt 版本管理（W4-W6）

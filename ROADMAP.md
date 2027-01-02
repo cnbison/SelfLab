@@ -380,7 +380,7 @@ Bisen 指示继续执行，已完成现有 `sge/sge/` 14 模块审计并交付[�
 
 **当前状态（2026-08-13）**：**Phase 3.1 + Phase 3.2 pytest 部分 + Phase 3.3 student-digital-twin Runtime Demo 已完成；Phase 3.3 收窄决策已落地** —— M2.x 全部完成（M2.1 全阶段 + M2.2 三胞胎 1000 epoch v6 长程验证 + M2.3 个人真实测试）。Phase 3.1 三个 P0 模块完成（persistence + session + context_injection，CHANGELOG 1.32-1.36），Phase 3.2 pytest 框架化完成（14 模块 86% 覆盖，1.37-1.39），Phase 3.3 student-digital-twin Runtime Demo 完成（512 行设计 + 5 源文件 + 真实 LLM 验证，1.40.0 + 1.40.1）。**2026-08-13 Bisen 反思后决定收窄 Phase 3.3 范围** —— 从"应用 PoC 验证"重定义为"Runtime 可加载性验证"，teaching-ai-coach PoC 标记 M4+ 延后，详细讨论见 [discussions/2026-08-13-phase3-narrowing-decision.md](./discussions/2026-08-13-phase3-narrowing-decision.md)。
 
-**Phase 3 SSOT**：[research/phase3/](./research/phase3/)（战略层、工程层、领域知识层、跨项目层、应用 PoC 层）。**Phase 3 子任务划分的权威源**：[research/phase3/00-overview/03-roadmap.md](./research/phase3/00-overview/03-roadmap.md)（Phase 3.1/3.2/3.3 + 6 个 M1-M6 里程碑 + §10 Phase 3.3 收窄决策）。本节为顶层摘要，详细时间线与依赖图以 SSOT 为准。
+**2026 年 8 月旧规划存档位置**：[archive/2026-08-k12-runtime/research-phase3/](./archive/2026-08-k12-runtime/research-phase3/)（战略层、工程层、领域知识层、跨项目层、应用 PoC 层，已于 2027-01-02 归档）。旧子任务划分见[03-roadmap.md](./archive/2026-08-k12-runtime/research-phase3/00-overview/03-roadmap.md)。本节为历史摘要。
 
 ## 里程碑
 
@@ -431,13 +431,13 @@ Bisen 指示继续执行，已完成现有 `sge/sge/` 14 模块审计并交付[�
 
 ### Phase 3.3：Runtime 可加载性验证（P2，2026-08-13 收窄后）
 
-> **2026-08-13 收窄决策**：Phase 3.3 从"PoC 验证"重命名为"Runtime 可加载性验证"——证明 sge/ 包可被外部项目加载调用，**不是**应用可行性验证。详细决策见 [discussions/2026-08-13-phase3-narrowing-decision.md](./discussions/2026-08-13-phase3-narrowing-decision.md) + [research/phase3/00-overview/03-roadmap.md §10](./research/phase3/00-overview/03-roadmap.md)。
+> **2026-08-13 收窄决策**：Phase 3.3 从"PoC 验证"重命名为"Runtime 可加载性验证"——证明 sge/ 包可被外部项目加载调用，**不是**应用可行性验证。详细决策见 [discussions/2026-08-13-phase3-narrowing-decision.md](./discussions/2026-08-13-phase3-narrowing-decision.md) + [归档路线图 §10](./archive/2026-08-k12-runtime/research-phase3/00-overview/03-roadmap.md)。
 
-**涉及项**：student-digital-twin Runtime Demo（已完成）+ teaching-ai-coach（M4+ 延后）
+**涉及项**：student-digital-twin Runtime Demo（已完成，已归档至 `archive/2026-08-k12-runtime/student_digital_twin/`）+ teaching-ai-coach（已退出主线）
 
 **内容**：
-- **学生数字孪生 Runtime Demo**（[research/phase3/90-applications/student-digital-twin.md](./research/phase3/90-applications/student-digital-twin.md)）：学生事件 schema + SGE adapter + 端到端 demo（CHANGELOG 1.40.0 + 1.40.1，含真实 LLM 验证）
-- **教学 AI 教练 PoC**（[research/phase3/90-applications/teaching-ai-coach.md](./research/phase3/90-applications/teaching-ai-coach.md)）：⏸ **M4+ 延后**（仍为 21 行占位，不在 Phase 3 范围）
+- **学生数字孪生 Runtime Demo**（[归档设计](./archive/2026-08-k12-runtime/research-phase3/90-applications/student-digital-twin.md)）：学生事件 schema + SGE adapter + 端到端 demo（CHANGELOG 1.40.0 + 1.40.1，含真实 LLM 验证，2027-01-02 归档）
+- **教学 AI 教练 PoC**（[归档占位](./archive/2026-08-k12-runtime/research-phase3/90-applications/teaching-ai-coach.md)）：已退出 SelfLab 主线
 - **Phase 3 Runtime 收尾报告**（待写）：总结"包已可调用"而非"应用可行"
 
 | 子任务 | 工作量 | 状态（2026-08-13）|
@@ -453,7 +453,7 @@ Bisen 指示继续执行，已完成现有 `sge/sge/` 14 模块审计并交付[�
 
 ### M4+ 延后范围（不在 Phase 3 时间线内）
 
-> 以下 3 个 M 在原 ROADMAP 是 Phase 3 的核心里程碑，但按 [research/phase3/03-roadmap.md §1](./research/phase3/00-overview/03-roadmap.md) 的重新定位，**M3.1/M3.2/M3.3 编号**（情绪层/元认知层/多 AI 互动）**不在 Phase 3.1-3.3 实施范围内**，而是 M4+ 的延后方向。本节保留作为历史定义，便于未来重启时参照。
+> 以下 3 个 M 在原 ROADMAP 是 Phase 3 的核心里程碑，但按 [归档路线图 §1](./archive/2026-08-k12-runtime/research-phase3/00-overview/03-roadmap.md) 的重新定位，**M3.1/M3.2/M3.3 编号**（情绪层/元认知层/多 AI 互动）**不在 Phase 3.1-3.3 实施范围内**，而是 M4+ 的延后方向。本节保留作为历史定义，便于未来重启时参照。
 
 #### M3.1（历史定义）：Emotion & Energy Layer（情感与能量层）
 
@@ -504,7 +504,7 @@ Phase 0（理论奠基）──已完成──→ Phase 1（最小验证）
                                     └── M2.3 个人真实测试（依赖 M2.2）
                                             │
                                             ↓
-                                    Phase 3（系统完善，权威 SSOT = research/phase3/）
+                                    Phase 3（系统完善，2026-08 旧规划已归档至 archive/2026-08-k12-runtime/）
                                     │
                                     ├── Phase 3.1 工程基础设施（persistence + session + context-injection）
                                     │       ↓

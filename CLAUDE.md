@@ -36,7 +36,7 @@
 | **Phase 2（完整实验，已完成）** | 实验报告 + 修订文档（M21/M22/M23 全报告）| ✅ 实验代码 + 可能的小工具 | 完整验证 |
 | **Phase 3（系统完善，规划完成，当前）** | 研究文档 + 应用原型设计 | ✅ sge/ Python 包 + 实验代码 + 原型代码 | 应用探索 |
 
-> **当前阶段（2026-06-22）**：**Phase 3（系统完善）** — M2.x 全部完成（M21 全阶段 + M22 三胞胎 1000 epoch + M23 个人真实测试），Phase 3 规划文档已就绪（[research/phase3/](../research/phase3/)），sge/ Python 包已建立。
+> **当前阶段（2027-01-02）**：**Phase 3（全面重构第二阶段设计已交付）** — M2.x 全部完成，K12 学生数字孪生与 2026-08 Phase 3 旧规划已归档至 [archive/2026-08-k12-runtime/](./archive/2026-08-k12-runtime/)；当前主线为[外置认知架构设计 v0.1](./research/sge-core/SGE-External-Cognitive-Architecture-v0.1.md)，`sge/` Python 包保留作对照与复用基线。
 > 权威状态源：[ROADMAP.md §Phase 进度](../ROADMAP.md)。任何"当前阶段是 Phase 0"或类似过时标注都以此为准。
 
 **关键区分**：
@@ -64,7 +64,7 @@
 | 形态 | 原因 |
 |------|------|
 | ~~**可复用的 sge/ Python 包**~~ | ✅ Phase 3 已创建（见 `sge/` 目录），更新此约定 |
-| **生产级代码（CI/CD、测试套件、部署配置）** | 这是应用项目，不是研究项目（Phase 3 部分缓解，见 research/phase3/）|
+| **生产级代码（CI/CD、测试套件、部署配置）** | 这是应用项目，不是研究项目（Phase 3 历史记录见 `archive/2026-08-k12-runtime/research-phase3/`）|
 | **完整的 CLI/Web UI** | 不在当前阶段的研究目标内（Phase 3 PoC 阶段可做最小原型）|
 
 ### 命名约定
@@ -234,7 +234,7 @@ discussions/YYYY-MM-DD-主题关键词.md
 - `research/sge-learning/` — 借鉴分析（AiBeing、真实性哲学、对A→B的影响）
 - `research/cognitive-architecture/` — 认知架构调研（经典架构、A→B、工具箱、ECA 多轮对话存档）
   - 含 2026-06-29 ~ 2026-07-01 期间 Bisen + GPT + Gemini 关于 **External Cognitive Architecture** 的 7 篇多轮对话存档（详见 [SGE-Key-Insights §十一 ECA 调研来源汇总](./SGE-Key-Insights.md)），是 SGE 2026-07-05 架构修订（[洞察 33-35](./SGE-Key-Insights.md)、[ARCH §1.5-1.8](./ARCH.md)）的外部参考依据
-- `research/phase3/` — **Phase 3 规划 SSOT**（应用场景、架构边界、工程实施、风险、占位的 K12/A→B/4 应用 PoC）
+- `archive/2026-08-k12-runtime/` — **历史归档**（已退出主线的 K12 学生数字孪生 Demo 与 2026-08 Phase 3 旧规划）
 - `sge/` — **Phase 3 可复用 Python 包**（pip install sge）
 - `references/` — 参考资料（外部论文、引擎文档、哲学文献），含 `Glossary.md` 术语表
 - `discussions/` — 讨论存档（每次深度讨论的完整记录）

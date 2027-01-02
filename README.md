@@ -45,7 +45,7 @@ SelfLab 研究人工自我如何生成。我们希望探索一种能有自己的
 |---|---|---|
 | Phase 1 | [事件流下的价值向量分化](./experiments/M12_TRIPLET_REPORT.md)及[反思条件](./experiments/M13_REFLECTION_TEST_REPORT.md) | 在新情境中检验实际取舍，分开模拟规则、事后解释和行为 |
 | Phase 2 | [分段运行的指标](./experiments/M22_V6_LONG_REPORT.md)与[个人自述](./experiments/M23_PERSONAL_REALITY_REPORT.md) | 核验同一个体跨段延续，区分摘要吻合与个人判断。四段分别初始化的 250 轮不能充当同一个体的连续千轮 |
-| Phase 3 | [历史规划](./research/phase3/)及已有的状态保存和会话能力 | 比较无历史、只读经历、恢复经历及长期状态时的选择。尚未验证持续自我或主观体验 |
+| Phase 3 | [历史规划（已归档）](./archive/2026-08-k12-runtime/research-phase3/)及已有的状态保存和会话能力 | 比较无历史、只读经历、恢复经历及长期状态时的选择。尚未验证持续自我或主观体验 |
 
 ### 项目根本立场（三原则，2026-06-19 新增）
 
@@ -168,12 +168,9 @@ SelfLab/
 │       ├── Shared-Cognitive-Science-Toolbox.md        # 认知科学底层工具箱
 │       └── SGE-Cognitive-Tools-Application.md         # 7 个认知工具的具体应用（P5-4）
 │
-├── research/phase3/                        # Phase 3 规划 SSOT（2026-06-22）
-│   ├── 00-overview/                       # 战略层：应用场景、架构边界、风险、路线图
-│   ├── 10-engineering/                     # 工程层：persistence、session、context-injection、testing
-│   ├── 20-domain-knowledge/               # 领域知识层：K12/认知科学/历史人物/通用应用
-│   ├── 30-cross-project/                   # 跨项目：SGE×A→B/SGE×认知架构
-│   └── 90-applications/                    # 应用层：K12数字孪生/A→B/历史人物/通用 PoC 设计
+├── archive/2026-08-k12-runtime/            # 历史归档：已退出主线的 K12 学生数字孪生与 2026-08 Phase 3 旧规划
+│   ├── research-phase3/                    # 原 research/phase3/（历史存档）
+│   └── student_digital_twin/               # 原 student_digital_twin/（Runtime 调用演示历史存档）
 │
 ├── sge/                                    # Phase 3 可复用 Python 包（pip install sge）
 │
