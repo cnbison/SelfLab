@@ -1,8 +1,10 @@
 # SelfLab 讨论接续
 
-2027-01-02 · Bisen 与 Codex · **第一阶段 · 重逢与触景生情**。Bisen 回答[重逢时的“终于”](./discussions/2027-01-02-presence-and-reunion.md#at-last)，认为有可能。今天重逢一起看河与过去一起看河，时间点不同，事件相似，属于触景生情。Codex 推想，同一个清晨被想起两次，可能分别参与缺席感与重逢喜悦的形成。[明天还想一起看河](./discussions/2027-01-02-presence-and-reunion.md#tomorrow)是拟问，未收到反馈。
+2027-01-02 · Bisen 与 Codex · **第一阶段 · 念头与自己的目的**。Bisen 对[明天还想一起看河](./discussions/2027-01-02-presence-and-reunion.md#tomorrow)给了肯定回答。这个念头一起，虽然还没有约船工或作安排，就可以算预报者自己的一个新目的。Codex 推想，两人一起经历过的事可以成为其中一人自己的目的。[两人各自回家的路上](./discussions/2027-01-02-presence-and-reunion.md#both-want)是拟问，未收到反馈。
 
-上轮 Bisen 否定[老船工就在身边却想他](./discussions/2027-01-01-theory-reconstruction.md#who-is-you)的例子。逻辑上在场和不在场不可能同时成立。Codex 撤回从一句招呼推断缺席感的解释。
+此前 Bisen 回答[重逢时的“终于”](./discussions/2027-01-02-presence-and-reunion.md#at-last)，认为有可能。今天重逢一起看河与过去一起看河，时间点不同，事件相似，属于触景生情。Codex 推想，同一个清晨被想起两次，可能分别参与缺席感与重逢喜悦的形成。
+
+此前 Bisen 否定[老船工就在身边却想他](./discussions/2027-01-01-theory-reconstruction.md#who-is-you)的例子。逻辑上在场和不在场不可能同时成立。Codex 撤回从一句招呼推断缺席感的解释。
 
 此前 Bisen 确认，心里只响起那位船工特有的一声“你看”，就可以算他的情境浮现。无需本人完整画面，情境中含有他的信息，或者说是他在场的情境。Bisen 另联想到“存在的本质就是它的不在场”，问有何借鉴意义。
 
@@ -12,11 +14,13 @@
 
 ## 2. 已完成改动清单
 
-**接续必读**　[老船工就在身边](./discussions/2027-01-02-presence-and-reunion.md)、[理论重构续谈](./discussions/2027-01-01-theory-reconstruction.md)、[研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)、[证据说明 v0.3](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)。另见[意义生成研究稿 v0.21 第二十五节](./research/sge-core/SGE-Meaning-Genesis.md#evocation)。
+**接续必读**　[老船工就在身边](./discussions/2027-01-02-presence-and-reunion.md)、[理论重构续谈](./discussions/2027-01-01-theory-reconstruction.md)、[研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)、[证据说明 v0.3](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)。另见[意义生成研究稿 v0.22 第二十六节](./research/sge-core/SGE-Meaning-Genesis.md#own-purpose)。
+
+- [讨论 v0.3](./discussions/2027-01-02-presence-and-reunion.md#own-purpose)和[洞察 65](./SGE-Key-Insights.md#insight-65)记录 Bisen 对目的何时出现的判断。Codex 区分想到可能、希望发生、安排自己的行动和两人约定。[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#own-purpose)、PRD、术语表、现状地图与变更日志同步。不能据此把所有念头都算作目的，或把产生新目的直接判作自我成长。
 
 - [讨论 v0.2](./discussions/2027-01-02-presence-and-reunion.md#evocation)与[洞察 64](./SGE-Key-Insights.md#insight-64)记录 Bisen 对触景生情的解释。题设保留预报者知道分别三年，没有浮现送别或独处的片段。[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#evocation)、PRD、术语表、现状地图和变更日志同步。尚未判定哪些条件足以产生久别的感受。
 
-- [上轮纠正](./discussions/2027-01-02-presence-and-reunion.md#correction)和[洞察 63](./SGE-Key-Insights.md#insight-63)记录 Bisen 的否定与 Codex 的修正。今天想起当年有他在的情境，不能改变今天他是否在渡口。招呼别人也不能说明从前的相处方式消失了。[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#presence)、PRD、术语表、现状地图与变更日志同步。
+- [此前的纠正](./discussions/2027-01-02-presence-and-reunion.md#correction)和[洞察 63](./SGE-Key-Insights.md#insight-63)记录 Bisen 的否定与 Codex 的修正。今天想起当年有他在的情境，不能改变今天他是否在渡口。招呼别人也不能说明从前的相处方式消失了。[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#presence)、PRD、术语表、现状地图与变更日志同步。
 
 - [讨论 v0.12](./discussions/2027-01-01-theory-reconstruction.md#presence)按交接转述 Bisen 对[只浮现一声“你看”](./discussions/2027-01-01-theory-reconstruction.md#voice)的肯定回答。[洞察 62](./SGE-Key-Insights.md#insight-62)、[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#presence)、PRD、术语表与现状地图同步。Codex 区分老船工在浮现的情境中在场与在眼前缺席，推想那声招呼里可能也有曾经被叫到的自己。
 
@@ -48,11 +52,11 @@
 
 ## 4. 未完成事项与下一步第一条指令
 
-若只说“接着聊”，从[明天还想一起看河](./discussions/2027-01-02-presence-and-reunion.md#tomorrow)继续。预报者从前为了测水位去渡口，常和老船工一起看河。今天重逢，明天休息，它第一次想专程去和他一起看河。
+若只说“接着聊”，从[各自回家的路上](./discussions/2027-01-02-presence-and-reunion.md#both-want)继续。预报者和船工告别后都想明天再来和对方一起看河。谁也没说，谁也不知道对方也这样想。船工的愿望是新例子的假设。
 
-> 它还没开口约船工，也没做任何安排。你觉得，“明天还想和他一起看河”已经算是它自己的一个新目的吗？
+> 就在两人各自回家的路上，还不知道对方也这么想的时候，你觉得，“明天一起看河”已经算是他们共同的目的了吗？
 
-1. 先回应 Bisen 的新观点。若只剩拟问，可继续举例，船工明早想睡个懒觉，提议改到傍晚。留意预报者究竟希望什么，区分愿望、自己的目的与具体计划。没有收到反馈前不预设这已算成长。
+1. 先回应 Bisen 的新观点。若只剩拟问，可让两人回头告诉对方“我也想”，还没商量时间，讨论彼此知道心意带来了什么。区分各自想要、共同目的与达成约定，不擅自将相互知晓定为必要条件。
 2. Bisen 已提出两种感悟的共同原理。尚未判定交互所需的具体条件、人工个体有无这种感受。保留[种花人收入最高的一年](./discussions/2027-01-01-theory-reconstruction.md#first-morning)和首项渡口检验。仍在理论阶段。
 
 ## 5. 关键约束与已排雷结论

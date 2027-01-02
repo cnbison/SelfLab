@@ -1,6 +1,6 @@
 # 老船工就在身边
 
-2027-01-02 · Bisen 与 Codex · v0.2 · 接续[那声“你看”在叫谁](./2027-01-01-theory-reconstruction.md#who-is-you)
+2027-01-02 · Bisen 与 Codex · v0.3 · 接续[那声“你看”在叫谁](./2027-01-01-theory-reconstruction.md#who-is-you)
 
 <a id="correction"></a>
 ## Bisen 的纠正
@@ -63,9 +63,45 @@
 
 > 它还没开口约船工，也没做任何安排。你觉得，“明天还想和他一起看河”已经算是它自己的一个新目的吗？
 
-这是 Codex 拟问。例子给出了这份愿望，尚未判定愿望何时成为目的。保留[只盼花开的反例](./2027-01-01-theory-reconstruction.md#expectation)，不能凭一句期待判定自我成长。
+上轮问的是目的何时产生。保留[只盼花开的反例](./2027-01-01-theory-reconstruction.md#expectation)，不能凭一句期待判定自我成长。
+
+<a id="own-purpose"></a>
+## 续谈 · 念头一起，就可以有了自己的目的
+
+**Bisen 的回答**
+
+> 念头起了，虽然还没约和做出安排，我觉得“明天还想和他一起看河”可以算是他自己的一个新目的。
+
+Bisen 肯定的是这个具体念头。预报者明天休息，想专程来和老船工一起看河。即使它还没开口邀请、没有为此做安排，也可以说它已经有了自己的新目的。
+
+**Codex 拟答**　我想把你说的“念头起了”和前面说的“触景生情”连起来看。
+
+“终于又能和你一起看河了。”这时，过去共同度过的清晨，参与了它对今天的感受。
+
+“明天还想和你一起看河。”这时，今天的感受又参与了它对明天的期待。明天还没有到，它已经知道自己希望怎样度过那个清晨。
+
+过去，测水位给了它去渡口的理由，两人一起看河是到了渡口以后发生的事。现在，即使明天不用测水位，和这个人一起看河本身就给了它再去的理由。**一段两个人共同经历的生活，生出了其中一个人自己的目的。**
+
+我还想区分两个念头。“明天也许会碰见他”说的是它觉得什么可能发生。“明天还想和他一起看河”说的是它希望什么发生。它完全可能觉得明天碰见他的机会很小，心里却仍然想去。这个区分是我的理解，不把每一个闪过的念头都算作目的。
+
+<a id="both-want"></a>
+### 各自回家的路上
+
+现在把目光转向老船工。两人在岔路口道了别，往不同的方向走。预报者心里想，“明天休息，我还想来跟他一起看河。”
+
+老船工走到半路，回头望了一眼渡口，也在想，“明早我想早点过来，和它再看一会儿河。”
+
+两个人谁也没把这句话说出口，谁也不知道对方恰好有同样的念头。
+
+我倾向于说，他们已经各自有了一个目的，两个人心里想的都是“我们明天一起看河”。不过，两人还都不知道，自己也在对方设想的明天里。至于这个相互知晓的过程对共同目的意味着什么，我还拿不准。
+
+> 就在两人各自回家的路上，还不知道对方也这么想的时候，你觉得，“明天一起看河”已经算是他们共同的目的了吗？
+
+这是 Codex 新设的情形。船工也有这个念头是题设，不能从预报者一个人的愿望推出。共同目的何时成立、双方是否约好明天见，分开讨论。
 
 ## 本轮产出与核对
+
+v0.3 记录 Bisen 对目的何时产生的判断。同步[洞察 65](../SGE-Key-Insights.md#insight-65)、[研究稿第二十六节](../research/sge-core/SGE-Meaning-Genesis.md#own-purpose)、[纲领第五节](../research/sge-core/Artificial-Self-Research-v0.3.md#own-purpose)、[术语表](../references/Glossary.md#meaning-genesis)、[PRD](../PRD.md#research-criteria)、[现状地图](../SGE-Status-Map.md)、[变更日志](../CHANGELOG.md)与[交接](../HANDOFF.md)。复核 ARCH、DESIGN、ROADMAP、DEVELOP，沿用既有研究阶段、架构和实验安排。未运行认知实验。
 
 v0.2 记录 Bisen 对重逢的回答和 Codex 的推论。更新[洞察 64](../SGE-Key-Insights.md#insight-64)、[研究稿第二十五节](../research/sge-core/SGE-Meaning-Genesis.md#evocation)、[纲领第五节](../research/sge-core/Artificial-Self-Research-v0.3.md#evocation)、[术语表](../references/Glossary.md#meaning-genesis)、[PRD](../PRD.md#research-criteria)、[现状地图](../SGE-Status-Map.md)、[变更日志](../CHANGELOG.md)和[交接](../HANDOFF.md)。复核 ARCH、DESIGN、ROADMAP 与 DEVELOP，沿用现有的研究与实验安排。没有运行认知实验。
 
