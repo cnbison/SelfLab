@@ -93,9 +93,20 @@
 | 1.71.0 | 2027-01-02 | 1046ccb | 洞察 65，念头初起时就可以有自己的目的 |
 | 1.72.0 | 2027-01-02 | (此前) | 洞察 66，暂停讨论并明确外置认知架构设计起点 |
 | 1.73.0 | 2027-01-02 | 611361d | 第二阶段外置认知架构设计 v0.1（14 模块审计、接口契约、消融预测与渡口双会话走查） |
-| 1.73.1 | 2027-01-02 | (本次) | 轻量归档：将已退出主线的 `student_digital_twin/` 与 `research/phase3/` 移入 `archive/2026-08-k12-runtime/` |
+| 1.73.1 | 2027-01-02 | e799fa3 | 轻量归档：将已退出主线的 `student_digital_twin/` 与 `research/phase3/` 移入 `archive/2026-08-k12-runtime/` |
+| 1.74.0 | 2027-01-02 | (本次) | 第三阶段首个最小原型：`sge/sge/eca/` 落地 + 渡口双会话 7 项离线验证与 452 项回归全绿 |
 
 ---
+
+## [1.74.0] - 2027-01-02 第三阶段 ECA 最小可运行原型落地
+
+- Bisen 审阅通过[外置认知架构设计 v0.1](./research/sge-core/SGE-External-Cognitive-Architecture-v0.1.md)后启动第三阶段，新增 `sge/sge/eca/` 子包（与旧 `sge/sge/` 物理隔离，0 破坏旧接口）：
+  - `sge/sge/eca/schemas.py`：不可变数据类（`ExternalEvent`、`DecisionRecord`、`OutcomeRecord`、`RereadingRecord`、`JudgmentRecord`、`RelationRecord`、`HostContextPacket` 等）。
+  - `sge/sge/eca/storage.py`：`ECADB` SQLite WAL 只追加账本（7 张表）与版本链活跃判断查询。
+  - `sge/sge/eca/retriever.py`：`EpistemicFilter` 认识论可见性过滤 + `ContextualRetriever` 情境与因果回连检索（修复 `HawkingDecay` Top-5 盲区）。
+  - `sge/sge/eca/runtime.py`：`ECASession` 6 步显式接口、`HostContextAssembler` 4 种实验对照切片（`no_history` / `read_only_history` / `full_state` / `external_advice`）与 `LLMHostDecider` 适配器。
+- 新增 [sge/tests/unit/test_eca_ferry.py](./sge/tests/unit/test_eca_ferry.py) 覆盖跨会话恢复、不可变账本、认识论零泄漏、三分支延迟后果与指错船撤回、新旧船工隔离、情境检索盲区修复与对照切片；7/7 通过，全量 `sge/tests/unit/` 452 passed, 6 skipped, 0 failed。
+- 同步更新 [ROADMAP.md](./ROADMAP.md) 与 [HANDOFF.md](./HANDOFF.md)。
 
 ## [1.73.1] - 2027-01-02 轻量归档 K12 学生数字孪生与 2026-08 Phase 3 旧规划
 

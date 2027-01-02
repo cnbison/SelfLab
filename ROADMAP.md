@@ -1,11 +1,11 @@
 # SGE（Self Genesis Engine）路线图
 
 文档版本：v0.9
-项目版本：[1.73.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+项目版本：[1.74.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
 日期：2026-06-15（最近修订 2027-01-02）
 
-状态　Phase 3，外置认知架构设计 v0.1 已交付，待评审确认后启动原型，见[全面重构进度](#theory-reconstruction)。历史里程碑的完成与假设的验证分开评估。
+状态　Phase 3，ECA 最小可运行原型（`sge/sge/eca/`）已落地并通过离线渡口双会话验证，下一步推进真实宿主模型对照实验，见[全面重构进度](#theory-reconstruction)。历史里程碑的完成与假设的验证分开评估。
 
 > **版本约定**：项目级文档的"项目版本"以 [CHANGELOG.md](./CHANGELOG.md) 为权威源；"文档版本"为该文档自身的迭代号，两者独立管理。
 
@@ -357,8 +357,8 @@ Bisen 指示继续执行，已完成现有 `sge/sge/` 14 模块审计并交付[�
 | 重构阶段 | 状态 | 要交付什么，怎样判断可以继续 |
 |---|---|---|
 | 一、理论 | 首稿已交付，讨论暂停 | [纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md#scope)和[证据说明](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)已给出首项检验要保留的事实、对照及结果解释。其余假设继续标明证据边界 |
-| 二、架构 | 首稿已交付，待评审 | 已交付[外置认知架构设计 v0.1](./research/sge-core/SGE-External-Cognitive-Architecture-v0.1.md)（架构图、14 模块复用与缺口清单、宿主接口契约、候选机制消融预测表、渡口检验双会话走查），保留旧实现作对照 |
-| 三、实验与工程 | 待批准启动 | 先实施 `sge/sge/eca/` 最小原型与离线双会话恢复验证，再在渡口检验上比较无历史、只读记录与恢复长期状态 |
+| 二、架构 | 首稿已审阅通过 | 已交付[外置认知架构设计 v0.1](./research/sge-core/SGE-External-Cognitive-Architecture-v0.1.md)（架构图、14 模块复用与缺口清单、宿主接口契约、候选机制消融预测表、渡口检验双会话走查），保留旧实现作对照 |
+| 三、实验与工程 | 原型已落地，待跑真实宿主对照 | 已新增 `sge/sge/eca/`（`schemas`/`storage`/`retriever`/`runtime`）与 7 项渡口双会话离线测试全绿（全量回归 452 passed）；下一步在真实宿主模型上比较无历史、只读经历与恢复长期状态 |
 
 **下一项交付的范围**　对照[实际代码](./discussions/2027-01-02-presence-and-reunion.md#memory-check)，明确宿主模型与外置系统的分工。逐项核对事件接入、经历与记忆、情境检索、关系与目的、判断与行动、后果反馈、反思修订、价值与身份叙事、跨会话保存与恢复。先用一次选择贯穿设计，再决定哪些职责需要独立模块。
 
