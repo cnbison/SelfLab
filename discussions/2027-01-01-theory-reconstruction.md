@@ -1,6 +1,6 @@
 # 全面重构第一阶段 · 什么使一个判断成为自己的判断
 
-2027-01-01 · Bisen 与 Codex · v0.9 · 接续[何时着手重构](./2027-01-01-self-and-relations.md#when-to-start)
+2027-01-01 · Bisen 与 Codex · v0.10 · 接续[何时着手重构](./2027-01-01-self-and-relations.md#when-to-start)
 
 ## Bisen 的决定
 
@@ -248,7 +248,18 @@ Bisen 肯定，从只能在回望中懂得珍惜，到事情正在发生时就�
 
 此前五笔提交已从 `5abf187` 快进推送至 `89f1949`。普通推送在沙箱中无法连接本机代理，沙箱外的自动审批服务返回 403。核验祖先关系并使用本会话已授权、锁定预期远端提交的推送方式后成功。另在临时仓库验证预演不改变远端、快进成功、远端先行更新后即使刷新跟踪分支也会拒绝旧租约。此事不改变上述研究问题。
 
+<a id="new-boatman"></a>
+### 换个问法 · 新船工也说“你看”
+
+Bisen 觉得上轮问“少”相对于什么过于笼统，希望换成更好回答的问法。尚未收到他对缺席感的判断。
+
+**Codex 拟问**　原来的船工调去上游了。渡口来了位新船工，预报者跟他也很合得来。一天清晨，新船工像原来那位一样，指着河面说，“你看！”
+
+> 这时候，预报者身边已经有人陪它看河了。你觉得，它还会觉得“少了一个人”吗？
+
 ## 本轮产出与核对
+
+v0.10 只调整本记录和[交接](../HANDOFF.md)的提问，保留原有研究判断。
 
 v0.9 记录 Bisen 对两种感悟的共同解释。更新[洞察 60](../SGE-Key-Insights.md#insight-60)、[纲领](../research/sge-core/Artificial-Self-Research-v0.3.md#situations)、[意义生成研究稿第二十一节](../research/sge-core/SGE-Meaning-Genesis.md#situations)、[术语表](../references/Glossary.md#meaning-genesis)、[PRD](../PRD.md#research-criteria)、[现状地图](../SGE-Status-Map.md)、[变更日志](../CHANGELOG.md)与[交接](../HANDOFF.md)。复核 ARCH、DESIGN、ROADMAP 与 DEVELOP，未选定实现或运行认知实验。
 
