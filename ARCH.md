@@ -1,11 +1,14 @@
 # SGE（Self Genesis Engine）架构文档
 
-文档版本：v0.8
-项目版本：[1.65.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.9
+项目版本：[1.72.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
-日期：2026-06-15（最近修订 2027-01-01）
+日期：2026-06-15（最近修订 2027-01-02）
 
-状态　理论重构期间保留现有架构作对照。机制能否解释个体变化，见[纲领草案](./research/sge-core/Artificial-Self-Research-v0.3.md#hypotheses)。
+状态　保留现有架构作对照。外置认知架构重构尚未启动，见[路线图](./ROADMAP.md#theory-reconstruction)和[纲领草案](./research/sge-core/Artificial-Self-Research-v0.3.md#hypotheses)。
+
+<a id="memory-baseline"></a>
+**记忆实现核对**　下文 KNN 相似经历检索是旧设计描述。[编排器](./sge/sge/orchestrator.py#L353-L378)实际调用的 [HawkingDecay.retrieve](./sge/sge/baseline.py#L938-L947)只按权重取前五，见[离线核对](./discussions/2027-01-02-presence-and-reunion.md#memory-check)。下次设计需要说明如何依据当前事件找回相关经历，并按[个体当时所知](./SGE-Key-Insights.md#insight-66)限定可用内容。
 
 > **版本约定**：项目级文档的"项目版本"以 [CHANGELOG.md](./CHANGELOG.md) 为权威源；"文档版本"为该文档自身的迭代号，两者独立管理。
 >

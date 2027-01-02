@@ -1,11 +1,11 @@
 # SGE（Self Genesis Engine）详细设计文档
 
-文档版本：v0.8
-项目版本：[1.65.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.9
+项目版本：[1.72.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
-日期：2026-06-15（最近修订 2027-01-01）
+日期：2026-06-15（最近修订 2027-01-02）
 
-状态　理论重构期间沿用原算法和参数作对照。历史设计目标与[当前研究判据](./research/sge-core/Artificial-Self-Research-v0.3.md#criteria)分开。
+状态　沿用原算法和参数作对照。历史设计目标与[当前研究判据](./research/sge-core/Artificial-Self-Research-v0.3.md#criteria)分开。
 
 > **版本约定**：项目级文档的"项目版本"以 [CHANGELOG.md](./CHANGELOG.md) 为权威源；"文档版本"为该文档自身的迭代号，两者独立管理。
 >
@@ -624,6 +624,9 @@ TOP_K = 3                         # 检索数量
 # Phase Transition
 PHASE_THRESHOLD = 3.0             # 相变阈值
 ```
+
+<a id="memory-baseline"></a>
+**版本差异**　上表的 `TOP_K = 3` 是历史参数。现有 [SGEOrchestrator.step](./sge/sge/orchestrator.py#L353-L356) 调用 `retrieve(k=5)`，按权重降序选取。[六条记录的检查](./discussions/2027-01-02-presence-and-reunion.md#memory-check)区分了记录能否恢复与是否入选。
 
 ## 8.2 AI 婴儿级参数覆盖
 

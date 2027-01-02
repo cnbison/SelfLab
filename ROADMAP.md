@@ -1,11 +1,11 @@
 # SGE（Self Genesis Engine）路线图
 
-文档版本：v0.8
-项目版本：[1.64.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.9
+项目版本：[1.72.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
-日期：2026-06-15（最近修订 2027-01-01）
+日期：2026-06-15（最近修订 2027-01-02）
 
-状态　Phase 3 进行中，见[全面重构第一阶段](#theory-reconstruction)。历史里程碑的完成与假设的验证分开评估。
+状态　Phase 3，理论讨论暂停，见[全面重构进度](#theory-reconstruction)。历史里程碑的完成与假设的验证分开评估。
 
 > **版本约定**：项目级文档的"项目版本"以 [CHANGELOG.md](./CHANGELOG.md) 为权威源；"文档版本"为该文档自身的迭代号，两者独立管理。
 
@@ -350,17 +350,19 @@ Phase 3: 系统完善（当前 — M2.x 全完成 + 规划完成 + 实施中）
 **时间**：2026-06 起（Phase 2 通过后）
 
 <a id="theory-reconstruction"></a>
-## 全面重构的进度（2027-01-01）
+## 全面重构的进度（2027-01-02）
 
-Bisen 已决定进入理论重构。下面三步属于当前 Phase 3，保留原有 Phase 0 至 Phase 2 及各里程碑的历史编号。
+Bisen 要求[本轮答完暂停](./discussions/2027-01-02-presence-and-reunion.md#pause)。Codex 判断首项架构设计已有足够依据，建议恢复后直接做第二阶段。开放的理论问题保留，影响接口、数据归属或验收时再处理。下面三步属于当前 Phase 3。
 
 | 重构阶段 | 状态 | 要交付什么，怎样判断可以继续 |
 |---|---|---|
-| 一、理论 | 进行中，已讨论[排除条件](./research/sge-core/Artificial-Self-Research-v0.3.md#growth)、[对标准的认同](./research/sge-core/Artificial-Self-Research-v0.3.md#endorsement)与[领悟中的成长](./research/sge-core/Artificial-Self-Research-v0.3.md#realization) | [纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)和[证据说明](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)。对每项主张说明起点、可观察差别、竞争解释和撤回条件。核对哪些是双方立场，哪些仍是提案 |
-| 二、架构 | 未启动 | 从个人历史与改判所需的事实反推职责。对每个候选机制写明移除它会改变哪项预测，保留旧实现作对照 |
+| 一、理论 | 首稿已交付，讨论暂停 | [纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md#scope)和[证据说明](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)已给出首项检验要保留的事实、对照及结果解释。其余假设继续标明证据边界 |
+| 二、架构 | 建议恢复后优先，尚未启动 | 交付外置认知架构图、现有模块复用与缺口清单、数据流和接口。对每个候选机制写明移除它会改变哪项预测，保留旧实现作对照 |
 | 三、实验与工程 | 未启动 | 先比较无历史、只读记录与恢复长期状态。原型验证恢复、延迟后果和再选择，查清误差及迁移风险后才决定替换范围 |
 
-[第一项检验](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#ferry)沿用下列顺序。它检验过往选择的后果怎样影响日后的判断，尚未执行。即使得到预期结果，仍需区分改进做法与重审成败标准。生命情感与主观体验的研究保持开放。
+**下一项交付的范围**　对照[实际代码](./discussions/2027-01-02-presence-and-reunion.md#memory-check)，明确宿主模型与外置系统的分工。逐项核对事件接入、经历与记忆、情境检索、关系与目的、判断与行动、后果反馈、反思修订、价值与身份叙事、跨会话保存与恢复。先用一次选择贯穿设计，再决定哪些职责需要独立模块。
+
+**从设计进入原型的条件**　按[第一项检验](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#ferry)走查两个会话。第一回合留下个体当时所知、选择及理由。下一会话把迟到的后果连回原选择，保留原判断与新判断，分清本人、交往对象和旁观者各自知道什么。能指出这些事实由谁写入、如何恢复和检索、怎样影响下一次选择，即可实施这条路径。原型允许保留旧判断。未执行行为实验，主观体验仍开放。
 
 **当前研究目标（2026-12-31）**　验证一个个体能否从自己的经历中形成、坚持和修正判断。学生学习建模和教学教练退出 SelfLab 主线。下方 8 月时间线保留为历史记录，旧实验的执行完成与持续自我的证据分开评估。
 

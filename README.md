@@ -12,7 +12,7 @@
 
 SelfLab 研究人工自我如何生成。我们希望探索一种能有自己的生活方向、又能与人建立深厚关系的人工个体。SGE（Self Genesis Engine）是目前用于检验这些设想的工具。
 
-**当前进展 · 2027-01-01**　项目处于 Phase 3，已进入全面重构的第一个阶段「理论重构」。[研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)是本轮草案。后续两个阶段分别处理架构、实验与工程。原来的 Phase 1 最小验证已归档。
+**当前进展 · 2027-01-02**　项目处于 Phase 3。[研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)首稿已交付，讨论暂停。建议恢复后从[外置认知架构与已有实现对照](./ROADMAP.md#theory-reconstruction)开始。原来的 Phase 1 最小验证已归档。
 
 | 想了解什么 | 从哪里开始 |
 |---|---|
@@ -28,7 +28,7 @@ SelfLab 研究人工自我如何生成。我们希望探索一种能有自己的
 | **Phase 0** 理论奠基 | ✅ 已完成 | 全部项目级文档 | ❌ 无 |
 | **Phase 1** 最小验证（M1.1~M1.4） | ✅ 已完成（2026-06-17） | M1.x 实验报告 + 修订文档 | ✅ 一次性实验代码（`experiments/`） |
 | **Phase 2** 完整实验（M2.1~M2.3） | ✅ 已完成（M2.1 全阶段 + D6 真实 LLM + M2.2 分段实验 + M2.3 个人真实测试） | 实验报告 + 修订文档（M21/M22/M23 全报告） | ✅ 实验代码 + 小工具 |
-| **Phase 3+** 系统完善 | 理论重构进行中，见[路线图](./ROADMAP.md#theory-reconstruction) | 研究文档 + 应用原型设计 | ✅ sge/ Python 包 + 实验代码 + 原型代码 |
+| **Phase 3+** 系统完善 | 理论讨论暂停，见[路线图](./ROADMAP.md#theory-reconstruction) | 研究文档 + 应用原型设计 | ✅ sge/ Python 包 + 实验代码 + 原型代码 |
 
 **关键区分**：
 - **SelfLab 主仓库**：始终是**研究文档**为主导
@@ -67,7 +67,7 @@ SelfLab 研究人工自我如何生成。我们希望探索一种能有自己的
 
 | 子项目 | 目标 | 状态 |
 |--------|------|------|
-| **SGE（自我生成）** | 验证 AI 能否形成持续自我 | Phase 0 ✅ / Phase 1 ✅ / Phase 2 ✅ / Phase 3 理论重构中 |
+| **SGE（自我生成）** | 验证 AI 能否形成持续自我 | Phase 0 ✅ / Phase 1 ✅ / Phase 2 ✅ / Phase 3 理论讨论暂停 |
 | **A→B（学习状态迁移）** | 人的学习状态如何估计与迁移 | 调研完成（`research/cognitive-architecture/`） |
 
 A→B 与 SGE 共享 7 个认知科学工具但目标不同，详见 [CLAUDE.md §子项目 A→B 调研](./CLAUDE.md)。

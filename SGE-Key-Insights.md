@@ -76,6 +76,7 @@
 | [63](#insight-63) | 老船工就在身边 | FR-1, FR-3 | 分清回想的时间、往事的时间和怀念的对象 |
 | [64](#insight-64) | 重逢与触景生情 | FR-1, FR-3 | 相似的事件能让人想起往事，同一段往事可以参与不同感受的形成 |
 | [65](#insight-65) | 念头初起时就可以有自己的目的 | FR-1, FR-4 | 区分个人目的的产生、作出安排和双方约定 |
+| [66](#insight-66) | 共同目的可以先于相互知晓 | FR-1, FR-4 | 分清双方各自的目的、彼此知道什么和是否已有约定 |
 
 ---
 
@@ -2903,6 +2904,21 @@ Codex 据此推想，两个人共同经历的生活可以生出其中一个人�
 **证据边界**　此例给出了预报者的念头。对人工个体，不能从生成一句话直接认定目的已经产生，也不能把首次观察到计划的时间当作目的产生的时间。目的能否持续、是否成为两人的共同目的、这一变化是否算自我成长，仍需分别判断。
 
 **来源**　[Bisen 的回答](./discussions/2027-01-02-presence-and-reunion.md#own-purpose)、[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#own-purpose)、[研究稿第二十六节](./research/sge-core/SGE-Meaning-Genesis.md#own-purpose)。
+
+---
+
+<a id="insight-66"></a>
+## 洞察 66　共同目的可以先于相互知晓（2027-01-02）
+
+**一句话**　Bisen 认为，分别回家的两个人都想明天和对方一起看河，即使还不知道彼此的心意，这已经可以算他们共同的目的。
+
+**完整论证**
+
+[洞察 65](#insight-65)只给出了预报者的愿望。这次例子另行给出船工的愿望。两人各自希望实现的是同一件需要彼此参与的事。Bisen 在这个例子中没有把相互知晓或说好时间作为共同目的成立的前提。
+
+**证据边界**　Codex 据此区分观察者能确认的事和每位当事人所知的事。知道双方心意的观察者可以作出上述判断。预报者却不能单凭自己的愿望断定船工也愿意。共同目的不自动构成约定。
+
+**来源**　[Bisen 的回答](./discussions/2027-01-02-presence-and-reunion.md#shared-purpose)、[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#shared-purpose)、[研究稿第二十六节](./research/sge-core/SGE-Meaning-Genesis.md#shared-purpose)。
 
 ---
 

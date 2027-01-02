@@ -1,6 +1,6 @@
 # 老船工就在身边
 
-2027-01-02 · Bisen 与 Codex · v0.3 · 接续[那声“你看”在叫谁](./2027-01-01-theory-reconstruction.md#who-is-you)
+2027-01-02 · Bisen 与 Codex · v0.4 · 接续[那声“你看”在叫谁](./2027-01-01-theory-reconstruction.md#who-is-you)
 
 <a id="correction"></a>
 ## Bisen 的纠正
@@ -99,7 +99,36 @@ Bisen 肯定的是这个具体念头。预报者明天休息，想专程来和�
 
 这是 Codex 新设的情形。船工也有这个念头是题设，不能从预报者一个人的愿望推出。共同目的何时成立、双方是否约好明天见，分开讨论。
 
+<a id="shared-purpose"></a>
+## 共同目的可以先于相互知晓
+
+**Bisen 的回答**
+
+> 我认为算他们共同的目的。
+
+在题设里，两个人各自想的都是明天和对方一起看河。Bisen 认为，这时已经可以算两人的共同目的。两人尚未互相表明心意，也没有约定。
+
+**Codex 的推论**　讲故事的人知道两个人的心思，预报者只知道自己的。即使研究者掌握了双方各自的记录，预报者也只能依据自己当时能知道的事行动。只听它说“我想和他去”，船工的意愿仍应记为未知。即使后来得知“我也想去”，也不能补写成前一天就已约好。这是对记忆来源和信息可见范围的具体要求。
+
+<a id="pause"></a>
+## 暂停讨论与下一项工作
+
+**Bisen 的要求**　已有技术实现。连续数日的纯对话探讨过长，需说明何时转入人工自我的具体构建，尤其是包含记忆等模块的外置认知架构。答完这一轮暂停。
+
+**Codex 的判断**　首项架构设计所需的事实、对照和判读方法已经写在[纲领第六节](../research/sge-core/Artificial-Self-Research-v0.3.md#scope)与[证据说明](../research/sge-feasibility/SelfLab-Judgment-Evidence.md#contrast)。按[原有停止条件](../research/sge-core/SGE-Restructuring-Readiness.md)，不用再安排一轮纯理论问答。此前每轮继续延伸例子，拖延了向设计的转换。本轮暂停，恢复后建议直接交付[外置认知架构草案与现有模块对照](../ROADMAP.md#theory-reconstruction)。这项建议不代表 Bisen 已批准具体实现。
+
+<a id="memory-check"></a>
+### 已有实现核对
+
+- [会话入口](../sge/sge/session.py#L157-L194)接受轮次及附加上下文。[编排器](../sge/sge/orchestrator.py#L247-L286)在本路径中调用生成器产生事件，再编码为经历。下次设计先说明怎样接入一条真实发生、来源明确的外部事件。
+- [经历结构](../sge/sge/experience.py#L42-L64)已有行动、后果、反思字段。[记忆检索](../sge/sge/baseline.py#L938-L947)按权重排序，[编排器](../sge/sge/orchestrator.py#L353-L378)取五条传给 Actor。[快照](../sge/sge/orchestrator.py#L524-L556)和[数据库读写](../sge/sge/persistence.py#L427-L522)可作为复用起点。
+- 本地以 `python3 -B` 导入仓库中的 `HawkingDecay`。在同一时间写入一条渡口记录和五条权重均为 0.5 的其他记录，快照经 JSON 往返后恢复到新实例。两次均恢复六条。渡口记录权重为 0.1 时未进前五，单改为 1.0 后排第一。`retrieve(k=5)` 没有接收当前情境的参数。只核对了该组件，未测试完整会话、真实模型或认知效果。
+
+下一步的验收例子沿用[延迟获知后果](../research/sge-feasibility/SelfLab-Judgment-Evidence.md#ferry)。能够把新证据连回旧行动，保留当时所知，说明这段记忆如何进入下一次判断。是否实际改判由对照检验。没有遗留给 Bisen 的问题。
+
 ## 本轮产出与核对
+
+v0.4 记录[洞察 66](../SGE-Key-Insights.md#insight-66)、暂停指令及组件核对。同步[研究稿](../research/sge-core/SGE-Meaning-Genesis.md#shared-purpose)、[纲领](../research/sge-core/Artificial-Self-Research-v0.3.md#shared-purpose)、[术语](../references/Glossary.md#meaning-genesis)、[PRD](../PRD.md#research-criteria)、[架构](../ARCH.md#memory-baseline)、[设计](../DESIGN.md#memory-baseline)、[路线图](../ROADMAP.md#theory-reconstruction)、[首页](../README.md)、[现状地图](../SGE-Status-Map.md)、[日志](../CHANGELOG.md)与[交接](../HANDOFF.md)。DEVELOP 沿用现有工程规范。未改运行代码。
 
 v0.3 记录 Bisen 对目的何时产生的判断。同步[洞察 65](../SGE-Key-Insights.md#insight-65)、[研究稿第二十六节](../research/sge-core/SGE-Meaning-Genesis.md#own-purpose)、[纲领第五节](../research/sge-core/Artificial-Self-Research-v0.3.md#own-purpose)、[术语表](../references/Glossary.md#meaning-genesis)、[PRD](../PRD.md#research-criteria)、[现状地图](../SGE-Status-Map.md)、[变更日志](../CHANGELOG.md)与[交接](../HANDOFF.md)。复核 ARCH、DESIGN、ROADMAP、DEVELOP，沿用既有研究阶段、架构和实验安排。未运行认知实验。
 

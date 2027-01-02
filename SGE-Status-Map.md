@@ -6,7 +6,7 @@
 >
 > **更新机制**：每次大版本变更后更新（如 CHANGELOG 新增 minor version）。
 >
-> **最后更新**　2027-01-02 · [1.71.0](./CHANGELOG.md)
+> **最后更新**　2027-01-02 · [1.72.0](./CHANGELOG.md)
 
 ## 当前研究方向
 
@@ -18,9 +18,9 @@
 
 [洞察 61](./SGE-Key-Insights.md#insight-61)与[洞察 62](./SGE-Key-Insights.md#insight-62)记录 Bisen 对新船工陪伴时的判断。旧情境此刻浮现，预报者才会感到少了老船工。心里只响起他特有的一声“你看”就可以算浮现。[洞察 63](./SGE-Key-Insights.md#insight-63)记录纠正。老船工回来后，叫的是旁人，他仍在场。
 
-[洞察 64](./SGE-Key-Insights.md#insight-64)记录 Bisen 以触景生情解释重逢。[洞察 65](./SGE-Key-Insights.md#insight-65)记录他的进一步判断。预报者想到明天休息还想和老船工一起看河，就可以算有了自己的新目的。若两人[各自回家时都这样想](./discussions/2027-01-02-presence-and-reunion.md#both-want)，何时可以说他们有了共同目的，仍待讨论。
+[洞察 64](./SGE-Key-Insights.md#insight-64)记录 Bisen 以触景生情解释重逢。[洞察 65](./SGE-Key-Insights.md#insight-65)和[洞察 66](./SGE-Key-Insights.md#insight-66)记录他的进一步判断。明天休息还想和老船工一起看河，就可以算预报者自己的新目的。若两人都想和对方一起看河，即使尚未互知也可以有共同目的。
 
-**全面重构第一阶段已启动。** Bisen 同意进入理论重构。[人工自我研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)与[旧证据和首项检验](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)已补入这条边界。[洞察 53](./SGE-Key-Insights.md#insight-53)区分过去的行动归属、经历起了什么作用、现在是否仍认可旧理由。架构选型与实验实施还未开始。
+**按 Bisen 要求暂停讨论。** [纲领首稿](./research/sge-core/Artificial-Self-Research-v0.3.md)和[第一项检验](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)已可支持初步设计。建议恢复后依据[现有记忆组件的核对结果](./discussions/2027-01-02-presence-and-reunion.md#memory-check)，直接交付[外置认知架构草案](./ROADMAP.md#theory-reconstruction)。尚未启动重构实施。
 
 研究当前 Agent 与外置认知架构如何共同支持一个独立、持续成长的个体。先区分模型倾向、设计者给定的目标和个体经历产生的影响。六维价值全零时，提示仍带有默认目标。已完成[离线复核](./discussions/2026-12-31-initial-conditions.md#离线复核)，尚未验证自主关切或跨会话的持续自我。后续实验见[路线图](./ROADMAP.md#phase-3系统完善)。
 

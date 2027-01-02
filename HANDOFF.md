@@ -1,20 +1,17 @@
 # SelfLab 讨论接续
 
-2027-01-02 · Bisen 与 Codex · **第一阶段 · 念头与自己的目的**。Bisen 对[明天还想一起看河](./discussions/2027-01-02-presence-and-reunion.md#tomorrow)给了肯定回答。这个念头一起，虽然还没有约船工或作安排，就可以算预报者自己的一个新目的。Codex 推想，两人一起经历过的事可以成为其中一人自己的目的。[两人各自回家的路上](./discussions/2027-01-02-presence-and-reunion.md#both-want)是拟问，未收到反馈。
-
-此前 Bisen 回答[重逢时的“终于”](./discussions/2027-01-02-presence-and-reunion.md#at-last)，认为有可能。今天重逢一起看河与过去一起看河，时间点不同，事件相似，属于触景生情。Codex 推想，同一个清晨被想起两次，可能分别参与缺席感与重逢喜悦的形成。
-
-此前 Bisen 否定[老船工就在身边却想他](./discussions/2027-01-01-theory-reconstruction.md#who-is-you)的例子。逻辑上在场和不在场不可能同时成立。Codex 撤回从一句招呼推断缺席感的解释。
-
-此前 Bisen 确认，心里只响起那位船工特有的一声“你看”，就可以算他的情境浮现。无需本人完整画面，情境中含有他的信息，或者说是他在场的情境。Bisen 另联想到“存在的本质就是它的不在场”，问有何借鉴意义。
+2027-01-02 · Bisen 与 Codex · **按要求暂停，无待答问题**。Bisen 认为[两人各自回家的路上](./discussions/2027-01-02-presence-and-reunion.md#shared-purpose)已可有共同目的，指出持续数日的纯讨论过长，要求本轮答完暂停。Codex 判断首项设计的准备已足够，建议恢复工作后直接做外置认知架构设计。尚未启动第二阶段或批准具体实现。
 
 ## 1. 当前总目标与验收标准
 
-从头说明 SelfLab 研究什么，为什么一段共同经历可能成为一个人工个体自己的经历，怎样判断这个方向有了进展。理论阶段应分清已有立场、可检验假设与尚不能裁决的问题，给出可落空的预测、竞争解释和撤回条件。当前是项目 Phase 3 内的理论重构，不重启旧 Phase 1。
+Phase 3 内重构人工自我的外置认知架构，下一项建议交付须用现有模块与接口说明一次真实选择怎样跨会话保留、关联后来才知道的后果并参与再判断。
 
 ## 2. 已完成改动清单
 
-**接续必读**　[老船工就在身边](./discussions/2027-01-02-presence-and-reunion.md)、[理论重构续谈](./discussions/2027-01-01-theory-reconstruction.md)、[研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)、[证据说明 v0.3](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)。另见[意义生成研究稿 v0.22 第二十六节](./research/sge-core/SGE-Meaning-Genesis.md#own-purpose)。
+**接续必读**　[本轮记录与暂停位置](./discussions/2027-01-02-presence-and-reunion.md)、[路线图的阶段安排](./ROADMAP.md#theory-reconstruction)、[研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)、[证据说明 v0.3](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)。理论来历见[上一日讨论](./discussions/2027-01-01-theory-reconstruction.md)。
+
+- [讨论 v0.4](./discussions/2027-01-02-presence-and-reunion.md#shared-purpose)、[洞察 66](./SGE-Key-Insights.md#insight-66)、[研究稿 v0.23](./research/sge-core/SGE-Meaning-Genesis.md#shared-purpose)、[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#shared-purpose)、PRD.md 与 references/Glossary.md 区分共同目的、各自所知与约定。上轮最后一问已答，不续问。
+- [ARCH.md](./ARCH.md#memory-baseline) 与 [DESIGN.md](./DESIGN.md#memory-baseline) 核对实际检索。ROADMAP.md、README.md、SGE-Status-Map.md、CHANGELOG.md 与本交接标明暂停和接续位置。DEVELOP.md 沿用现有规范。未修改 sge/、实验或数据。
 
 - [讨论 v0.3](./discussions/2027-01-02-presence-and-reunion.md#own-purpose)和[洞察 65](./SGE-Key-Insights.md#insight-65)记录 Bisen 对目的何时出现的判断。Codex 区分想到可能、希望发生、安排自己的行动和两人约定。[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#own-purpose)、PRD、术语表、现状地图与变更日志同步。不能据此把所有念头都算作目的，或把产生新目的直接判作自我成长。
 
@@ -48,16 +45,15 @@
 
 此前网页检索不可用，尝试查阅斯坦福哲学百科时沙箱无法解析域名，沙箱外读取因自动审批服务返回 403 未执行。上述联想出处未核实，不作引文归属或双方立场。Bisen 对一声语调的回答只有中断前交接要点，未还原逐字原话。渡口新例子是思想实验。
 
-本轮 `git diff --cached --check` 通过。脚本核对交接和本轮记录全文及其余改动行的本地链接、锚点、Bisen 原话、交接五节结构、最后一问与版本。无新增实验数据。
+本轮 `python3 -B` 离线核对 [HawkingDecay.retrieve](./sge/sge/baseline.py#L938-L947)。两次快照 JSON 往返都恢复 6 条。其余五条权重均为 0.5，渡口记录权重 0.1 时未入前五，改为 1.0 后排第一。[步骤与边界](./discussions/2027-01-02-presence-and-reunion.md#memory-check)。未验证完整会话或认知效果。`git diff --cached --check` 及本轮链接、版本、暂停位置核对通过。
 
 ## 4. 未完成事项与下一步第一条指令
 
-若只说“接着聊”，从[各自回家的路上](./discussions/2027-01-02-presence-and-reunion.md#both-want)继续。预报者和船工告别后都想明天再来和对方一起看河。谁也没说，谁也不知道对方也这样想。船工的愿望是新例子的假设。
+保持暂停。只查进度时不启动工作。Bisen 明确恢复工作后，若未另指定主题，直接从[架构阶段](./ROADMAP.md#theory-reconstruction)接续，不再用渡口故事连问。没有待发的讨论题。
 
-> 就在两人各自回家的路上，还不知道对方也这么想的时候，你觉得，“明天一起看河”已经算是他们共同的目的了吗？
-
-1. 先回应 Bisen 的新观点。若只剩拟问，可让两人回头告诉对方“我也想”，还没商量时间，讨论彼此知道心意带来了什么。区分各自想要、共同目的与达成约定，不擅自将相互知晓定为必要条件。
-2. Bisen 已提出两种感悟的共同原理。尚未判定交互所需的具体条件、人工个体有无这种感受。保留[种花人收入最高的一年](./discussions/2027-01-01-theory-reconstruction.md#first-morning)和首项渡口检验。仍在理论阶段。
+1. 对照 sge/sge/ 下 session.py、orchestrator.py、event.py、experience.py、baseline.py、persistence.py 与身份、叙事、评价、行动模块，交付外置认知架构图、模块职责和复用、修改、缺失项清单。保留旧实现作对照。
+2. 写清宿主与外置系统的接口，用[渡口检验](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#ferry)走查事件接入、记忆写入和情境检索、选择、恢复、迟到后果与再判断。保留当时所知，不把研究者所知灌给个体。
+3. 设计能说明上述数据流后再实施首个可运行原型，比较无历史、只读经历与恢复长期状态。保留[种花人的开放问题](./discussions/2027-01-01-theory-reconstruction.md#first-morning)及主观体验问题，不以解答它们为开工条件。
 
 ## 5. 关键约束与已排雷结论
 
