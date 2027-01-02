@@ -91,9 +91,15 @@
 | 1.69.0 | 2027-01-02 | f7c68a5 | 洞察 63，老船工就在身边 |
 | 1.70.0 | 2027-01-02 | 4783c1f | 洞察 64，重逢与触景生情 |
 | 1.71.0 | 2027-01-02 | 1046ccb | 洞察 65，念头初起时就可以有自己的目的 |
-| 1.72.0 | 2027-01-02 | (本次) | 洞察 66，暂停讨论并明确外置认知架构设计起点 |
+| 1.72.0 | 2027-01-02 | (此前) | 洞察 66，暂停讨论并明确外置认知架构设计起点 |
+| 1.73.0 | 2027-01-02 | (本次) | 第二阶段外置认知架构设计 v0.1（14 模块审计、接口契约、消融预测与渡口双会话走查） |
 
 ---
+
+## [1.73.0] - 2027-01-02 外置认知架构设计 v0.1（全面重构第二阶段）
+
+- 完成 `sge/sge/` 现有 14 个模块的代码审计，交付[外置认知架构设计 v0.1](./research/sge-core/SGE-External-Cognitive-Architecture-v0.1.md)：明确宿主模型与外置认知架构的分工、4 条认识论与数据不可变约束、现有模块复用/修改/缺失项清单（识别出 `EpisodicLedger`、`ContextualRetriever+EpistemicFilter`、`JudgmentStore+RelationStore`、`ReflectionEngine` 4 个核心缺失模块）、Python 数据结构与 `ECASession` 接口契约、4 种实验对照切片（`no_history`/`read_only_history`/`full_state`/`external_advice`）、候选机制消融预测表，以及[渡口检验](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#ferry)双会话字段级端到端走查。
+- 新增会话记录 [2027-01-02-external-cognitive-architecture.md](./discussions/2027-01-02-external-cognitive-architecture.md)，同步 [ROADMAP.md](./ROADMAP.md#theory-reconstruction)、[ARCH.md](./ARCH.md)、[SGE-Status-Map.md](./SGE-Status-Map.md) 与 [HANDOFF.md](./HANDOFF.md)。未修改 `sge/sge/` 现有运行代码。
 
 ## [1.72.0] - 2027-01-02 共同目的与架构设计起点
 
