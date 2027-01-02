@@ -1,7 +1,7 @@
 # SGE（Self Genesis Engine）架构文档
 
-文档版本：v0.7
-项目版本：[1.59.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.8
+项目版本：[1.65.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
 日期：2026-06-15（最近修订 2027-01-01）
 
@@ -546,6 +546,8 @@ class Experience:
 ### 3.6.2 Meaning 字段与意义生成
 
 下表演示同一事件可以有多种解读。[意义生成（Meaning Genesis）](./references/Glossary.md#meaning-genesis)进一步追问，这段经历有没有改变个体日后取舍的标准。仅凭字段内容无法判定，见[洞察 39](./SGE-Key-Insights.md#insight-39)。
+
+按[洞察 59](./SGE-Key-Insights.md#insight-59)，同一个体也可能多年后才从往事中获得新的意义。评估候选架构时，要能区分原始事件、当时留下的解读与后来对同一事件的重新理解。只保留最后一种说法会丢掉变化的来历。当时没有解读记录时保留未知。此处说明研究所需的区分，沿用上方历史结构作对照。
 
 | 场景 | Event | Experience.Meaning |
 |------|-------|---------------------|
