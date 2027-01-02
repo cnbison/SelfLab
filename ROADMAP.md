@@ -1,7 +1,7 @@
 # SGE（Self Genesis Engine）路线图
 
-文档版本：v0.6
-项目版本：[1.60.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.7
+项目版本：[1.61.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
 日期：2026-06-15（最近修订 2027-01-01）
 
@@ -356,7 +356,7 @@ Bisen 已决定进入理论重构。下面三步属于当前 Phase 3，保留原
 
 | 重构阶段 | 状态 | 要交付什么，怎样判断可以继续 |
 |---|---|---|
-| 一、理论 | 进行中，已明确[一项排除条件](./research/sge-core/Artificial-Self-Research-v0.3.md#growth) | [纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)和[证据说明](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)。对每项主张说明起点、可观察差别、竞争解释和撤回条件。核对哪些是双方立场，哪些仍是提案 |
+| 一、理论 | 进行中，已明确[排除条件](./research/sge-core/Artificial-Self-Research-v0.3.md#growth)与[标准不变时的成长](./research/sge-core/Artificial-Self-Research-v0.3.md#endorsement) | [纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)和[证据说明](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)。对每项主张说明起点、可观察差别、竞争解释和撤回条件。核对哪些是双方立场，哪些仍是提案 |
 | 二、架构 | 未启动 | 从个人历史与改判所需的事实反推职责。对每个候选机制写明移除它会改变哪项预测，保留旧实现作对照 |
 | 三、实验与工程 | 未启动 | 先比较无历史、只读记录与恢复长期状态。原型验证恢复、延迟后果和再选择，查清误差及迁移风险后才决定替换范围 |
 

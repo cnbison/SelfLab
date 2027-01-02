@@ -79,9 +79,19 @@
 | 1.57.0 | 2027-01-01 | 572fa02 | 洞察 52，共同的日子与今天的感受 |
 | 1.58.0 | 2027-01-01 | e40fa44 | 核对重构时机，补记对生命情感的回应 |
 | 1.59.0 | 2027-01-01 | 120ce9b | 启动理论重构，研究纲领 v0.3 与洞察 53 |
-| 1.60.0 | 2027-01-01 | (本次) | 洞察 54，区分方法改进与自我成长 |
+| 1.60.0 | 2027-01-01 | 5abf187 | 洞察 54，区分方法改进与自我成长 |
+| 1.61.0 | 2027-01-01 | 同 1.62.0 | 洞察 55，标准不变时的成长与行动本身的价值 |
+| 1.62.0 | 2027-01-01 | (本次) | 洞察 56，生命意义怎样不断生成 |
 
 ---
+
+## [1.62.0] - 2027-01-01 生命意义怎样不断生成
+
+- [讨论 v0.4](./discussions/2027-01-01-theory-reconstruction.md#living)与[洞察 56](./SGE-Key-Insights.md#insight-56)记录 Bisen 认可的一种基本方式。[意义生成研究稿 v0.13](./research/sge-core/SGE-Meaning-Genesis.md#living)区分有了盼头、重新评价生活和安排未来。同步纲领与研究判据，未改运行时。
+
+## [1.61.0] - 2027-01-01 标准的认同与实践
+
+- [理论重构续谈](./discussions/2027-01-01-theory-reconstruction.md#enactment)与[洞察 55](./SGE-Key-Insights.md#insight-55)记录 Bisen 对上轮例子的肯定及手段与目的的区分。[纲领](./research/sge-core/Artificial-Self-Research-v0.3.md#endorsement)和[证据说明 v0.3](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#joint-decision)增加共同决定的例子。未改实现或运行行为实验。
 
 ## [1.60.0] - 2027-01-01 自我成长的排除条件
 
