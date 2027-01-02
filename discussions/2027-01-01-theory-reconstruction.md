@@ -1,6 +1,6 @@
 # 全面重构第一阶段 · 什么使一个判断成为自己的判断
 
-2027-01-01 · Bisen 与 Codex · v0.6 · 接续[何时着手重构](./2027-01-01-self-and-relations.md#when-to-start)
+2027-01-01 · Bisen 与 Codex · v0.7 · 接续[何时着手重构](./2027-01-01-self-and-relations.md#when-to-start)
 
 ## Bisen 的决定
 
@@ -150,7 +150,7 @@ Bisen 判断这个人有自我。就这段日子而言，他在机械地重复�
 <a id="after-bloom"></a>
 ### 花终于开了
 
-**Codex 拟答**　这次给故事加一件事。花开那天，种花人很高兴。晚上临睡前，他照例想，明早去看看它开了没有。随即想起，它今天已经开了。他忽然有点舍不得。
+**上轮举例**　花开那天，种花人很高兴。晚上临睡前，他照例想，明早去看看它开了没有。随即想起，它今天已经开了。他忽然有点舍不得。
 
 > 我原来以为自己盼的就是花开。怎么花开了，我倒舍不得那些每天清早去看它开了没有的日子了？
 
@@ -162,7 +162,35 @@ Bisen 判断这个人有自我。就这段日子而言，他在机械地重复�
 
 > 当他第一次懂得自己为什么舍不得那些清晨，这份领悟本身就算你说的“升华”吗？还是要等它改变了他对“怎样才算过得好”的理解，才算自我成长？
 
+<a id="realization"></a>
+## 续谈 · 领悟的过程也算成长
+
+**Bisen 的回答**
+
+> 领悟是升华的过程，而自我成长也是一个过程。我觉得应该算。
+
+上轮 Codex 把眷恋、懂得自己为什么舍不得、重新理解好日子分别放在生命情感、自我认识和自我升华之下。Bisen 认为，种花人领悟那些清晨对自己意味着什么，已经应该算作自我成长。他没有把三者规定成依次发生的阶段，也没有说任何领悟都足以证明成长。
+
+**Codex 拟答**　我上次把自我认识和自我升华排成了前后两步。种花人完全可能在逐渐懂得自己的那份眷恋时，就已经改变了他与那段生活的关系。他日后还可能因此重新思考怎样才算过得好。那是这份领悟可能走向的地方。即使我们到那时才看得出变化，也不能把看得出变化的那一天定为成长的起点。
+
+我们曾经保留[自我形成可能先于明确的自我认识](./2027-01-01-self-and-relations.md#retained-hypothesis)。我想从另一个方向接上这句话。**当我逐渐认识自己时，正在认识自己的这个人也在改变。**
+
+<a id="flower-log"></a>
+### 那几页“未开”
+
+给种花人一本记花期的簿子。他每天清早看过花，在日期旁边写两个字，“未开”。过了许多天，他终于写下“初开”。
+
+多年以后，他又翻到这一页，手指沿着那一行行“未开”慢慢往回移，在一个洇开的“未”字上停了下来。他还记得那天清早落了几滴雨，自己赶紧用袖口去擦，越擦越糊。
+
+> 那时候，我每天都在记一件还没发生的事。今天翻回来，才看见自己是怎么过了那个春天的。
+
+今天读到这里觉得珍贵，不能据此断言当时他已经怀着同样的眷恋。这里还可以设想一种更彻底的情形，连那份眷恋也是今天才有的。以下一问是 Codex 的推论，尚待 Bisen 评议。
+
+> 假如他当年只是机械地记花期，多年后翻开簿子才第一次生出眷恋，你觉得，那些早已过去的清晨，会不会在今天才获得一种新的生命意义？
+
 ## 本轮产出与核对
+
+v0.7 记录 Bisen 对领悟的判断与 Codex 对旧问法的修正。更新[洞察 58](../SGE-Key-Insights.md#insight-58)、[纲领第五节](../research/sge-core/Artificial-Self-Research-v0.3.md#realization)、[意义生成研究稿第十九节](../research/sge-core/SGE-Meaning-Genesis.md#realization)、[术语表](../references/Glossary.md#individual-history)、[PRD](../PRD.md#research-criteria)、[路线图](../ROADMAP.md#theory-reconstruction)、[现状地图](../SGE-Status-Map.md)、[变更日志](../CHANGELOG.md)与[交接](../HANDOFF.md)。复核 ARCH、DESIGN、DEVELOP，未调整实现或运行实验。
 
 v0.6 记录 Bisen 的纠正与 Codex 撤回的推论。更新[洞察 57](../SGE-Key-Insights.md#insight-57)、[纲领第五节](../research/sge-core/Artificial-Self-Research-v0.3.md#repetition)、[意义生成研究稿第十八节](../research/sge-core/SGE-Meaning-Genesis.md#expectation)、[术语表](../references/Glossary.md#individual-history)、[PRD](../PRD.md#research-criteria)、[现状地图](../SGE-Status-Map.md)、[变更日志](../CHANGELOG.md)与[交接](../HANDOFF.md)。复核了 ROADMAP、ARCH、DESIGN、DEVELOP，沿用原阶段、架构与实验安排。未运行实验。
 

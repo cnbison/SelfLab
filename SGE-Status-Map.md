@@ -6,13 +6,13 @@
 >
 > **更新机制**：每次大版本变更后更新（如 CHANGELOG 新增 minor version）。
 >
-> **最后更新**　2027-01-01 · [1.63.0](./CHANGELOG.md)
+> **最后更新**　2027-01-01 · [1.64.0](./CHANGELOG.md)
 
 ## 当前研究方向
 
 [洞察 54](./SGE-Key-Insights.md#insight-54)记录理论首稿的第一条反馈。Bisen 不把只能改进做法、始终不能重审成败标准的变化算作自我成长。[洞察 55](./SGE-Key-Insights.md#insight-55)补上正面的例子。个体经亲身经历和审视而认同一条外在标准，即使标准内容没变，也算成长。
 
-[洞察 56](./SGE-Key-Insights.md#insight-56)记录双方认可的一种意义生成方式。人在追求原有目的时，可能在生活中发现新的、值得珍惜的事物。[洞察 57](./SGE-Key-Insights.md#insight-57)记录 Bisen 的纠正。只盼花开、机械重复的种花人有自我，这段日子里却谈不上成长。[花开后的晚上](./discussions/2027-01-01-theory-reconstruction.md#after-bloom)继续追问，理解一段日子对自己的意义，何时算得上自我的升华？
+[洞察 56](./SGE-Key-Insights.md#insight-56)记录双方认可的一种意义生成方式。人在追求原有目的时，可能在生活中发现新的、值得珍惜的事物。[洞察 57](./SGE-Key-Insights.md#insight-57)与[洞察 58](./SGE-Key-Insights.md#insight-58)记录 Bisen 的两次判断。只盼花开、机械重复的种花人有自我，这段日子里却谈不上成长。当他领悟自己为什么舍不得那些清晨，这份领悟也应算作成长。[花期簿上的“未开”](./discussions/2027-01-01-theory-reconstruction.md#flower-log)追问，一个人能否在回顾时为往事赋予当时还没有的意义？
 
 **全面重构第一阶段已启动。** Bisen 同意进入理论重构。[人工自我研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)与[旧证据和首项检验](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)已补入这条边界。[洞察 53](./SGE-Key-Insights.md#insight-53)区分过去的行动归属、经历起了什么作用、现在是否仍认可旧理由。架构选型与实验实施还未开始。
 
