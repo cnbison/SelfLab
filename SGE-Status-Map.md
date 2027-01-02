@@ -6,7 +6,7 @@
 >
 > **更新机制**：每次大版本变更后更新（如 CHANGELOG 新增 minor version）。
 >
-> **最后更新**　2027-01-01 · [1.66.0](./CHANGELOG.md)
+> **最后更新**　2027-01-01 · [1.67.0](./CHANGELOG.md)
 
 ## 当前研究方向
 
@@ -14,7 +14,9 @@
 
 [洞察 56](./SGE-Key-Insights.md#insight-56)记录双方认可的一种意义生成方式。人在追求原有目的时，可能在生活中发现新的、值得珍惜的事物。[洞察 57](./SGE-Key-Insights.md#insight-57)与[洞察 58](./SGE-Key-Insights.md#insight-58)记录 Bisen 的两次判断。只盼花开、机械重复的种花人有自我，这段日子里却谈不上成长。当他领悟自己为什么舍不得那些清晨，这份领悟也应算作成长。
 
-[洞察 59](./SGE-Key-Insights.md#insight-59)记录 Bisen 以重读经典说明的新可能。那些清晨可以在今天才获得新的生命意义。[洞察 60](./SGE-Key-Insights.md#insight-60)记录 Bisen 对回望与当下两种感悟的共同解释。已有情境与当下情境交互、连接，形成新的情境和感受。[渡口独处的例子](./discussions/2027-01-01-theory-reconstruction.md#missing)追问，明知今天只有自己，为什么仍会感到少了一个人？
+[洞察 59](./SGE-Key-Insights.md#insight-59)记录 Bisen 以重读经典说明的新可能。那些清晨可以在今天才获得新的生命意义。[洞察 60](./SGE-Key-Insights.md#insight-60)记录 Bisen 对回望与当下两种感悟的共同解释。已有情境与当下情境交互、连接，形成新的情境和感受。
+
+[洞察 61](./SGE-Key-Insights.md#insight-61)补入 Bisen 对新船工陪伴时的判断。预报者是否感到少了原来那个人，取决于旧情境此刻有没有浮现。[只听见熟悉的语调](./discussions/2027-01-01-theory-reconstruction.md#voice)算不算浮现，仍待讨论。
 
 **全面重构第一阶段已启动。** Bisen 同意进入理论重构。[人工自我研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)与[旧证据和首项检验](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)已补入这条边界。[洞察 53](./SGE-Key-Insights.md#insight-53)区分过去的行动归属、经历起了什么作用、现在是否仍认可旧理由。架构选型与实验实施还未开始。
 

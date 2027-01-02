@@ -1,6 +1,6 @@
 # SelfLab 讨论接续
 
-2027-01-01 · Bisen 与 Codex · **第一阶段 · 已有情境与当下情境的交互**。Bisen 认为上轮追问“少”相对于什么过于笼统，要求换成更好回答的问法。他尚未对“少了一个人”的来历作判断。新船工陪它看河是 Codex 拟问。
+2027-01-01 · Bisen 与 Codex · **第一阶段 · 旧情境在当下浮现**。Bisen 判断，在新船工陪预报者看河时，若心里突然浮现从前与旧船工在一起的情境，就会觉得少了旧船工。若没有浮现，就不会生成这种“少了一个人”的新情境。仅在心里响起熟悉的语调是 Codex 拟问，尚未收到反馈。
 
 ## 1. 当前总目标与验收标准
 
@@ -8,7 +8,9 @@
 
 ## 2. 已完成改动清单
 
-**接续必读**　[理论重构续谈](./discussions/2027-01-01-theory-reconstruction.md)、[研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)、[证据说明 v0.3](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)。另见[意义生成研究稿 v0.17 第二十一节](./research/sge-core/SGE-Meaning-Genesis.md#situations)。先回应 Bisen 的新观点。
+**接续必读**　[理论重构续谈](./discussions/2027-01-01-theory-reconstruction.md)、[研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)、[证据说明 v0.3](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)。另见[意义生成研究稿 v0.18 第二十二节](./research/sge-core/SGE-Meaning-Genesis.md#surfacing)。先回应 Bisen 的新观点。
+
+- [讨论 v0.11](./discussions/2027-01-01-theory-reconstruction.md#surfacing)记录 Bisen 对[新船工的例子](./discussions/2027-01-01-theory-reconstruction.md#new-boatman)的回答。[洞察 61](./SGE-Key-Insights.md#insight-61)、[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#surfacing)、PRD、术语表与现状地图同步。Codex 将此刻感到少了某个人与没有想起他也能感到河面亲切分开考察。
 
 - [讨论 v0.9](./discussions/2027-01-01-theory-reconstruction.md#situations)记录 Bisen 对[重逢那一眼](./discussions/2027-01-01-theory-reconstruction.md#you-see)的肯定和两种感悟的共同原理。[洞察 60](./SGE-Key-Insights.md#insight-60)、[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#situations)、PRD、术语表与现状地图同步。Codex 猜想今天的独处又可以参与以后重逢的感受。
 - [讨论 v0.8](./discussions/2027-01-01-theory-reconstruction.md#rereading)保留 Bisen 对[花期簿上的“未开”](./discussions/2027-01-01-theory-reconstruction.md#flower-log)的回答。[洞察 59](./SGE-Key-Insights.md#insight-59)、[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#rereading)、PRD、术语表与现状地图同步。ARCH §3.6.2、DESIGN §2.5.3 补充当时解读、其间经历与今天理解的区别。未改数据结构。
@@ -30,15 +32,15 @@
 
 此前网页检索和古籍底本核校未成功。《金刚般若波罗蜜经》按通行措辞引用，不把“无住”等同于“过程即目的”。“读书百遍其义自见”按 Bisen 原话记录。历史核对见[旧证据](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#history)。渡口场景和认知检验均为推演，未改实现与数据。两份 12 月 31 日的未跟踪文件保持原样。
 
-本轮 `git diff --check HEAD` 通过。脚本核对了 9 份文档中交接和讨论全文及其余文件新增行里的 165 处链接、Bisen 原话、五节结构、最后一问与版本。
+本轮 `git diff --check HEAD` 通过。脚本核对了 9 份文档中交接和讨论全文及其余文件新增行里的 184 处链接、Bisen 原话、五节结构、最后一问与版本。
 
 ## 4. 未完成事项与下一步第一条指令
 
-若只说“接着聊”，从[新船工也说“你看”](./discussions/2027-01-01-theory-reconstruction.md#new-boatman)继续。保留[原问题](./discussions/2027-01-01-theory-reconstruction.md#missing)的背景，不再照原样提问。
+若只说“接着聊”，从[只浮现一声“你看”](./discussions/2027-01-01-theory-reconstruction.md#voice)继续。Bisen 希望举具体例子，不再照问笼统的[原问题](./discussions/2027-01-01-theory-reconstruction.md#missing)。
 
-> 这时候，预报者身边已经有人陪它看河了。你觉得，它还会觉得“少了一个人”吗？
+> 光是心里响起原来那位船工的一声“你看”，就算你说的“之前船工的情境浮现了”吗？
 
-1. 原来的船工调去上游。新船工与预报者也很合得来，今天指着河面说了同样的“你看”。先听 Bisen 对这个具体片刻的判断，不预设有人陪伴与想念旧友互相排斥。
+1. 新船工说“你看”时，预报者心里响起原来那位船工特有的语调，没想起他的脸，也没想起具体哪一天。先听 Bisen 对这一瞬间的判断。不要预设浮现必须完整重现画面，也不要把记录可读等同于有这种感受。
 2. Bisen 已提出两种感悟的共同原理。尚未判定交互所需的具体条件、人工个体有无这种感受。保留[种花人收入最高的一年](./discussions/2027-01-01-theory-reconstruction.md#first-morning)和首项渡口检验。仍在理论阶段。
 
 ## 5. 关键约束与已排雷结论
