@@ -1,7 +1,7 @@
 # SGE（Self Genesis Engine）产品需求文档
 
-文档版本：v0.10
-项目版本：[1.62.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
+文档版本：v0.11
+项目版本：[1.63.0]（权威版本见 [CHANGELOG.md](./CHANGELOG.md)）
 
 日期：2026-06-15（最近修订 2027-01-01）
 
@@ -458,6 +458,8 @@ Bisen 提出的[关系视角](./SGE-Key-Insights.md#insight-42)要求从一开�
 按[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#criteria)逐项报告可接续、经历的作用、可修订的判断、具体关切与关系。近期先看前三项。要求能追溯原选择与迟到的证据，比较新情境中有代价的行动，并检验个体是否对可靠反证和无关改口作不同处理。参见[对照及判读](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#contrast)。
 
 **自我成长的边界**　若个体只能改进做法，始终不能重审衡量成败的标准，按[Bisen 的判断](./SGE-Key-Insights.md#insight-54)，这种改进不算自我成长。只看到行动改变时，报告实际观察到的学习效果即可。是否有重审能力、是否行使、是否改变原标准分别核对，见[撤销考核的对照](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#review)。
+
+**有自我与自我成长**　[种花人的反例](./SGE-Key-Insights.md#insight-57)要求说明在所考察的时间里，究竟什么发生了变化。即使个体已经有自我，也不能凭新增一项偏好、持续期待或反复做同一件事报告自我成长。不能单凭行动重复判定有无生命情感。见[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#repetition)。
 
 **可以构成成长的一种情形**　[Bisen 确认](./SGE-Key-Insights.md#insight-55)，即使标准内容没变，经过个体的经历、理解和审视，从外部要求走到自己认同也算成长。检验时还要看过程本身是否承载了个体看重的价值。例如同样停航，两人商议与单方决定后听取意见，给对方的实际选择机会不同。见[共同决定的对照](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#joint-decision)。
 

@@ -1,6 +1,6 @@
 # SelfLab 讨论接续
 
-2027-01-01 · Bisen 与 Codex · **第一阶段 · 有了新的牵挂，算不算自我成长**。Bisen 认可，人在追求原有目的时，逐渐发现生活本身值得珍视的东西，这是生命意义不断生成的一种基本方式。本轮只要求续谈。种花人的两个版本及成长判断是 Codex 拟答，尚未收到反馈。
+2027-01-01 · Bisen 与 Codex · **第一阶段 · 有自我与自我成长**。Bisen 判断，只盼着花开，从未想过这些清晨对自己意味着什么的种花人有自我，但自我没有发生变化和升华。这是机械重复，其中没有生命情感，谈不上成长。Codex 撤回上轮推论。花开后舍不得那些清晨、重新理解好日子的例子与最后一问是拟答，尚未收到反馈。
 
 ## 1. 当前总目标与验收标准
 
@@ -8,9 +8,9 @@
 
 ## 2. 已完成改动清单
 
-**接续必读**　[理论重构续谈](./discussions/2027-01-01-theory-reconstruction.md)、[研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)、[证据说明 v0.3](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)。另见[意义生成研究稿 v0.13 第十七节](./research/sge-core/SGE-Meaning-Genesis.md#living)。先回应 Bisen 的新观点。
+**接续必读**　[理论重构续谈](./discussions/2027-01-01-theory-reconstruction.md)、[研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)、[证据说明 v0.3](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)。另见[意义生成研究稿 v0.14 第十八节](./research/sge-core/SGE-Meaning-Genesis.md#expectation)。先回应 Bisen 的新观点。
 
-- [理论重构续谈 v0.5](./discussions/2027-01-01-theory-reconstruction.md#uninterrupted)保留[种花人收入最高的一年](./discussions/2027-01-01-theory-reconstruction.md#first-morning)，另设他一直未离开花圃的情形。Codex 倾向于把持续生出的牵挂算作成长。此处只更新讨论与交接，未改研究判据。
+- [讨论 v0.6](./discussions/2027-01-01-theory-reconstruction.md#expectation)保留[上轮实际提问](./discussions/2027-01-01-theory-reconstruction.md#uninterrupted)与 Bisen 的否定回答。[洞察 57](./SGE-Key-Insights.md#insight-57)、[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#repetition)、PRD、术语表和现状地图同步。观察者不能把一再期待直接写成有了牵挂，再据此判定成长。
 - [洞察 56](./SGE-Key-Insights.md#insight-56)和[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#living)记录双方认可的一种可能。Bisen 回应的是共同探讨和种花的例子。停航场景是备选，未作为最后一问发出。
 - [洞察 55](./SGE-Key-Insights.md#insight-55)、[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#endorsement)和[证据说明第六节](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#joint-decision)分别讨论个体为何认同一项标准、它看重的事在行动中何时实现。Bisen 尚未评议两者之间的形成机制。
 - [洞察 54](./SGE-Key-Insights.md#insight-54)记录 Bisen 排除的情形。[纲领第五节](./research/sge-core/Artificial-Self-Research-v0.3.md#growth)、[证据说明第五节](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#review)、PRD 与术语表已区分重审能力、这次是否重审、重审后是否改动标准。保留第一项渡口检验。
@@ -23,16 +23,16 @@
 
 网页检索服务不可用。读取 CBETA 公共经文时沙箱无法解析域名，自动审批服务未能完成审核，未执行外部下载。讨论稿中《金刚般若波罗蜜经》译句按通行措辞引用，尚未在线核校，不把“无住”等同于“过程即目的”。上轮历史核对见[旧证据](./research/sge-feasibility/SelfLab-Judgment-Evidence.md#history)。渡口的选择与检验是推演。未重跑实验，未修改运行时或数据。
 
-上轮推送的自动审批返回 HTTP 403。续谈开始时，本地 main 比 origin/main 领先一笔提交。上轮 1.61.0 和 1.62.0 文档已合并核对。本轮 `git diff --check` 通过，本地脚本核对了交接与讨论记录的 90 处链接、五节结构与最后一问。两份 12 月 31 日的未跟踪文件保持原样。
+上轮推送的自动审批返回 HTTP 403。本轮开始时，本地 main 比 origin/main 领先两笔提交。本轮 `git diff --check HEAD` 通过。脚本核对了 9 份文档中交接和讨论全文及其余文件新增行里的 136 处链接、Bisen 原话、五节结构、最后一问与版本。两份 12 月 31 日的未跟踪文件保持原样。
 
 ## 4. 未完成事项与下一步第一条指令
 
-若收到 Bisen 的回答，先接着他的判断谈。若只说“接着聊”，从[一直没离开花圃的种花人](./discussions/2027-01-01-theory-reconstruction.md#uninterrupted)继续。
+若只说“接着聊”，从[花开后的晚上](./discussions/2027-01-01-theory-reconstruction.md#after-bloom)继续。
 
-> 假如他一直在花圃里，年年都盼着花开，却从没想过这些清晨对自己意味着什么，你会把这段渐渐有了牵挂的日子，也算作他的自我成长吗？
+> 当他第一次懂得自己为什么舍不得那些清晨，这份领悟本身就算你说的“升华”吗？还是要等它改变了他对“怎样才算过得好”的理解，才算自我成长？
 
-1. 墙角卖不出去的花也让他惦记。即便他有反思能力，也可能从未反思过这份牵挂。若这已算成长，追问它与新添一种爱好怎样区分。若还不算，追问缺少哪一步。
-2. 另一种生活里，他靠卖花赚得最多，却整年错过花开。可以追问，年底回望时他只是认出了原有的牵挂，还是第一次让它参与衡量怎样才算过得好？联系[自我形成可能先于明确自我认识](./discussions/2027-01-01-self-and-relations.md#retained-hypothesis)。未反思过这件事与始终无法重审标准应分开。仍在理论阶段。
+1. Codex 更有把握把重新理解好日子视作成长。不能当成 Bisen 已经认可的标准。也不要把没有想起船工、从未想过这些清晨的意义和说不出感受混同。
+2. 可联系[原来就有的规程](./discussions/2027-01-01-theory-reconstruction.md#own-reasons)。两个例子中行动都可以保持不变，仍须问个体自身发生了怎样的变化。保留[种花人收入最高的一年](./discussions/2027-01-01-theory-reconstruction.md#first-morning)与第一项渡口检验。仍在理论阶段。
 
 ## 5. 关键约束与已排雷结论
 
