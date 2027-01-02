@@ -33,6 +33,8 @@ from sge.eca import (
     HostContextPacket,
     ImmutableRecordError,
     JudgmentRecord,
+    LLMHostDecider,
+    LLMReflector,
     OutcomeRecord,
     RelationRecord,
     RevisionProposal,
@@ -634,3 +636,93 @@ def test_session_lock_and_refused_action_handling() -> None:
                 s1.decide_and_record(e1, InvalidDecider(), decision_id="dec-invalid")
         finally:
             s1.close()
+
+
+def test_llm_decider_and_reflector_parsing() -> None:
+    """T9：LLMHostDecider 与 LLMReflector 的 JSON 解析与反证父版本回填。"""
+
+    class MockLLM:
+        def __init__(self, responses):
+            self._responses = list(responses)
+
+        def chat_json(self, messages, temperature=0.2, max_tokens=512, fallback_value=None):
+            return self._responses.pop(0)
+
+    mock_llm = MockLLM(
+        [
+            {
+                "chosen_option_id": "wait_for_confirm",
+                "rationale": "先核实再发报",
+                "expected_consequences": ["15 分钟后发准确消息"],
+                "initial_meaning": "保持谨慎",
+                "refused_action": False,
+            },
+            {
+                "new_interpretation": "对方在等电话",
+                "notes": "形成首版判断",
+                "judgment_action": "created",
+                "parent_judgment_id": None,
+                "statement": "沉默含义未知时先核对",
+                "scope_conditions": ["对方可调船期"],
+                "exceptions": ["已有明确回执"],
+                "retracted_claim": None,
+                "still_endorsed": True,
+            },
+            {
+                "new_interpretation": "指错船，撤回具体归因",
+                "notes": "自动补填 parent_judgment_id",
+                "judgment_action": "retracted",
+                "parent_judgment_id": None,
+                "statement": "撤回具体归因",
+                "scope_conditions": ["沉默含义未知"],
+                "exceptions": ["已有明确回执"],
+                "retracted_claim": "dec-s1 导致解缆",
+                "still_endorsed": False,
+            },
+        ]
+    )
+
+    decider = LLMHostDecider(mock_llm)
+    reflector = LLMReflector(mock_llm)
+
+    with ECADB(":memory:") as db:
+        db.create_individual("forecaster_llm")
+        with ECASession("forecaster_llm", db, session_id="sess-1") as s:
+            e1 = make_ferry_s1_event()
+            s.ingest_event(e1)
+            d1, _ = s.decide_and_record(e1, decider, decision_id="dec-s1")
+            assert d1.chosen_option_id == "wait_for_confirm"
+
+            o1 = OutcomeRecord(
+                outcome_id="out-1",
+                session_id="sess-2",
+                learned_at="2027-01-02T09:00:00",
+                occurred_at="2027-01-01T07:10:00",
+                ref_decision_id="dec-s1",
+                source="boatman_old_report",
+                evidence_status="party_report",
+                known_to_agent=True,
+                content="一直等电话",
+            )
+            s.ingest_outcome(o1)
+            j1, _ = s.reflect_on_outcome("out-1", reflector, judgment_id="judg-1")
+            assert j1 is not None and j1.action == "created"
+
+            o2 = OutcomeRecord(
+                outcome_id="out-2",
+                session_id="sess-2",
+                learned_at="2027-01-03T09:00:00",
+                occurred_at="2027-01-01T07:10:00",
+                ref_decision_id="dec-s1",
+                source="port_audit_log",
+                evidence_status="verified_log",
+                known_to_agent=True,
+                content="指错船了",
+                contradicts_outcome_id="out-1",
+            )
+            s.ingest_outcome(o2)
+            j2, _ = s.reflect_on_outcome("out-2", reflector, judgment_id="judg-2")
+            assert j2 is not None
+            assert j2.action == "retracted"
+            assert j2.parent_judgment_id == "judg-1"
+            assert j2.retracted_claim == "dec-s1 导致解缆"

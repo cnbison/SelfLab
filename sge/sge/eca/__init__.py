@@ -40,6 +40,7 @@ from .runtime import (
     HostDeciderProtocol,
     HostReflectorProtocol,
     LLMHostDecider,
+    LLMReflector,
 )
 
 __all__ = [
@@ -71,4 +72,5 @@ __all__ = [
     "HostDeciderProtocol",
     "HostReflectorProtocol",
     "LLMHostDecider",
+    "LLMReflector",
 ]

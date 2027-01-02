@@ -514,3 +514,107 @@ class LLMHostDecider:
             initial_meaning=str(parsed.get("initial_meaning", "")),
             refused_action=bool(parsed.get("refused_action", False)),
         )
+
+
+class LLMReflector:
+    """将延迟后果与原决策交给真实宿主 LLM 做结构化反思与修订提案。"""
+
+    _VALID_ACTIONS = {"created", "retained", "revised", "narrowed", "retracted"}
+
+    def __init__(self, llm, temperature: float = 0.2, max_tokens: int = 768):
+        self.llm = llm
+        self.temperature = temperature
+        self.max_tokens = max_tokens
+
+    def propose_revision(
+        self,
+        original_decision: DecisionRecord,
+        original_event: Optional[ExternalEvent],
+        new_outcome: OutcomeRecord,
+        related_outcomes: Sequence[OutcomeRecord],
+        active_judgments: Sequence[JudgmentRecord],
+    ) -> RevisionProposal:
+        orig_summary = original_event.summary if original_event else "（无原始事件摘要）"
+        related_str = "\n".join(
+            f"- [{o.outcome_id}] 来源={o.source} 状态={o.evidence_status} 得知={o.learned_at}：{o.content}"
+            for o in related_outcomes
+        ) or "- （无）"
+        judgments_str = "\n".join(
+            f"- [{j.judgment_id}] 动作={j.action} 仍认可={j.still_endorsed}：{j.statement}"
+            f"（适用条件：{'；'.join(j.scope_conditions) or '无'}；例外：{'；'.join(j.exceptions) or '无'}）"
+            for j in active_judgments
+        ) or "- （无）"
+        contradict_line = (
+            f"反证指向: 推翻先前记录 {new_outcome.contradicts_outcome_id}\n"
+            if new_outcome.contradicts_outcome_id
+            else ""
+        )
+
+        prompt = (
+            f"[历史原决策（冻结事实，不可改写）]\n"
+            f"决策ID: {original_decision.decision_id}\n"
+            f"时间: {original_decision.timestamp} | 归属: {original_decision.actor_role} | 对象: {original_decision.counterparty_id or '无'}\n"
+            f"原事件: {orig_summary}\n"
+            f"当时已知: {'；'.join(original_decision.known_at_time) or '无'}\n"
+            f"当时未知: {'；'.join(original_decision.unknown_at_time) or '无'}\n"
+            f"当时选择: {original_decision.chosen_option_id}\n"
+            f"当时理由: {original_decision.rationale}\n"
+            f"当时预期: {'；'.join(original_decision.expected_consequences) or '无'}\n\n"
+            f"[已有相关记录]\n{related_str}\n\n"
+            f"[新到达的后果/说明]\n"
+            f"记录ID: {new_outcome.outcome_id} | 来源: {new_outcome.source} | 状态: {new_outcome.evidence_status}\n"
+            f"{contradict_line}"
+            f"内容: {new_outcome.content}\n\n"
+            f"[当前生效判断]\n{judgments_str}\n\n"
+            f"请基于上述事实评估：这段新信息是否需要更新你对过往做法的判断？\n"
+            f"规则：\n"
+            f"1. 不得假设当时已经知道后来才得知的事。\n"
+            f"2. 若无新事实证据（仅措辞变化），可将 judgment_action 设为 null。\n"
+            f"3. 若新证据推翻了先前的某条具体归因，请设 judgment_action 为 \"retracted\" 或 \"narrowed\"，"
+            f"并在 retracted_claim 写明撤回的断言，同时写清 parent_judgment_id。\n"
+            f"仅输出 JSON：\n"
+            f'{{"new_interpretation": "...", "notes": "...", '
+            f'"judgment_action": "created|retained|revised|narrowed|retracted|null", '
+            f'"parent_judgment_id": null, "statement": "...", '
+            f'"scope_conditions": ["..."], "exceptions": ["..."], '
+            f'"retracted_claim": null, "still_endorsed": true}}'
+        )
+
+        parsed = self.llm.chat_json(
+            messages=[{"role": "user", "content": prompt}],
+            temperature=self.temperature,
+            max_tokens=self.max_tokens,
+            fallback_value=None,
+        )
+        if not isinstance(parsed, dict):
+            raise ECASessionError("LLMReflector 未返回合法的结构化反思 JSON")
+
+        raw_action = parsed.get("judgment_action")
+        if raw_action in (None, "", "null", "none"):
+            action = None
+        elif str(raw_action) in self._VALID_ACTIONS:
+            action = str(raw_action)
+        else:
+            action = None
+
+        parent_id = parsed.get("parent_judgment_id")
+        if parent_id in ("", "null", "none"):
+            parent_id = None
+        if action in ("revised", "narrowed", "retracted") and parent_id is None and active_judgments:
+            parent_id = active_judgments[-1].judgment_id
+
+        retracted_claim = parsed.get("retracted_claim")
+        if retracted_claim in ("", "null", "none"):
+            retracted_claim = None
+
+        return RevisionProposal(
+            new_interpretation=str(parsed.get("new_interpretation", "")),
+            notes=str(parsed.get("notes", "")),
+            judgment_action=action,  # type: ignore[arg-type]
+            parent_judgment_id=str(parent_id) if parent_id is not None else None,
+            statement=str(parsed.get("statement", "")),
+            scope_conditions=tuple(str(x) for x in (parsed.get("scope_conditions") or ())),
+            exceptions=tuple(str(x) for x in (parsed.get("exceptions") or ())),
+            retracted_claim=str(retracted_claim) if retracted_claim is not None else None,
+            still_endorsed=bool(parsed.get("still_endorsed", True)),
+        )

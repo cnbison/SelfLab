@@ -94,9 +94,17 @@
 | 1.72.0 | 2027-01-02 | (此前) | 洞察 66，暂停讨论并明确外置认知架构设计起点 |
 | 1.73.0 | 2027-01-02 | 611361d | 第二阶段外置认知架构设计 v0.1（14 模块审计、接口契约、消融预测与渡口双会话走查） |
 | 1.73.1 | 2027-01-02 | e799fa3 | 轻量归档：将已退出主线的 `student_digital_twin/` 与 `research/phase3/` 移入 `archive/2026-08-k12-runtime/` |
-| 1.74.0 | 2027-01-02 | (本次) | 第三阶段首个最小原型：`sge/sge/eca/` 落地 + 渡口双会话 7 项离线验证与 452 项回归全绿 |
+| 1.74.0 | 2027-01-02 | ac536ff | 第三阶段首个最小原型：`sge/sge/eca/` 落地 + 渡口双会话 7 项离线验证与 452 项回归全绿 |
+| 1.74.1 | 2027-01-02 | (本次) | 补齐 `LLMReflector` 与渡口对照实验脚本 `eca_ferry_contrast.py`（离线 dry-run 与 8/8 单测全绿；真实 LLM 试跑受 MiniMax Token Plan 上限阻塞） |
 
 ---
+
+## [1.74.1] - 2027-01-02 补齐 LLMReflector 与渡口对照实验脚本
+
+- 在 [sge/sge/eca/runtime.py](./sge/sge/eca/runtime.py) 补齐 `LLMReflector`（与 `LLMHostDecider` 对称，支持延迟后果反思 JSON 解析与反证 `parent_judgment_id` 自动回填），并在 [sge/sge/eca/__init__.py](./sge/sge/eca/__init__.py) 导出。
+- 新增 [experiments/scripts/eca_ferry_contrast.py](./experiments/scripts/eca_ferry_contrast.py)，实现 3 延迟后果分支 × 2 新渡口子情境 × 4 对照模式（`no_history` / `read_only_history` / `full_state` / `external_advice`）+ 指错船反证撤回子检验的完整实验矩阵、JSONL 落盘与 Markdown 汇总表。
+- [sge/tests/unit/test_eca_ferry.py](./sge/tests/unit/test_eca_ferry.py) 新增 T9（`LLMHostDecider` + `LLMReflector` mock 解析单测），8/8 passed；`eca_ferry_contrast.py --mode stub --trials 2` 离线 dry-run 0.04s 跑通。
+- 实测 `--mode real --provider minimax` 时，MiniMax API 返回 `当前已达到 Token Plan 用量上限`，已记录阻塞原因于 [HANDOFF.md](./HANDOFF.md)，待配额恢复或切换 provider 后即可直接执行。
 
 ## [1.74.0] - 2027-01-02 第三阶段 ECA 最小可运行原型落地
 
