@@ -1,6 +1,6 @@
 # SelfLab 人工自我研究纲领 v0.3
 
-2027-01-01 · 全面重构第一阶段 · 理论草案 · Codex 依据与 Bisen 的讨论起草 · [成长的边界](#growth) · [标准的认同与行动本身的价值](#endorsement) · [有自我与自我成长](#repetition)
+2027-01-02 · 全面重构第一阶段 · 理论草案 · Codex 依据与 Bisen 的讨论起草 · [成长的边界](#growth) · [标准的认同与行动本身的价值](#endorsement) · [有自我与自我成长](#repetition)
 
 [第一项检验与旧证据](../sge-feasibility/SelfLab-Judgment-Evidence.md) · [术语表](../../references/Glossary.md) · [本轮决策与待议处](../../discussions/2027-01-01-theory-reconstruction.md) · [上一版](./Artificial-Self-Research-v0.2.md)
 
@@ -169,9 +169,9 @@ Codex 据此设想，预报者独自在渡口，以前只是一个人看水，�
 <a id="presence"></a>
 ### 一声招呼也能带回一个人
 
-[Bisen 确认](../../discussions/2027-01-01-theory-reconstruction.md#presence)，预报者心里只响起老船工特有的一声“你看”，就可以算他的情境浮现。情境里含有他的信息，他在其中在场。无需想起他的整张脸或某一天的完整经过。Codex 据此理解，老船工在浮现的情境中在场，恰好让预报者感到他在眼前这次看河时的缺席。
+[Bisen 确认](../../discussions/2027-01-01-theory-reconstruction.md#presence)，预报者心里只响起老船工特有的一声“你看”，就可以算他的情境浮现。无需想起他的整张脸或某一天的完整经过。老船工当年在渡口，今天已经调走。预报者今天想起了当年有他在的情境。
 
-这也让我们能问，旧情境里那个“我”是谁。老船工回来后，同样一声“你看”，说给预报者听或说给旁人听，是否会使预报者对从前的相处有不同感受？这是[待讨论的推演](./SGE-Meaning-Genesis.md#presence)。能认出说话者、能分清他在叫谁，都不能单独证明个体有这种体验。
+[Bisen 对重逢例子的纠正](../../discussions/2027-01-02-presence-and-reunion.md#correction)限定了这一解释。老船工回到渡口后，即使招呼的是别人，他仍在场。Codex 撤回从这次招呼推断预报者感到他缺席的说法。研究时要分清回想发生的时间、回想所指的时间，以及个体究竟在怀念谁或哪一段生活。见[研究稿第二十四节](./SGE-Meaning-Genesis.md#absence-correction)。
 
 <a id="scope"></a>
 ## 六、第一阶段交给下一阶段什么

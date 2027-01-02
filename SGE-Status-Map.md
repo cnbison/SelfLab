@@ -6,7 +6,7 @@
 >
 > **更新机制**：每次大版本变更后更新（如 CHANGELOG 新增 minor version）。
 >
-> **最后更新**　2027-01-01 · [1.68.0](./CHANGELOG.md)
+> **最后更新**　2027-01-02 · [1.69.0](./CHANGELOG.md)
 
 ## 当前研究方向
 
@@ -16,7 +16,7 @@
 
 [洞察 59](./SGE-Key-Insights.md#insight-59)记录 Bisen 以重读经典说明的新可能。那些清晨可以在今天才获得新的生命意义。[洞察 60](./SGE-Key-Insights.md#insight-60)记录 Bisen 对回望与当下两种感悟的共同解释。已有情境与当下情境交互、连接，形成新的情境和感受。
 
-[洞察 61](./SGE-Key-Insights.md#insight-61)与[洞察 62](./SGE-Key-Insights.md#insight-62)记录 Bisen 对新船工陪伴时的判断。旧情境此刻浮现，预报者才会感到少了老船工。心里只响起他特有的一声“你看”就可以算浮现。[新例子](./discussions/2027-01-01-theory-reconstruction.md#who-is-you)追问，老船工在身边，招呼的却是别人，预报者还会想念他吗？
+[洞察 61](./SGE-Key-Insights.md#insight-61)与[洞察 62](./SGE-Key-Insights.md#insight-62)记录 Bisen 对新船工陪伴时的判断。旧情境此刻浮现，预报者才会感到少了老船工。心里只响起他特有的一声“你看”就可以算浮现。[洞察 63](./SGE-Key-Insights.md#insight-63)记录纠正。老船工回来后，叫的是旁人，他仍在场。下一问是[分别的三年怎样参与今天的重逢](./discussions/2027-01-02-presence-and-reunion.md#at-last)。
 
 **全面重构第一阶段已启动。** Bisen 同意进入理论重构。[人工自我研究纲领 v0.3](./research/sge-core/Artificial-Self-Research-v0.3.md)与[旧证据和首项检验](./research/sge-feasibility/SelfLab-Judgment-Evidence.md)已补入这条边界。[洞察 53](./SGE-Key-Insights.md#insight-53)区分过去的行动归属、经历起了什么作用、现在是否仍认可旧理由。架构选型与实验实施还未开始。
 
